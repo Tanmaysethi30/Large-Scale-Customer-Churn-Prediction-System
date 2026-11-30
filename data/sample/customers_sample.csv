@@ -1,0 +1,1001 @@
+customer_id,full_name,email,phone,region,plan_tier,contract_type,payment_method,auto_pay,tenure_months,monthly_charges,total_charges,support_tickets_90d,avg_weekly_usage_hours,usage_trend_pct,days_since_last_login,churn_label
+CUST-000001,Priya Sinha,priya.sinha.1@example.com,+1-714-724-2681,APAC,enterprise,one-year,bank_transfer,True,52,265.49,13649.85,0,23.7,-17.2,1,0
+CUST-000002,Zoe Sinha,zoe.sinha.2@example.com,+1-415-606-5120,North America,enterprise,month-to-month,bank_transfer,True,5,257.47,1200.52,1,28.7,-6.3,11,1
+CUST-000003,Ethan Lindqvist,ethan.lindqvist.3@example.com,+1-572-672-7917,North America,enterprise,one-year,electronic_check,False,54,279.01,15707.78,1,18.3,15.1,9,0
+CUST-000004,Noah Bennett,noah.bennett.4@example.com,+1-984-332-1800,LATAM,standard,one-year,electronic_check,False,15,58.98,842.28,0,9.5,15.1,7,0
+CUST-000005,Camille Brooks,camille.brooks.5@example.com,+1-885-515-9980,APAC,standard,month-to-month,mailed_check,False,28,50.87,1476.29,5,14.7,2.6,12,0
+CUST-000006,Ethan Hayes,ethan.hayes.6@example.com,+1-677-723-9145,APAC,standard,two-year,electronic_check,False,72,68.55,4843.71,0,11.2,-7.6,2,0
+CUST-000007,Marcus Takahashi,marcus.takahashi.7@example.com,+1-472-710-7064,North America,pro,month-to-month,bank_transfer,True,1,101.56,101.21,0,16.9,-25.2,8,1
+CUST-000008,Aarav Sinha,aarav.sinha.8@example.com,+1-880-797-9060,Europe,enterprise,one-year,bank_transfer,True,44,280.4,12222.38,1,21.1,25.1,12,0
+CUST-000009,Victor Chen,victor.chen.9@example.com,+1-599-352-9520,APAC,standard,two-year,bank_transfer,True,67,55.06,3576.42,0,12.1,-2.1,5,0
+CUST-000010,Owen Santos,owen.santos.10@example.com,+1-833-374-3521,Europe,basic,one-year,bank_transfer,True,51,20.39,1014.81,0,2.7,15.6,42,0
+CUST-000011,Owen Takahashi,owen.takahashi.11@example.com,+1-393-695-1335,North America,standard,two-year,bank_transfer,False,24,64.18,1457.21,1,11.2,24.0,6,0
+CUST-000012,Tessa Kowalski,tessa.kowalski.12@example.com,+1-678-381-6337,Europe,standard,month-to-month,bank_transfer,True,7,69.59,463.94,0,16.1,14.7,12,0
+CUST-000013,Aarav Lindqvist,aarav.lindqvist.13@example.com,+1-360-560-9820,North America,standard,month-to-month,electronic_check,False,37,53.55,1897.21,0,2.6,-0.9,11,1
+CUST-000014,Victor Sinha,victor.sinha.14@example.com,+1-483-802-2047,North America,standard,month-to-month,credit_card,True,17,57.02,893.89,2,1.2,15.6,30,1
+CUST-000015,Ananya Takahashi,ananya.takahashi.15@example.com,+1-870-931-1622,LATAM,standard,month-to-month,bank_transfer,False,8,64.91,540.35,4,7.5,-41.1,5,1
+CUST-000016,Ethan Sinha,ethan.sinha.16@example.com,+1-496-944-3004,North America,standard,one-year,credit_card,False,18,61.27,1126.06,0,14.7,15.0,2,0
+CUST-000017,Aarav Chen,aarav.chen.17@example.com,+1-792-329-6832,North America,standard,one-year,electronic_check,False,17,60.74,1045.61,0,18.7,-14.9,4,1
+CUST-000018,Tessa Moreau,tessa.moreau.18@example.com,+1-522-341-2465,APAC,standard,one-year,mailed_check,False,38,68.78,2529.22,0,8.6,-27.4,0,0
+CUST-000019,Maya Rostova,maya.rostova.19@example.com,+1-427-895-9333,APAC,enterprise,two-year,bank_transfer,False,64,183.88,12192.77,0,21.2,12.0,10,0
+CUST-000020,Liam Alvarez,liam.alvarez.20@example.com,+1-843-620-3519,Europe,basic,month-to-month,mailed_check,False,34,33.05,1158.93,2,9.8,17.0,2,0
+CUST-000021,Aarav Bergman,aarav.bergman.21@example.com,+1-422-912-6025,Europe,enterprise,month-to-month,mailed_check,False,34,270.81,9323.99,1,20.5,0.2,4,0
+CUST-000022,Nadia Kowalski,nadia.kowalski.22@example.com,+1-754-492-6852,North America,standard,two-year,electronic_check,False,55,58.92,3173.1,2,13.7,16.8,8,0
+CUST-000023,Aarav Alvarez,aarav.alvarez.23@example.com,+1-522-752-3371,North America,pro,month-to-month,mailed_check,False,1,121.1,112.49,0,15.1,17.0,1,0
+CUST-000024,Rohan Moreau,rohan.moreau.24@example.com,+1-831-508-2925,North America,enterprise,month-to-month,bank_transfer,False,30,286.65,8327.04,0,15.1,13.2,10,1
+CUST-000025,Tessa Okafor,tessa.okafor.25@example.com,+1-775-539-6287,LATAM,pro,two-year,bank_transfer,True,65,102.15,6913.03,0,24.1,-12.7,12,0
+CUST-000026,Tessa Moreau,tessa.moreau.26@example.com,+1-536-320-6243,North America,pro,month-to-month,bank_transfer,True,22,127.61,2803.44,0,10.9,-15.6,11,1
+CUST-000027,Claire Nair,claire.nair.27@example.com,+1-895-985-9104,LATAM,pro,two-year,electronic_check,False,27,100.22,2735.03,0,21.5,8.7,4,0
+CUST-000028,Maya Hayes,maya.hayes.28@example.com,+1-546-212-1614,APAC,standard,one-year,mailed_check,False,26,45.52,1123.51,0,10.7,-12.0,1,0
+CUST-000029,Camille Patel,camille.patel.29@example.com,+1-297-359-6406,LATAM,enterprise,month-to-month,electronic_check,False,6,234.14,1432.45,0,16.2,-24.9,2,1
+CUST-000030,Zoe Haddad,zoe.haddad.30@example.com,+1-549-551-6692,North America,standard,month-to-month,credit_card,True,32,48.86,1543.66,0,10.2,12.4,8,0
+CUST-000031,Nadia Mercer,nadia.mercer.31@example.com,+1-795-255-7731,APAC,pro,one-year,bank_transfer,True,25,128.05,3221.41,0,24.8,-36.9,7,0
+CUST-000032,Mateo Okafor,mateo.okafor.32@example.com,+1-733-592-2742,LATAM,enterprise,month-to-month,credit_card,True,34,167.97,5423.03,0,27.0,6.6,10,0
+CUST-000033,Julian Takahashi,julian.takahashi.33@example.com,+1-601-745-9832,North America,standard,one-year,credit_card,True,48,61.62,3053.18,0,14.6,-8.9,2,0
+CUST-000034,Owen Alvarez,owen.alvarez.34@example.com,+1-391-909-1878,APAC,pro,month-to-month,electronic_check,False,2,94.03,186.56,0,26.5,18.8,5,1
+CUST-000035,Elena Hayes,elena.hayes.35@example.com,+1-207-259-2550,North America,pro,one-year,electronic_check,False,7,87.19,577.85,0,19.0,-21.3,2,0
+CUST-000036,Sofia Bergman,sofia.bergman.36@example.com,+1-632-938-7933,Europe,standard,month-to-month,credit_card,True,36,62.59,2101.93,0,19.1,1.4,11,0
+CUST-000037,Priya Alvarez,priya.alvarez.37@example.com,+1-408-856-8103,North America,enterprise,two-year,credit_card,False,55,283.37,15722.48,0,22.1,31.3,7,0
+CUST-000038,Daniel Nair,daniel.nair.38@example.com,+1-347-773-4646,LATAM,standard,one-year,electronic_check,False,48,61.25,3015.52,0,10.7,9.1,8,0
+CUST-000039,Victor Nair,victor.nair.39@example.com,+1-482-503-1609,North America,basic,month-to-month,bank_transfer,True,37,38.19,1421.32,1,1.7,-0.6,18,0
+CUST-000040,Ananya Okafor,ananya.okafor.40@example.com,+1-322-950-6487,APAC,standard,month-to-month,credit_card,False,16,56.6,898.33,1,11.2,-22.2,7,1
+CUST-000041,Noah Hayes,noah.hayes.41@example.com,+1-804-590-8910,Europe,standard,month-to-month,electronic_check,False,9,53.55,501.46,1,8.8,24.3,5,0
+CUST-000042,Noah Lindqvist,noah.lindqvist.42@example.com,+1-422-800-2244,Europe,standard,two-year,electronic_check,False,40,56.63,2085.81,1,8.5,6.6,8,0
+CUST-000043,Marcus Moreau,marcus.moreau.43@example.com,+1-371-237-4580,APAC,standard,one-year,credit_card,True,48,46.03,2329.61,1,19.3,-1.7,8,0
+CUST-000044,Lucas Takahashi,lucas.takahashi.44@example.com,+1-693-248-5772,North America,pro,month-to-month,credit_card,True,3,102.57,294.27,1,16.1,-5.5,9,1
+CUST-000045,Elena Bergman,elena.bergman.45@example.com,+1-560-433-9794,North America,basic,month-to-month,bank_transfer,True,29,32.5,890.65,0,8.0,25.0,4,0
+CUST-000046,Julian Vance,julian.vance.46@example.com,+1-965-970-3134,LATAM,standard,month-to-month,credit_card,True,10,64.91,626.47,0,11.3,-3.3,11,1
+CUST-000047,Zoe Santos,zoe.santos.47@example.com,+1-546-724-6832,North America,pro,month-to-month,credit_card,True,16,126.17,2025.29,0,0.4,-30.5,9,1
+CUST-000048,Hannah Haddad,hannah.haddad.48@example.com,+1-682-968-3607,Europe,standard,one-year,credit_card,True,45,60.3,2552.5,0,18.5,5.4,2,0
+CUST-000049,Owen Santos,owen.santos.49@example.com,+1-324-298-4726,APAC,standard,month-to-month,bank_transfer,True,29,66.11,1986.82,0,12.0,31.5,5,0
+CUST-000050,Liam Grant,liam.grant.50@example.com,+1-501-929-7608,North America,pro,month-to-month,electronic_check,True,9,109.08,991.77,1,15.0,-15.4,6,1
+CUST-000051,Owen Bennett,owen.bennett.51@example.com,+1-379-720-5948,North America,standard,month-to-month,credit_card,True,38,48.63,1955.38,2,7.2,-18.6,12,1
+CUST-000052,Hannah Grant,hannah.grant.52@example.com,+1-844-747-9370,North America,pro,two-year,bank_transfer,False,36,116.56,4169.33,0,14.5,23.9,5,0
+CUST-000053,Camille Santos,camille.santos.53@example.com,+1-586-564-1477,North America,basic,month-to-month,bank_transfer,False,11,27.71,288.51,0,5.5,-2.5,9,0
+CUST-000054,Tessa Bennett,tessa.bennett.54@example.com,+1-528-518-1056,North America,basic,month-to-month,credit_card,True,7,31.87,231.06,0,5.7,6.5,1,1
+CUST-000055,Owen Ferreira,owen.ferreira.55@example.com,+1-301-763-7940,APAC,basic,month-to-month,bank_transfer,False,5,27.84,129.26,1,0.4,0.6,35,1
+CUST-000056,Tessa Nair,tessa.nair.56@example.com,+1-558-372-1179,APAC,standard,two-year,credit_card,True,64,47.97,2921.8,1,9.2,8.5,1,0
+CUST-000057,Claire Chen,claire.chen.57@example.com,+1-829-792-6091,North America,pro,month-to-month,bank_transfer,True,36,109.48,3916.95,0,15.0,30.5,12,0
+CUST-000058,Nadia Moreau,nadia.moreau.58@example.com,+1-518-312-5043,North America,basic,one-year,electronic_check,False,46,21.46,954.68,2,2.4,-12.9,14,0
+CUST-000059,Zoe Ferreira,zoe.ferreira.59@example.com,+1-798-532-7183,North America,pro,month-to-month,bank_transfer,True,31,79.5,2409.96,1,18.0,3.1,8,0
+CUST-000060,Rohan Kowalski,rohan.kowalski.60@example.com,+1-926-463-1036,North America,basic,month-to-month,credit_card,True,35,28.12,998.59,0,5.2,-2.0,6,1
+CUST-000061,Priya Vance,priya.vance.61@example.com,+1-803-952-7359,North America,standard,two-year,electronic_check,False,69,53.33,3860.51,1,3.5,-9.9,11,0
+CUST-000062,Ananya Brooks,ananya.brooks.62@example.com,+1-933-249-2122,Europe,standard,two-year,bank_transfer,True,64,45.02,2964.71,0,13.4,9.8,11,0
+CUST-000063,Liam Sinha,liam.sinha.63@example.com,+1-363-981-5835,North America,basic,month-to-month,credit_card,True,5,36.15,166.54,0,5.6,-7.7,4,1
+CUST-000064,Ethan Bennett,ethan.bennett.64@example.com,+1-675-771-6697,APAC,pro,month-to-month,credit_card,True,8,98.52,789.99,4,20.3,7.0,7,1
+CUST-000065,Ananya Kowalski,ananya.kowalski.65@example.com,+1-747-250-6654,APAC,basic,month-to-month,electronic_check,True,20,22.04,433.57,0,16.5,-26.1,1,0
+CUST-000066,Claire Kowalski,claire.kowalski.66@example.com,+1-505-334-1775,LATAM,standard,month-to-month,electronic_check,False,35,45.33,1678.29,6,13.4,-3.7,6,1
+CUST-000067,Elena Lindqvist,elena.lindqvist.67@example.com,+1-892-789-9065,LATAM,standard,month-to-month,electronic_check,False,24,50.85,1282.98,1,6.5,-5.4,12,1
+CUST-000068,Tessa Ferreira,tessa.ferreira.68@example.com,+1-898-253-1647,Europe,pro,month-to-month,credit_card,False,23,126.87,2792.51,0,16.4,15.9,10,1
+CUST-000069,Leila Okafor,leila.okafor.69@example.com,+1-686-559-3829,North America,pro,one-year,electronic_check,False,25,87.97,2254.52,0,15.0,34.5,3,0
+CUST-000070,Ananya Bergman,ananya.bergman.70@example.com,+1-956-811-9023,North America,standard,one-year,electronic_check,False,56,54.59,2850.51,0,14.5,6.9,2,0
+CUST-000071,Nadia Foster,nadia.foster.71@example.com,+1-616-677-8449,North America,basic,two-year,mailed_check,False,32,32.88,1060.91,1,5.9,39.3,11,0
+CUST-000072,Tessa Dutta,tessa.dutta.72@example.com,+1-521-628-2499,North America,pro,month-to-month,credit_card,False,16,126.42,2090.25,1,9.4,9.4,0,1
+CUST-000073,Noah Moreau,noah.moreau.73@example.com,+1-692-485-8533,LATAM,pro,two-year,credit_card,True,31,119.2,3605.3,0,22.3,43.8,6,0
+CUST-000074,Marcus Rostova,marcus.rostova.74@example.com,+1-216-933-1703,Europe,standard,month-to-month,bank_transfer,True,38,72.37,2700.88,11,0.4,-15.4,10,1
+CUST-000075,Liam Rostova,liam.rostova.75@example.com,+1-519-737-9250,Europe,pro,one-year,credit_card,True,51,98.99,4699.47,0,20.8,13.2,1,0
+CUST-000076,Elena Kowalski,elena.kowalski.76@example.com,+1-205-844-4377,North America,basic,month-to-month,credit_card,True,6,36.52,216.7,0,3.0,1.3,16,1
+CUST-000077,Victor Grant,victor.grant.77@example.com,+1-295-353-8360,Europe,pro,two-year,electronic_check,True,59,109.95,6153.16,1,18.0,-3.5,3,0
+CUST-000078,Zoe Nair,zoe.nair.78@example.com,+1-724-629-3015,North America,pro,month-to-month,electronic_check,False,7,124.75,923.83,0,18.6,-14.3,4,1
+CUST-000079,Elena Chen,elena.chen.79@example.com,+1-604-435-6403,North America,standard,two-year,bank_transfer,False,66,54.18,3522.02,0,11.8,30.9,1,0
+CUST-000080,Rohan Moreau,rohan.moreau.80@example.com,+1-429-967-7663,North America,basic,two-year,bank_transfer,False,68,31.23,2245.44,0,11.4,31.0,2,0
+CUST-000081,Daniel Takahashi,daniel.takahashi.81@example.com,+1-358-227-5818,North America,basic,month-to-month,bank_transfer,False,24,19.88,442.97,1,9.9,1.9,8,1
+CUST-000082,Camille Rostova,camille.rostova.82@example.com,+1-307-438-4785,APAC,basic,two-year,bank_transfer,True,61,27.74,1780.82,1,8.8,22.2,12,0
+CUST-000083,Rohan Grant,rohan.grant.83@example.com,+1-233-858-9378,North America,pro,one-year,electronic_check,True,18,105.43,1837.71,0,18.3,-2.0,3,0
+CUST-000084,Ananya Sinha,ananya.sinha.84@example.com,+1-409-466-4628,North America,standard,month-to-month,credit_card,True,5,50.84,267.43,2,7.7,22.6,6,1
+CUST-000085,Marcus Dutta,marcus.dutta.85@example.com,+1-934-982-8774,North America,pro,month-to-month,mailed_check,False,18,90.32,1639.06,1,20.9,3.2,8,1
+CUST-000086,Claire Moreau,claire.moreau.86@example.com,+1-422-310-7339,North America,basic,one-year,credit_card,True,6,22.13,128.75,2,0.4,5.4,13,1
+CUST-000087,Ananya Takahashi,ananya.takahashi.87@example.com,+1-456-319-9359,LATAM,standard,one-year,electronic_check,True,19,73.74,1367.96,0,6.1,-23.5,2,1
+CUST-000088,Liam Grant,liam.grant.88@example.com,+1-734-880-7185,North America,pro,two-year,bank_transfer,True,16,93.46,1378.23,1,6.7,-7.7,8,0
+CUST-000089,Zoe Kim,zoe.kim.89@example.com,+1-462-343-8327,Europe,pro,month-to-month,electronic_check,False,32,94.52,3092.62,4,5.0,8.2,1,1
+CUST-000090,Claire Patel,claire.patel.90@example.com,+1-491-788-7456,North America,standard,one-year,credit_card,True,50,51.38,2436.61,0,15.4,-29.0,2,0
+CUST-000091,Owen Nair,owen.nair.91@example.com,+1-210-838-7574,North America,standard,two-year,credit_card,True,70,52.08,3445.08,1,9.7,22.7,2,0
+CUST-000092,Maya Sinha,maya.sinha.92@example.com,+1-598-715-7255,North America,standard,month-to-month,credit_card,True,12,46.29,584.62,3,2.8,-2.4,36,1
+CUST-000093,Hannah Dutta,hannah.dutta.93@example.com,+1-935-831-9155,North America,basic,one-year,bank_transfer,True,32,32.38,957.54,0,7.9,-30.9,0,1
+CUST-000094,Ananya Kim,ananya.kim.94@example.com,+1-832-733-5278,North America,enterprise,month-to-month,credit_card,True,10,190.48,1823.47,2,17.2,-21.6,4,1
+CUST-000095,Priya Chen,priya.chen.95@example.com,+1-915-685-8200,Europe,basic,month-to-month,electronic_check,False,14,36.18,519.87,6,6.2,14.8,6,1
+CUST-000096,Camille Santos,camille.santos.96@example.com,+1-789-236-4440,North America,basic,one-year,electronic_check,False,43,22.14,992.89,0,10.1,-5.6,12,1
+CUST-000097,Leila Hayes,leila.hayes.97@example.com,+1-292-580-1450,LATAM,pro,one-year,electronic_check,False,45,88.05,3917.59,0,19.3,17.6,9,0
+CUST-000098,Liam Kowalski,liam.kowalski.98@example.com,+1-534-354-8043,APAC,basic,month-to-month,electronic_check,False,5,20.55,99.92,3,7.5,-5.1,6,0
+CUST-000099,Claire Dutta,claire.dutta.99@example.com,+1-980-247-1458,Europe,basic,month-to-month,credit_card,True,8,38.44,287.72,0,8.1,-10.2,4,0
+CUST-000100,Owen Okafor,owen.okafor.100@example.com,+1-946-273-6433,APAC,pro,two-year,bank_transfer,False,14,82.52,1081.41,0,15.8,-14.2,4,0
+CUST-000101,Rohan Vance,rohan.vance.101@example.com,+1-575-304-6813,LATAM,standard,one-year,electronic_check,False,54,47.0,2572.52,0,8.3,20.9,10,0
+CUST-000102,Camille Takahashi,camille.takahashi.102@example.com,+1-716-838-1968,North America,standard,month-to-month,credit_card,True,15,59.08,843.87,1,6.2,-22.5,1,1
+CUST-000103,Nadia Kim,nadia.kim.103@example.com,+1-475-672-5972,North America,pro,month-to-month,electronic_check,False,33,81.26,2609.16,2,10.8,28.2,12,1
+CUST-000104,Tessa Vance,tessa.vance.104@example.com,+1-733-631-4512,North America,pro,month-to-month,credit_card,True,24,80.15,1927.43,1,15.4,-16.9,10,1
+CUST-000105,Hannah Vance,hannah.vance.105@example.com,+1-677-826-2336,LATAM,basic,month-to-month,credit_card,True,25,22.89,597.65,0,1.0,-6.8,8,0
+CUST-000106,Victor Chen,victor.chen.106@example.com,+1-269-436-5142,North America,enterprise,month-to-month,electronic_check,False,15,164.71,2366.56,4,31.0,-17.1,11,1
+CUST-000107,Victor Rostova,victor.rostova.107@example.com,+1-946-657-6732,North America,standard,two-year,credit_card,True,58,56.25,3136.73,2,13.3,10.9,0,0
+CUST-000108,Zoe Sinha,zoe.sinha.108@example.com,+1-766-222-3574,Europe,enterprise,month-to-month,electronic_check,False,35,158.54,5482.78,1,31.4,-11.8,6,0
+CUST-000109,Maya Foster,maya.foster.109@example.com,+1-669-753-6652,North America,standard,month-to-month,electronic_check,False,19,63.59,1143.85,3,17.6,-29.2,11,1
+CUST-000110,Victor Sinha,victor.sinha.110@example.com,+1-392-271-7418,LATAM,basic,month-to-month,bank_transfer,True,29,24.21,734.19,0,0.4,13.6,44,1
+CUST-000111,Daniel Foster,daniel.foster.111@example.com,+1-255-409-6352,Europe,basic,month-to-month,bank_transfer,True,33,38.53,1311.94,0,6.0,-13.8,6,0
+CUST-000112,Leila Dutta,leila.dutta.112@example.com,+1-743-395-3303,Europe,enterprise,two-year,credit_card,True,60,190.24,11011.85,0,19.9,13.7,10,0
+CUST-000113,Rohan Brooks,rohan.brooks.113@example.com,+1-692-990-6014,Europe,standard,month-to-month,credit_card,True,18,55.74,1061.51,1,21.6,-17.8,1,1
+CUST-000114,Nadia Bennett,nadia.bennett.114@example.com,+1-240-785-7813,North America,standard,month-to-month,mailed_check,False,14,69.07,1019.11,3,19.7,3.7,8,0
+CUST-000115,Victor Nair,victor.nair.115@example.com,+1-852-496-6471,APAC,standard,one-year,credit_card,True,26,72.33,1830.77,0,15.4,24.8,2,1
+CUST-000116,Lucas Kim,lucas.kim.116@example.com,+1-604-577-2136,North America,pro,two-year,electronic_check,True,71,119.97,9008.93,1,25.9,-5.0,11,0
+CUST-000117,Sofia Hayes,sofia.hayes.117@example.com,+1-276-249-6912,North America,pro,month-to-month,electronic_check,False,2,95.17,177.6,1,12.0,-23.6,7,1
+CUST-000118,Claire Ferreira,claire.ferreira.118@example.com,+1-984-382-3777,North America,basic,month-to-month,mailed_check,False,4,37.71,142.36,0,11.2,-17.7,9,1
+CUST-000119,Hannah Okafor,hannah.okafor.119@example.com,+1-473-413-1007,APAC,standard,two-year,electronic_check,True,41,48.32,1993.78,0,15.2,17.2,5,0
+CUST-000120,Maya Moreau,maya.moreau.120@example.com,+1-515-877-6733,North America,enterprise,one-year,mailed_check,False,52,279.99,14660.03,0,31.4,11.0,8,0
+CUST-000121,Leila Mercer,leila.mercer.121@example.com,+1-928-616-2494,Europe,pro,month-to-month,credit_card,True,24,86.16,2166.48,0,12.8,1.0,5,0
+CUST-000122,Leila Haddad,leila.haddad.122@example.com,+1-684-615-2868,North America,basic,two-year,electronic_check,False,65,25.86,1623.15,3,5.2,2.4,3,1
+CUST-000123,Noah Rostova,noah.rostova.123@example.com,+1-750-593-3566,Europe,basic,month-to-month,electronic_check,False,32,24.9,758.32,1,0.4,-21.3,14,1
+CUST-000124,Sofia Sinha,sofia.sinha.124@example.com,+1-304-528-3460,LATAM,standard,one-year,bank_transfer,True,56,55.4,3274.07,0,12.3,12.4,10,0
+CUST-000125,Victor Okafor,victor.okafor.125@example.com,+1-958-555-9838,APAC,pro,month-to-month,electronic_check,False,2,127.56,250.67,0,19.1,-2.1,7,1
+CUST-000126,Rohan Foster,rohan.foster.126@example.com,+1-587-694-7305,North America,basic,month-to-month,bank_transfer,True,32,27.62,885.01,1,9.9,23.6,11,1
+CUST-000127,Daniel Mercer,daniel.mercer.127@example.com,+1-598-521-7854,LATAM,standard,month-to-month,electronic_check,True,29,54.69,1624.63,0,6.1,17.8,10,0
+CUST-000128,Tessa Haddad,tessa.haddad.128@example.com,+1-598-902-4098,North America,pro,month-to-month,bank_transfer,True,6,85.03,505.52,0,20.6,1.0,0,1
+CUST-000129,Zoe Dutta,zoe.dutta.129@example.com,+1-855-517-2834,North America,basic,month-to-month,bank_transfer,True,33,33.15,1050.44,3,5.1,-22.9,1,1
+CUST-000130,Sofia Hayes,sofia.hayes.130@example.com,+1-901-362-7126,North America,standard,two-year,bank_transfer,True,33,66.82,2068.4,2,13.4,-2.5,2,1
+CUST-000131,Rohan Brooks,rohan.brooks.131@example.com,+1-390-653-8573,North America,standard,month-to-month,mailed_check,False,31,47.1,1420.51,2,3.3,-23.5,14,0
+CUST-000132,Ananya Foster,ananya.foster.132@example.com,+1-415-963-8713,Europe,enterprise,two-year,credit_card,True,24,169.42,3944.66,0,20.1,0.4,1,0
+CUST-000133,Lucas Dutta,lucas.dutta.133@example.com,+1-761-230-9143,APAC,basic,two-year,electronic_check,False,16,25.07,402.58,1,18.6,-38.5,4,0
+CUST-000134,Elena Hayes,elena.hayes.134@example.com,+1-646-450-9764,LATAM,standard,month-to-month,electronic_check,False,19,58.66,1107.78,2,12.2,35.0,7,1
+CUST-000135,Ananya Haddad,ananya.haddad.135@example.com,+1-788-699-2738,North America,enterprise,month-to-month,bank_transfer,True,37,176.37,6608.23,1,23.2,-2.1,7,0
+CUST-000136,Camille Haddad,camille.haddad.136@example.com,+1-962-842-5294,APAC,basic,month-to-month,electronic_check,False,17,38.49,670.78,0,8.1,-34.6,4,1
+CUST-000137,Owen Kim,owen.kim.137@example.com,+1-285-615-9920,North America,standard,month-to-month,bank_transfer,False,28,73.19,1907.63,2,10.6,4.1,4,1
+CUST-000138,Julian Rostova,julian.rostova.138@example.com,+1-386-918-9044,APAC,enterprise,one-year,mailed_check,False,29,216.72,6227.89,0,23.7,-5.4,0,0
+CUST-000139,Daniel Mercer,daniel.mercer.139@example.com,+1-336-232-4363,North America,standard,month-to-month,mailed_check,False,32,47.36,1583.42,4,6.9,2.4,11,0
+CUST-000140,Ethan Moreau,ethan.moreau.140@example.com,+1-559-454-4301,LATAM,basic,month-to-month,bank_transfer,True,20,36.44,689.77,0,8.0,4.8,2,1
+CUST-000141,Ethan Brooks,ethan.brooks.141@example.com,+1-592-638-2884,North America,basic,month-to-month,credit_card,True,15,33.12,495.11,4,3.1,25.5,11,1
+CUST-000142,Daniel Chen,daniel.chen.142@example.com,+1-563-916-3202,North America,basic,one-year,bank_transfer,True,51,38.81,1927.06,0,10.1,26.2,2,0
+CUST-000143,Lucas Okafor,lucas.okafor.143@example.com,+1-970-752-5001,Europe,standard,month-to-month,electronic_check,False,14,69.8,918.02,4,5.8,0.4,2,0
+CUST-000144,Hannah Nair,hannah.nair.144@example.com,+1-434-524-8742,APAC,basic,month-to-month,electronic_check,False,16,36.91,608.38,1,7.4,-3.3,6,1
+CUST-000145,Liam Rostova,liam.rostova.145@example.com,+1-812-547-6921,North America,basic,one-year,electronic_check,False,32,29.19,949.98,0,3.5,-3.1,28,1
+CUST-000146,Priya Vance,priya.vance.146@example.com,+1-389-894-2651,LATAM,pro,two-year,electronic_check,False,32,96.52,3080.47,0,13.7,36.3,9,0
+CUST-000147,Victor Mercer,victor.mercer.147@example.com,+1-480-229-9775,North America,enterprise,two-year,mailed_check,False,28,244.65,6867.96,0,24.6,-0.6,1,0
+CUST-000148,Maya Bergman,maya.bergman.148@example.com,+1-468-802-3088,North America,pro,two-year,electronic_check,False,59,108.54,6766.97,0,14.0,28.7,11,0
+CUST-000149,Noah Brooks,noah.brooks.149@example.com,+1-523-347-1962,North America,pro,month-to-month,credit_card,True,13,94.56,1260.02,2,9.8,1.6,0,1
+CUST-000150,Zoe Grant,zoe.grant.150@example.com,+1-262-261-2833,LATAM,basic,two-year,credit_card,True,45,37.86,1747.83,0,10.5,8.6,5,0
+CUST-000151,Ananya Nair,ananya.nair.151@example.com,+1-213-298-8412,North America,standard,one-year,credit_card,True,26,69.03,1854.69,0,10.0,37.8,5,0
+CUST-000152,Marcus Mercer,marcus.mercer.152@example.com,+1-788-231-1082,APAC,pro,month-to-month,electronic_check,True,36,84.79,2989.28,0,19.0,19.2,1,0
+CUST-000153,Ananya Dutta,ananya.dutta.153@example.com,+1-588-845-6845,LATAM,pro,one-year,electronic_check,False,29,110.28,3147.85,1,16.4,16.9,1,0
+CUST-000154,Ethan Sinha,ethan.sinha.154@example.com,+1-696-531-6986,LATAM,basic,month-to-month,electronic_check,False,3,37.65,108.49,1,0.4,18.3,29,1
+CUST-000155,Owen Mercer,owen.mercer.155@example.com,+1-806-477-5506,APAC,standard,month-to-month,credit_card,True,37,56.72,2209.08,6,11.9,-2.8,0,1
+CUST-000156,Victor Dutta,victor.dutta.156@example.com,+1-548-641-2001,North America,standard,month-to-month,electronic_check,False,10,64.47,638.36,0,12.4,-7.3,1,1
+CUST-000157,Priya Chen,priya.chen.157@example.com,+1-862-977-2853,North America,standard,month-to-month,credit_card,True,22,71.69,1615.75,1,15.3,6.5,9,0
+CUST-000158,Camille Kim,camille.kim.158@example.com,+1-395-686-7952,Europe,pro,one-year,credit_card,False,37,95.82,3677.25,0,13.3,-21.9,4,0
+CUST-000159,Sofia Mercer,sofia.mercer.159@example.com,+1-703-355-7291,APAC,basic,month-to-month,bank_transfer,True,5,36.96,192.89,0,10.8,17.9,8,0
+CUST-000160,Victor Sinha,victor.sinha.160@example.com,+1-392-819-6451,Europe,standard,one-year,mailed_check,False,17,49.08,811.67,0,17.0,-4.0,1,0
+CUST-000161,Noah Patel,noah.patel.161@example.com,+1-935-342-8452,Europe,standard,two-year,credit_card,True,24,47.61,1192.87,0,11.6,-6.1,3,0
+CUST-000162,Ethan Santos,ethan.santos.162@example.com,+1-591-546-5195,APAC,standard,two-year,credit_card,True,31,60.97,1824.43,2,5.0,2.8,2,0
+CUST-000163,Priya Chen,priya.chen.163@example.com,+1-889-387-6427,Europe,standard,month-to-month,credit_card,True,21,67.27,1483.55,7,14.8,-14.4,9,1
+CUST-000164,Rohan Dutta,rohan.dutta.164@example.com,+1-957-666-9914,APAC,basic,month-to-month,bank_transfer,True,23,30.32,671.95,0,2.9,-19.8,40,1
+CUST-000165,Daniel Patel,daniel.patel.165@example.com,+1-638-877-5390,North America,standard,one-year,credit_card,True,50,49.29,2548.12,0,10.7,-0.2,1,0
+CUST-000166,Lucas Santos,lucas.santos.166@example.com,+1-383-491-2450,North America,basic,month-to-month,bank_transfer,True,19,37.65,755.98,5,17.8,-36.2,6,1
+CUST-000167,Victor Bennett,victor.bennett.167@example.com,+1-310-734-5538,North America,pro,one-year,credit_card,True,6,86.63,500.27,1,19.7,1.7,7,0
+CUST-000168,Claire Bergman,claire.bergman.168@example.com,+1-793-359-1136,North America,pro,month-to-month,bank_transfer,False,1,82.76,77.55,1,8.0,-29.3,7,1
+CUST-000169,Victor Brooks,victor.brooks.169@example.com,+1-969-465-1821,North America,standard,month-to-month,electronic_check,False,36,52.52,1762.89,1,6.8,11.8,9,1
+CUST-000170,Mateo Okafor,mateo.okafor.170@example.com,+1-839-831-2398,Europe,standard,month-to-month,credit_card,True,27,54.46,1535.11,0,10.9,47.5,10,0
+CUST-000171,Noah Lindqvist,noah.lindqvist.171@example.com,+1-711-403-5097,Europe,basic,month-to-month,mailed_check,False,13,30.01,404.57,3,0.4,-29.7,32,1
+CUST-000172,Mateo Okafor,mateo.okafor.172@example.com,+1-620-960-2396,LATAM,basic,one-year,electronic_check,False,35,24.41,882.85,0,7.7,29.5,3,0
+CUST-000173,Elena Chen,elena.chen.173@example.com,+1-833-712-4733,North America,basic,month-to-month,electronic_check,False,32,37.23,1193.55,3,0.4,8.3,41,0
+CUST-000174,Maya Rostova,maya.rostova.174@example.com,+1-440-870-7348,North America,pro,month-to-month,bank_transfer,True,18,79.99,1342.28,0,12.6,-9.8,3,0
+CUST-000175,Noah Kim,noah.kim.175@example.com,+1-436-791-3025,North America,enterprise,month-to-month,credit_card,False,4,276.42,1072.31,3,25.2,-15.4,9,1
+CUST-000176,Noah Takahashi,noah.takahashi.176@example.com,+1-919-763-6662,North America,enterprise,month-to-month,electronic_check,False,2,191.73,399.94,1,20.0,-10.0,8,0
+CUST-000177,Tessa Mercer,tessa.mercer.177@example.com,+1-282-373-2172,APAC,standard,one-year,electronic_check,False,36,46.36,1555.35,8,4.9,6.2,25,1
+CUST-000178,Ananya Alvarez,ananya.alvarez.178@example.com,+1-583-937-9022,Europe,standard,month-to-month,electronic_check,True,33,52.49,1617.7,3,20.3,18.1,4,0
+CUST-000179,Aarav Dutta,aarav.dutta.179@example.com,+1-748-230-3451,APAC,pro,one-year,electronic_check,True,50,92.52,4826.44,0,16.8,3.3,11,0
+CUST-000180,Aarav Nair,aarav.nair.180@example.com,+1-919-508-2786,North America,basic,month-to-month,credit_card,True,21,34.67,704.62,4,10.2,12.7,3,1
+CUST-000181,Victor Bennett,victor.bennett.181@example.com,+1-700-687-5919,APAC,standard,month-to-month,credit_card,True,10,49.06,510.71,1,10.6,18.3,0,0
+CUST-000182,Hannah Santos,hannah.santos.182@example.com,+1-240-974-4123,North America,basic,one-year,credit_card,True,43,19.89,852.2,0,12.6,-6.4,3,0
+CUST-000183,Victor Kowalski,victor.kowalski.183@example.com,+1-301-644-6119,LATAM,enterprise,month-to-month,electronic_check,False,1,215.67,209.71,1,17.7,9.9,6,1
+CUST-000184,Elena Moreau,elena.moreau.184@example.com,+1-280-831-5643,North America,enterprise,month-to-month,credit_card,True,32,178.03,5433.02,3,21.7,2.1,9,1
+CUST-000185,Elena Takahashi,elena.takahashi.185@example.com,+1-982-640-1501,North America,pro,month-to-month,credit_card,False,23,91.92,2192.05,1,17.2,-27.0,1,1
+CUST-000186,Hannah Patel,hannah.patel.186@example.com,+1-764-606-5151,North America,standard,month-to-month,credit_card,True,16,59.06,913.24,14,3.8,20.3,21,1
+CUST-000187,Nadia Nair,nadia.nair.187@example.com,+1-334-446-3546,Europe,pro,month-to-month,mailed_check,False,31,128.01,3783.03,0,23.8,38.0,3,0
+CUST-000188,Lucas Brooks,lucas.brooks.188@example.com,+1-965-518-9864,APAC,pro,month-to-month,bank_transfer,False,5,91.35,439.95,6,10.1,55.9,4,1
+CUST-000189,Julian Sinha,julian.sinha.189@example.com,+1-708-332-9315,North America,basic,month-to-month,electronic_check,False,29,26.6,734.82,0,11.0,-2.8,11,1
+CUST-000190,Lucas Bergman,lucas.bergman.190@example.com,+1-859-631-4801,APAC,pro,month-to-month,credit_card,False,13,89.14,1094.39,1,21.1,1.8,4,0
+CUST-000191,Hannah Lindqvist,hannah.lindqvist.191@example.com,+1-698-864-3623,North America,standard,month-to-month,electronic_check,True,11,59.17,677.13,2,6.8,-31.6,11,1
+CUST-000192,Marcus Sinha,marcus.sinha.192@example.com,+1-557-979-4242,APAC,pro,two-year,electronic_check,True,33,108.47,3511.81,0,9.5,23.6,1,0
+CUST-000193,Nadia Hayes,nadia.hayes.193@example.com,+1-686-946-2612,APAC,basic,month-to-month,electronic_check,False,10,21.86,204.62,1,8.9,3.9,5,0
+CUST-000194,Marcus Patel,marcus.patel.194@example.com,+1-730-749-3208,Europe,basic,month-to-month,bank_transfer,True,35,31.48,1118.03,0,5.9,3.6,6,0
+CUST-000195,Claire Okafor,claire.okafor.195@example.com,+1-406-378-5117,APAC,pro,month-to-month,bank_transfer,True,31,118.36,3711.39,2,11.2,-8.0,8,1
+CUST-000196,Ethan Brooks,ethan.brooks.196@example.com,+1-429-895-9036,LATAM,standard,month-to-month,credit_card,True,20,49.21,958.85,1,0.4,21.6,34,1
+CUST-000197,Liam Mercer,liam.mercer.197@example.com,+1-652-461-6243,APAC,basic,month-to-month,credit_card,False,11,38.92,427.03,1,3.4,-8.6,24,1
+CUST-000198,Zoe Brooks,zoe.brooks.198@example.com,+1-516-368-6083,North America,enterprise,month-to-month,electronic_check,False,15,279.87,4190.46,3,18.4,8.5,2,1
+CUST-000199,Leila Rostova,leila.rostova.199@example.com,+1-236-901-3523,Europe,standard,two-year,credit_card,True,37,46.58,1656.31,0,12.7,3.6,7,0
+CUST-000200,Noah Grant,noah.grant.200@example.com,+1-346-957-8601,North America,basic,two-year,electronic_check,False,56,28.02,1618.22,1,8.5,13.4,6,0
+CUST-000201,Julian Haddad,julian.haddad.201@example.com,+1-246-518-1205,Europe,basic,month-to-month,credit_card,True,2,27.36,54.47,2,7.6,-1.7,4,1
+CUST-000202,Marcus Mercer,marcus.mercer.202@example.com,+1-493-279-9059,North America,pro,month-to-month,electronic_check,True,15,85.93,1298.47,2,22.3,4.6,5,1
+CUST-000203,Liam Ferreira,liam.ferreira.203@example.com,+1-576-568-9160,Europe,standard,month-to-month,bank_transfer,True,10,52.93,493.35,2,18.5,29.5,4,0
+CUST-000204,Nadia Kim,nadia.kim.204@example.com,+1-515-297-6635,APAC,standard,two-year,bank_transfer,True,37,55.4,1896.9,1,10.0,3.4,12,0
+CUST-000205,Daniel Kowalski,daniel.kowalski.205@example.com,+1-233-815-5792,Europe,pro,one-year,electronic_check,False,11,88.86,965.81,0,16.1,11.4,10,0
+CUST-000206,Nadia Nair,nadia.nair.206@example.com,+1-941-665-7693,North America,pro,one-year,electronic_check,False,22,91.98,1947.65,1,17.7,-3.6,12,0
+CUST-000207,Priya Chen,priya.chen.207@example.com,+1-755-420-8576,North America,pro,month-to-month,electronic_check,False,20,106.7,2213.72,3,3.0,-8.2,36,1
+CUST-000208,Maya Haddad,maya.haddad.208@example.com,+1-257-990-3575,LATAM,standard,month-to-month,electronic_check,False,7,55.75,385.83,0,10.9,-9.4,2,0
+CUST-000209,Owen Grant,owen.grant.209@example.com,+1-555-323-6737,North America,standard,month-to-month,credit_card,False,31,58.36,1752.31,0,13.9,-20.2,11,1
+CUST-000210,Julian Patel,julian.patel.210@example.com,+1-737-512-8725,APAC,basic,month-to-month,bank_transfer,True,13,35.86,484.68,2,8.3,-2.1,5,1
+CUST-000211,Sofia Kim,sofia.kim.211@example.com,+1-332-785-9141,Europe,enterprise,one-year,bank_transfer,True,29,256.03,7136.44,1,22.1,-8.2,6,0
+CUST-000212,Lucas Hayes,lucas.hayes.212@example.com,+1-222-268-3112,APAC,pro,two-year,electronic_check,False,65,116.21,7159.91,0,14.5,8.1,8,0
+CUST-000213,Ethan Brooks,ethan.brooks.213@example.com,+1-537-850-1429,North America,standard,month-to-month,bank_transfer,True,36,47.58,1751.28,2,2.0,-8.5,21,1
+CUST-000214,Liam Rostova,liam.rostova.214@example.com,+1-583-678-2784,Europe,standard,one-year,electronic_check,True,9,73.11,644.92,1,14.4,6.3,5,0
+CUST-000215,Zoe Ferreira,zoe.ferreira.215@example.com,+1-361-246-4144,North America,basic,month-to-month,electronic_check,True,29,35.31,944.31,1,7.5,21.5,8,1
+CUST-000216,Daniel Mercer,daniel.mercer.216@example.com,+1-800-702-4429,North America,basic,one-year,mailed_check,False,10,22.88,210.89,0,11.9,9.5,6,0
+CUST-000217,Mateo Dutta,mateo.dutta.217@example.com,+1-709-260-7257,Europe,standard,month-to-month,bank_transfer,True,8,60.45,512.44,4,14.1,19.1,12,1
+CUST-000218,Julian Nair,julian.nair.218@example.com,+1-682-526-1440,APAC,enterprise,month-to-month,credit_card,True,19,179.44,3333.76,1,16.2,-13.8,10,1
+CUST-000219,Sofia Bergman,sofia.bergman.219@example.com,+1-334-240-6101,Europe,standard,month-to-month,bank_transfer,True,37,70.28,2610.87,0,14.6,-1.0,7,1
+CUST-000220,Lucas Sinha,lucas.sinha.220@example.com,+1-420-220-5246,LATAM,standard,month-to-month,electronic_check,False,12,48.95,575.38,2,0.4,1.4,11,1
+CUST-000221,Julian Brooks,julian.brooks.221@example.com,+1-713-441-9426,APAC,basic,one-year,credit_card,False,50,37.71,1772.55,0,8.8,0.5,11,0
+CUST-000222,Camille Patel,camille.patel.222@example.com,+1-725-714-7354,North America,basic,two-year,credit_card,True,29,35.13,1039.84,1,13.2,-2.3,1,0
+CUST-000223,Rohan Santos,rohan.santos.223@example.com,+1-756-479-1952,Europe,standard,month-to-month,bank_transfer,True,27,58.53,1536.24,0,14.0,-24.7,7,1
+CUST-000224,Maya Hayes,maya.hayes.224@example.com,+1-585-434-2592,LATAM,pro,month-to-month,credit_card,False,25,86.78,2216.26,1,9.3,4.3,9,0
+CUST-000225,Daniel Santos,daniel.santos.225@example.com,+1-212-683-8277,Europe,standard,month-to-month,bank_transfer,True,26,49.9,1254.75,1,11.9,37.5,1,0
+CUST-000226,Rohan Patel,rohan.patel.226@example.com,+1-655-907-4291,APAC,standard,month-to-month,credit_card,True,34,46.32,1635.91,3,3.4,14.7,32,1
+CUST-000227,Maya Takahashi,maya.takahashi.227@example.com,+1-484-469-1703,LATAM,standard,one-year,credit_card,True,16,69.07,1109.71,0,12.4,-9.5,4,0
+CUST-000228,Leila Bergman,leila.bergman.228@example.com,+1-943-838-9341,APAC,enterprise,month-to-month,bank_transfer,True,28,153.14,4395.76,2,19.9,-17.2,2,0
+CUST-000229,Ananya Patel,ananya.patel.229@example.com,+1-250-566-3336,LATAM,standard,month-to-month,bank_transfer,True,22,68.58,1452.03,0,11.0,-25.9,10,0
+CUST-000230,Maya Vance,maya.vance.230@example.com,+1-235-385-4994,APAC,basic,month-to-month,bank_transfer,False,28,26.84,758.55,0,8.0,-1.9,4,0
+CUST-000231,Aarav Bergman,aarav.bergman.231@example.com,+1-212-457-2052,LATAM,standard,month-to-month,credit_card,True,9,59.4,515.98,2,0.4,-7.4,26,1
+CUST-000232,Owen Brooks,owen.brooks.232@example.com,+1-787-579-4486,APAC,pro,month-to-month,electronic_check,True,5,121.89,617.81,2,20.5,-18.2,10,0
+CUST-000233,Zoe Okafor,zoe.okafor.233@example.com,+1-707-743-2900,North America,standard,one-year,credit_card,True,15,55.44,819.41,2,21.3,5.7,2,0
+CUST-000234,Mateo Foster,mateo.foster.234@example.com,+1-538-510-2823,North America,standard,month-to-month,credit_card,False,14,46.58,617.5,5,16.1,-22.0,2,0
+CUST-000235,Sofia Chen,sofia.chen.235@example.com,+1-938-890-7507,APAC,standard,month-to-month,electronic_check,False,30,62.41,1751.82,2,11.9,24.1,6,1
+CUST-000236,Noah Nair,noah.nair.236@example.com,+1-536-857-9359,LATAM,standard,month-to-month,mailed_check,False,14,59.09,800.24,3,15.8,10.5,11,1
+CUST-000237,Maya Nair,maya.nair.237@example.com,+1-720-243-2441,North America,basic,two-year,credit_card,True,32,32.58,964.45,0,6.2,-6.4,10,0
+CUST-000238,Nadia Ferreira,nadia.ferreira.238@example.com,+1-900-946-2337,North America,basic,one-year,bank_transfer,True,23,25.06,569.75,0,10.7,23.5,4,0
+CUST-000239,Ananya Dutta,ananya.dutta.239@example.com,+1-676-363-2548,Europe,pro,month-to-month,electronic_check,False,27,82.53,2064.11,1,10.4,1.8,12,0
+CUST-000240,Lucas Grant,lucas.grant.240@example.com,+1-799-391-2652,APAC,pro,two-year,electronic_check,False,55,90.69,4973.31,0,13.1,7.6,2,0
+CUST-000241,Nadia Bergman,nadia.bergman.241@example.com,+1-730-528-2069,Europe,basic,two-year,electronic_check,True,53,26.06,1366.37,0,20.0,-0.2,11,0
+CUST-000242,Marcus Santos,marcus.santos.242@example.com,+1-708-861-5462,Europe,standard,two-year,credit_card,False,36,55.72,1940.8,2,1.9,-2.1,19,0
+CUST-000243,Claire Moreau,claire.moreau.243@example.com,+1-721-625-3156,APAC,basic,month-to-month,credit_card,True,32,37.05,1212.01,4,0.4,8.8,45,1
+CUST-000244,Lucas Takahashi,lucas.takahashi.244@example.com,+1-315-637-2990,North America,standard,one-year,bank_transfer,True,55,65.99,3713.12,0,11.9,8.1,4,0
+CUST-000245,Nadia Rostova,nadia.rostova.245@example.com,+1-987-294-7786,Europe,standard,month-to-month,credit_card,False,27,63.34,1709.24,1,2.1,-2.8,17,1
+CUST-000246,Mateo Rostova,mateo.rostova.246@example.com,+1-901-529-6226,North America,pro,one-year,electronic_check,True,28,105.59,3082.3,1,24.2,-2.5,10,0
+CUST-000247,Claire Sinha,claire.sinha.247@example.com,+1-682-462-3810,APAC,basic,month-to-month,bank_transfer,True,4,24.18,91.02,3,0.4,-13.7,24,1
+CUST-000248,Ethan Takahashi,ethan.takahashi.248@example.com,+1-472-552-8919,Europe,standard,two-year,electronic_check,True,59,68.98,4149.21,0,9.9,1.7,6,0
+CUST-000249,Julian Kim,julian.kim.249@example.com,+1-764-254-1977,North America,pro,month-to-month,mailed_check,False,19,82.91,1497.29,2,16.4,-12.2,3,1
+CUST-000250,Victor Santos,victor.santos.250@example.com,+1-851-798-3335,Europe,standard,two-year,electronic_check,True,60,48.85,2974.15,2,3.2,32.6,44,0
+CUST-000251,Ethan Grant,ethan.grant.251@example.com,+1-833-796-9619,North America,standard,month-to-month,mailed_check,False,29,45.69,1219.07,4,13.5,-25.4,1,1
+CUST-000252,Priya Haddad,priya.haddad.252@example.com,+1-295-279-1314,APAC,basic,one-year,credit_card,True,54,30.3,1566.1,0,6.4,27.5,5,0
+CUST-000253,Rohan Nair,rohan.nair.253@example.com,+1-695-274-7997,Europe,basic,two-year,bank_transfer,True,17,24.78,424.43,0,9.7,-16.3,5,1
+CUST-000254,Victor Vance,victor.vance.254@example.com,+1-745-861-9024,North America,basic,month-to-month,credit_card,True,5,33.48,170.07,0,11.1,0.4,9,0
+CUST-000255,Rohan Lindqvist,rohan.lindqvist.255@example.com,+1-745-837-3029,North America,standard,two-year,electronic_check,False,52,72.57,3674.68,0,12.9,12.0,7,0
+CUST-000256,Noah Brooks,noah.brooks.256@example.com,+1-293-708-2581,Europe,enterprise,one-year,bank_transfer,True,32,157.03,4935.66,0,23.7,-0.8,4,0
+CUST-000257,Camille Bennett,camille.bennett.257@example.com,+1-546-381-3069,LATAM,standard,one-year,mailed_check,False,30,69.89,1992.34,0,6.7,-17.4,12,0
+CUST-000258,Noah Sinha,noah.sinha.258@example.com,+1-821-315-5351,Europe,pro,one-year,electronic_check,True,28,107.46,3015.17,1,17.2,32.7,4,0
+CUST-000259,Owen Moreau,owen.moreau.259@example.com,+1-922-442-3977,Europe,pro,month-to-month,credit_card,True,12,128.16,1553.26,0,3.7,14.6,36,1
+CUST-000260,Hannah Moreau,hannah.moreau.260@example.com,+1-953-635-3788,North America,basic,month-to-month,bank_transfer,True,37,19.29,736.82,4,0.4,8.6,17,1
+CUST-000261,Sofia Alvarez,sofia.alvarez.261@example.com,+1-320-432-7316,Europe,enterprise,month-to-month,credit_card,True,33,154.16,5233.42,1,11.4,-10.5,5,1
+CUST-000262,Camille Patel,camille.patel.262@example.com,+1-365-217-1368,APAC,standard,two-year,credit_card,False,29,53.16,1451.8,0,12.2,-2.5,3,1
+CUST-000263,Aarav Alvarez,aarav.alvarez.263@example.com,+1-545-658-6587,Europe,pro,one-year,electronic_check,False,17,104.57,1753.28,2,19.0,-4.2,2,0
+CUST-000264,Noah Patel,noah.patel.264@example.com,+1-808-987-4750,APAC,basic,one-year,credit_card,False,25,19.62,494.7,0,5.9,9.0,1,0
+CUST-000265,Zoe Foster,zoe.foster.265@example.com,+1-905-338-7116,LATAM,basic,one-year,electronic_check,False,44,35.18,1522.39,0,7.9,41.1,1,0
+CUST-000266,Zoe Patel,zoe.patel.266@example.com,+1-460-759-7310,North America,basic,two-year,credit_card,False,58,19.11,1039.61,0,9.0,-34.7,3,0
+CUST-000267,Mateo Santos,mateo.santos.267@example.com,+1-563-982-3281,North America,pro,month-to-month,credit_card,False,13,97.68,1264.23,0,10.6,-7.0,3,1
+CUST-000268,Daniel Hayes,daniel.hayes.268@example.com,+1-233-757-8613,North America,standard,two-year,electronic_check,False,24,65.17,1551.39,0,10.1,-5.2,6,0
+CUST-000269,Elena Takahashi,elena.takahashi.269@example.com,+1-841-253-4415,Europe,basic,two-year,credit_card,True,20,36.96,734.92,0,11.6,21.1,5,0
+CUST-000270,Mateo Patel,mateo.patel.270@example.com,+1-709-612-1994,LATAM,enterprise,two-year,bank_transfer,True,28,208.82,5740.25,1,26.2,23.8,4,0
+CUST-000271,Mateo Dutta,mateo.dutta.271@example.com,+1-256-373-1292,Europe,standard,month-to-month,bank_transfer,True,21,69.93,1478.03,0,11.6,-16.2,4,0
+CUST-000272,Owen Haddad,owen.haddad.272@example.com,+1-227-652-5390,North America,enterprise,month-to-month,bank_transfer,True,35,213.66,7168.43,0,18.4,-0.8,3,0
+CUST-000273,Daniel Nair,daniel.nair.273@example.com,+1-935-621-8663,North America,pro,one-year,bank_transfer,True,28,101.3,2855.74,0,22.0,6.0,1,0
+CUST-000274,Claire Bennett,claire.bennett.274@example.com,+1-384-250-6186,APAC,standard,one-year,credit_card,True,26,55.06,1320.93,0,7.4,-11.1,2,1
+CUST-000275,Daniel Ferreira,daniel.ferreira.275@example.com,+1-500-437-7032,APAC,pro,two-year,credit_card,True,29,115.98,3411.13,0,25.3,-12.7,9,0
+CUST-000276,Zoe Alvarez,zoe.alvarez.276@example.com,+1-922-452-7062,North America,standard,month-to-month,electronic_check,False,37,51.78,1879.59,0,15.9,32.3,3,0
+CUST-000277,Tessa Kowalski,tessa.kowalski.277@example.com,+1-307-659-4104,Europe,basic,two-year,credit_card,True,22,33.9,734.18,3,12.4,-5.9,5,0
+CUST-000278,Maya Mercer,maya.mercer.278@example.com,+1-919-872-1588,North America,standard,two-year,mailed_check,False,63,66.34,4326.15,0,14.9,-14.7,3,0
+CUST-000279,Rohan Santos,rohan.santos.279@example.com,+1-945-907-1536,Europe,standard,month-to-month,mailed_check,False,8,69.15,526.2,1,14.4,-2.7,7,0
+CUST-000280,Daniel Takahashi,daniel.takahashi.280@example.com,+1-675-909-3766,APAC,standard,month-to-month,bank_transfer,False,20,73.84,1492.38,0,6.9,-14.9,9,0
+CUST-000281,Julian Foster,julian.foster.281@example.com,+1-828-215-4282,APAC,enterprise,month-to-month,bank_transfer,True,38,198.58,7882.49,1,19.7,32.6,3,0
+CUST-000282,Ananya Ferreira,ananya.ferreira.282@example.com,+1-568-580-3997,APAC,enterprise,two-year,credit_card,True,58,202.85,11983.23,0,14.8,-0.0,4,0
+CUST-000283,Maya Ferreira,maya.ferreira.283@example.com,+1-425-215-8362,North America,standard,month-to-month,mailed_check,False,8,66.86,520.22,3,12.9,-14.3,3,1
+CUST-000284,Sofia Kim,sofia.kim.284@example.com,+1-200-712-9160,Europe,pro,two-year,credit_card,True,68,118.41,8052.27,0,9.9,21.2,7,0
+CUST-000285,Owen Sinha,owen.sinha.285@example.com,+1-625-356-6627,North America,pro,two-year,mailed_check,False,18,110.41,2056.22,1,18.8,27.4,8,0
+CUST-000286,Lucas Chen,lucas.chen.286@example.com,+1-473-400-9146,North America,enterprise,two-year,mailed_check,False,22,229.38,4804.95,1,30.7,3.6,5,1
+CUST-000287,Tessa Grant,tessa.grant.287@example.com,+1-576-690-3388,APAC,enterprise,month-to-month,bank_transfer,True,23,169.08,3630.18,1,31.5,-23.0,5,1
+CUST-000288,Marcus Santos,marcus.santos.288@example.com,+1-887-650-5382,North America,basic,month-to-month,electronic_check,False,15,31.94,497.91,0,6.5,-15.6,8,1
+CUST-000289,Tessa Alvarez,tessa.alvarez.289@example.com,+1-236-575-6280,North America,pro,month-to-month,bank_transfer,True,18,112.94,1989.45,1,15.4,-12.5,7,0
+CUST-000290,Leila Nair,leila.nair.290@example.com,+1-256-884-9882,APAC,pro,one-year,bank_transfer,True,20,104.72,2009.22,1,20.9,-52.9,10,0
+CUST-000291,Ananya Nair,ananya.nair.291@example.com,+1-535-971-6480,LATAM,basic,two-year,bank_transfer,True,38,31.36,1250.95,1,0.4,-15.2,30,0
+CUST-000292,Mateo Brooks,mateo.brooks.292@example.com,+1-253-931-6468,North America,enterprise,month-to-month,bank_transfer,True,5,292.65,1477.86,2,10.4,2.2,9,1
+CUST-000293,Victor Dutta,victor.dutta.293@example.com,+1-294-696-2818,LATAM,pro,month-to-month,mailed_check,False,18,118.5,2112.44,1,12.2,1.4,1,0
+CUST-000294,Hannah Hayes,hannah.hayes.294@example.com,+1-610-661-5799,North America,standard,month-to-month,electronic_check,True,15,65.15,977.43,2,9.3,10.5,0,1
+CUST-000295,Tessa Vance,tessa.vance.295@example.com,+1-676-396-3558,North America,basic,month-to-month,bank_transfer,True,22,35.91,792.66,0,4.0,14.5,19,1
+CUST-000296,Nadia Rostova,nadia.rostova.296@example.com,+1-954-504-4166,LATAM,basic,two-year,electronic_check,True,71,26.67,1948.31,0,12.0,4.4,6,0
+CUST-000297,Liam Dutta,liam.dutta.297@example.com,+1-885-998-1497,LATAM,basic,one-year,mailed_check,False,49,36.47,1664.47,0,11.4,-12.7,1,0
+CUST-000298,Rohan Kowalski,rohan.kowalski.298@example.com,+1-688-735-5671,North America,basic,one-year,credit_card,True,20,28.2,531.02,0,6.1,-32.0,10,0
+CUST-000299,Priya Patel,priya.patel.299@example.com,+1-471-761-6652,APAC,enterprise,one-year,credit_card,True,29,231.27,6726.18,0,20.4,21.7,11,0
+CUST-000300,Owen Dutta,owen.dutta.300@example.com,+1-450-979-6302,LATAM,pro,one-year,bank_transfer,True,19,94.13,1766.6,1,25.0,2.8,1,0
+CUST-000301,Maya Santos,maya.santos.301@example.com,+1-593-289-5716,North America,basic,month-to-month,credit_card,True,12,24.31,304.66,4,7.9,-20.5,12,1
+CUST-000302,Liam Brooks,liam.brooks.302@example.com,+1-973-576-1621,North America,enterprise,month-to-month,credit_card,True,22,265.02,5709.29,2,20.6,-26.8,3,1
+CUST-000303,Julian Kowalski,julian.kowalski.303@example.com,+1-757-270-3044,North America,standard,month-to-month,mailed_check,False,27,57.87,1532.73,1,8.0,-20.6,2,1
+CUST-000304,Noah Patel,noah.patel.304@example.com,+1-628-972-1404,Europe,basic,one-year,bank_transfer,True,40,20.14,771.28,0,8.4,7.6,10,0
+CUST-000305,Camille Alvarez,camille.alvarez.305@example.com,+1-794-828-2121,North America,standard,month-to-month,credit_card,True,11,73.13,745.93,0,11.3,6.2,2,1
+CUST-000306,Liam Brooks,liam.brooks.306@example.com,+1-658-297-8673,APAC,enterprise,month-to-month,electronic_check,False,27,165.37,4687.99,3,26.8,-41.0,11,1
+CUST-000307,Priya Nair,priya.nair.307@example.com,+1-624-742-4444,North America,pro,two-year,credit_card,True,44,114.74,4833.5,0,21.7,15.1,4,0
+CUST-000308,Noah Haddad,noah.haddad.308@example.com,+1-984-263-6529,APAC,basic,month-to-month,credit_card,True,12,27.93,336.57,9,5.8,-40.8,11,1
+CUST-000309,Daniel Santos,daniel.santos.309@example.com,+1-754-497-9205,APAC,pro,two-year,electronic_check,False,54,83.72,4650.58,0,24.3,-6.2,3,0
+CUST-000310,Marcus Alvarez,marcus.alvarez.310@example.com,+1-205-445-2228,Europe,standard,month-to-month,credit_card,True,18,55.18,1036.67,1,5.8,7.9,7,0
+CUST-000311,Camille Bergman,camille.bergman.311@example.com,+1-316-206-2664,Europe,standard,month-to-month,electronic_check,True,26,67.79,1637.88,0,13.4,-6.9,6,0
+CUST-000312,Priya Mercer,priya.mercer.312@example.com,+1-898-391-5818,Europe,basic,one-year,bank_transfer,True,37,38.22,1314.36,0,9.7,-14.3,8,0
+CUST-000313,Sofia Ferreira,sofia.ferreira.313@example.com,+1-429-362-2863,Europe,pro,one-year,electronic_check,False,48,96.68,4769.75,0,13.4,-26.4,3,1
+CUST-000314,Liam Takahashi,liam.takahashi.314@example.com,+1-797-626-2403,North America,pro,one-year,bank_transfer,False,18,108.2,2015.27,0,21.0,28.4,3,0
+CUST-000315,Liam Santos,liam.santos.315@example.com,+1-529-664-3466,Europe,standard,month-to-month,credit_card,True,36,66.27,2508.98,0,16.6,-6.3,0,1
+CUST-000316,Priya Hayes,priya.hayes.316@example.com,+1-496-703-9171,APAC,pro,month-to-month,electronic_check,False,17,116.07,2089.44,0,21.7,12.3,2,0
+CUST-000317,Leila Alvarez,leila.alvarez.317@example.com,+1-484-817-5113,North America,standard,month-to-month,credit_card,True,25,52.92,1234.33,2,3.1,-5.5,36,1
+CUST-000318,Rohan Lindqvist,rohan.lindqvist.318@example.com,+1-256-706-7820,North America,pro,month-to-month,bank_transfer,True,35,91.85,3100.61,0,20.6,-10.1,6,1
+CUST-000319,Maya Foster,maya.foster.319@example.com,+1-903-931-3975,Europe,pro,two-year,credit_card,True,16,91.2,1535.59,0,23.4,15.0,12,0
+CUST-000320,Daniel Kowalski,daniel.kowalski.320@example.com,+1-302-508-7947,Europe,basic,two-year,electronic_check,True,23,21.14,498.89,1,8.7,-40.0,11,0
+CUST-000321,Nadia Sinha,nadia.sinha.321@example.com,+1-441-551-9213,APAC,enterprise,month-to-month,electronic_check,False,21,243.13,5368.46,4,22.8,8.5,10,1
+CUST-000322,Tessa Kim,tessa.kim.322@example.com,+1-905-283-3352,North America,pro,month-to-month,mailed_check,False,29,124.77,3699.53,2,21.7,-12.1,2,1
+CUST-000323,Julian Moreau,julian.moreau.323@example.com,+1-497-426-5003,LATAM,basic,month-to-month,credit_card,True,9,26.95,237.26,2,3.0,-7.9,18,1
+CUST-000324,Hannah Santos,hannah.santos.324@example.com,+1-868-382-6843,North America,pro,month-to-month,electronic_check,False,1,98.26,102.88,3,19.7,-21.2,10,1
+CUST-000325,Leila Grant,leila.grant.325@example.com,+1-289-624-9777,North America,basic,month-to-month,mailed_check,False,31,26.22,841.75,0,6.1,-1.5,5,1
+CUST-000326,Aarav Ferreira,aarav.ferreira.326@example.com,+1-301-684-5143,APAC,basic,two-year,credit_card,True,61,30.96,1750.18,0,10.8,39.8,6,0
+CUST-000327,Zoe Santos,zoe.santos.327@example.com,+1-872-952-3683,APAC,basic,month-to-month,bank_transfer,True,15,33.35,518.41,2,10.6,-8.4,11,1
+CUST-000328,Maya Lindqvist,maya.lindqvist.328@example.com,+1-593-802-5988,North America,standard,month-to-month,credit_card,True,1,60.45,60.78,0,4.6,22.6,33,1
+CUST-000329,Elena Sinha,elena.sinha.329@example.com,+1-557-476-2912,Europe,standard,month-to-month,mailed_check,False,31,57.71,1797.37,0,17.8,24.4,2,0
+CUST-000330,Nadia Vance,nadia.vance.330@example.com,+1-452-501-8443,Europe,standard,month-to-month,bank_transfer,True,14,62.37,900.05,1,18.2,11.0,1,0
+CUST-000331,Noah Patel,noah.patel.331@example.com,+1-366-479-8911,North America,pro,month-to-month,electronic_check,False,31,127.34,3912.95,1,23.3,-6.2,5,1
+CUST-000332,Mateo Takahashi,mateo.takahashi.332@example.com,+1-640-442-1666,North America,enterprise,month-to-month,credit_card,True,16,229.88,3543.62,0,15.3,-30.2,10,1
+CUST-000333,Leila Alvarez,leila.alvarez.333@example.com,+1-906-213-3382,Europe,pro,month-to-month,electronic_check,False,22,108.46,2385.45,0,13.4,-16.5,0,1
+CUST-000334,Ethan Brooks,ethan.brooks.334@example.com,+1-500-661-1642,North America,standard,two-year,credit_card,False,66,56.78,3814.16,0,18.9,10.8,9,0
+CUST-000335,Tessa Santos,tessa.santos.335@example.com,+1-715-992-8335,North America,enterprise,month-to-month,electronic_check,False,31,175.79,5059.29,0,25.9,0.7,1,0
+CUST-000336,Aarav Nair,aarav.nair.336@example.com,+1-580-490-7365,Europe,basic,two-year,bank_transfer,True,24,31.63,799.15,0,12.5,-28.1,2,0
+CUST-000337,Sofia Sinha,sofia.sinha.337@example.com,+1-589-804-6931,North America,pro,two-year,bank_transfer,True,29,79.94,2318.17,0,20.7,5.1,10,0
+CUST-000338,Marcus Chen,marcus.chen.338@example.com,+1-877-807-4125,APAC,pro,one-year,credit_card,True,9,95.7,799.09,0,21.2,0.1,1,0
+CUST-000339,Noah Kowalski,noah.kowalski.339@example.com,+1-491-826-8484,Europe,pro,month-to-month,electronic_check,False,17,104.02,1655.22,0,19.2,5.3,11,1
+CUST-000340,Ethan Haddad,ethan.haddad.340@example.com,+1-917-554-8304,North America,standard,month-to-month,mailed_check,False,26,52.71,1339.01,0,8.7,13.0,3,0
+CUST-000341,Zoe Alvarez,zoe.alvarez.341@example.com,+1-272-466-5484,Europe,pro,two-year,electronic_check,True,56,101.12,5228.25,0,17.1,1.8,11,0
+CUST-000342,Rohan Chen,rohan.chen.342@example.com,+1-205-703-7474,Europe,basic,month-to-month,credit_card,True,4,34.71,133.22,3,4.5,-36.0,43,1
+CUST-000343,Nadia Ferreira,nadia.ferreira.343@example.com,+1-366-866-3885,North America,enterprise,month-to-month,bank_transfer,True,1,272.2,259.38,1,16.5,14.1,10,1
+CUST-000344,Julian Dutta,julian.dutta.344@example.com,+1-665-892-9299,North America,standard,month-to-month,electronic_check,False,23,68.78,1543.95,0,13.2,25.7,5,0
+CUST-000345,Rohan Foster,rohan.foster.345@example.com,+1-365-872-1579,North America,pro,two-year,credit_card,True,46,82.83,3562.52,3,23.3,12.0,4,0
+CUST-000346,Sofia Alvarez,sofia.alvarez.346@example.com,+1-867-368-8340,Europe,pro,month-to-month,credit_card,True,20,124.75,2481.55,3,24.4,21.2,2,0
+CUST-000347,Leila Takahashi,leila.takahashi.347@example.com,+1-626-452-4217,Europe,pro,month-to-month,bank_transfer,True,18,121.53,2082.24,0,11.2,8.7,8,0
+CUST-000348,Tessa Hayes,tessa.hayes.348@example.com,+1-520-874-4280,Europe,pro,month-to-month,bank_transfer,True,5,87.11,458.04,5,11.5,0.1,10,1
+CUST-000349,Ethan Bergman,ethan.bergman.349@example.com,+1-699-867-1245,North America,enterprise,two-year,bank_transfer,False,49,176.37,9084.65,0,29.2,-2.6,4,0
+CUST-000350,Ethan Takahashi,ethan.takahashi.350@example.com,+1-223-787-8054,LATAM,standard,month-to-month,electronic_check,False,2,55.65,107.02,2,0.4,-7.6,8,1
+CUST-000351,Ananya Patel,ananya.patel.351@example.com,+1-287-680-4043,North America,standard,two-year,electronic_check,True,60,49.96,2758.73,1,19.3,-13.3,12,0
+CUST-000352,Tessa Rostova,tessa.rostova.352@example.com,+1-890-570-9176,North America,standard,two-year,electronic_check,False,57,58.15,3157.1,0,20.0,17.0,3,0
+CUST-000353,Zoe Haddad,zoe.haddad.353@example.com,+1-706-703-1704,APAC,standard,month-to-month,credit_card,True,25,59.79,1383.21,0,10.6,-8.6,0,1
+CUST-000354,Noah Bennett,noah.bennett.354@example.com,+1-453-600-7083,North America,pro,two-year,mailed_check,False,21,106.44,2168.06,0,16.6,-23.3,8,0
+CUST-000355,Priya Okafor,priya.okafor.355@example.com,+1-280-570-2150,North America,standard,two-year,electronic_check,False,43,70.39,2948.48,0,17.3,26.7,10,0
+CUST-000356,Julian Takahashi,julian.takahashi.356@example.com,+1-346-611-1299,APAC,standard,two-year,credit_card,True,31,72.37,2369.95,0,14.5,-32.0,9,0
+CUST-000357,Maya Alvarez,maya.alvarez.357@example.com,+1-656-211-3975,Europe,pro,month-to-month,mailed_check,False,14,83.94,1186.71,1,20.0,-50.0,1,1
+CUST-000358,Noah Okafor,noah.okafor.358@example.com,+1-817-277-2415,North America,pro,one-year,bank_transfer,True,56,88.5,4787.47,0,24.7,14.2,2,0
+CUST-000359,Nadia Alvarez,nadia.alvarez.359@example.com,+1-597-211-1560,APAC,pro,month-to-month,credit_card,True,15,114.29,1607.18,0,8.2,-15.1,1,1
+CUST-000360,Claire Foster,claire.foster.360@example.com,+1-743-768-9352,LATAM,standard,month-to-month,credit_card,True,14,50.16,690.95,3,10.7,-7.0,12,1
+CUST-000361,Zoe Grant,zoe.grant.361@example.com,+1-595-306-3702,North America,pro,month-to-month,bank_transfer,True,23,89.54,2110.83,1,21.7,19.5,7,0
+CUST-000362,Zoe Moreau,zoe.moreau.362@example.com,+1-849-892-5908,APAC,basic,month-to-month,credit_card,True,24,38.09,881.56,1,14.0,-12.3,10,0
+CUST-000363,Owen Bennett,owen.bennett.363@example.com,+1-369-626-1743,North America,basic,one-year,bank_transfer,True,18,23.13,418.64,2,3.1,-17.4,10,0
+CUST-000364,Lucas Brooks,lucas.brooks.364@example.com,+1-665-461-9084,North America,enterprise,two-year,electronic_check,True,60,272.67,16697.5,0,18.4,10.4,2,0
+CUST-000365,Marcus Haddad,marcus.haddad.365@example.com,+1-595-864-4786,Europe,enterprise,month-to-month,bank_transfer,True,7,272.27,1782.64,0,27.6,-25.4,4,0
+CUST-000366,Mateo Brooks,mateo.brooks.366@example.com,+1-932-645-5078,Europe,basic,month-to-month,bank_transfer,True,17,38.49,670.66,1,11.6,-10.2,11,0
+CUST-000367,Julian Vance,julian.vance.367@example.com,+1-986-611-1702,North America,enterprise,month-to-month,mailed_check,False,20,182.85,3455.36,2,18.8,17.5,6,0
+CUST-000368,Ananya Grant,ananya.grant.368@example.com,+1-776-305-5166,North America,basic,one-year,electronic_check,True,40,32.85,1351.61,0,9.7,-14.7,9,0
+CUST-000369,Victor Chen,victor.chen.369@example.com,+1-647-233-3089,LATAM,standard,one-year,electronic_check,True,34,66.25,2173.59,0,15.8,27.7,11,0
+CUST-000370,Mateo Rostova,mateo.rostova.370@example.com,+1-682-666-6672,North America,standard,month-to-month,mailed_check,False,27,52.66,1485.3,0,9.6,-7.5,3,1
+CUST-000371,Tessa Santos,tessa.santos.371@example.com,+1-651-501-8290,North America,pro,two-year,mailed_check,False,21,99.98,2210.64,0,12.3,22.7,2,0
+CUST-000372,Daniel Hayes,daniel.hayes.372@example.com,+1-911-650-7549,Europe,enterprise,month-to-month,credit_card,True,29,212.74,6025.61,0,17.3,-12.8,9,0
+CUST-000373,Priya Okafor,priya.okafor.373@example.com,+1-444-756-4031,APAC,standard,month-to-month,credit_card,True,38,46.43,1744.59,0,9.5,23.0,3,0
+CUST-000374,Rohan Lindqvist,rohan.lindqvist.374@example.com,+1-718-683-9931,APAC,basic,month-to-month,mailed_check,False,27,19.92,540.17,1,6.2,-17.0,7,1
+CUST-000375,Maya Rostova,maya.rostova.375@example.com,+1-621-495-8899,Europe,standard,month-to-month,credit_card,True,34,58.83,2042.27,2,13.3,12.3,9,0
+CUST-000376,Ananya Kim,ananya.kim.376@example.com,+1-343-461-6875,Europe,standard,one-year,mailed_check,False,20,67.59,1285.16,0,16.5,25.6,4,0
+CUST-000377,Tessa Patel,tessa.patel.377@example.com,+1-457-980-1831,LATAM,pro,two-year,electronic_check,False,21,125.4,2726.29,0,13.4,-40.4,1,0
+CUST-000378,Hannah Lindqvist,hannah.lindqvist.378@example.com,+1-402-585-7426,North America,pro,two-year,credit_card,False,16,86.37,1415.35,1,21.7,2.1,2,0
+CUST-000379,Ethan Brooks,ethan.brooks.379@example.com,+1-932-471-6184,APAC,basic,month-to-month,electronic_check,False,25,19.72,466.26,3,9.1,-8.5,3,1
+CUST-000380,Ethan Takahashi,ethan.takahashi.380@example.com,+1-855-983-4397,Europe,pro,month-to-month,credit_card,True,24,100.8,2321.25,0,12.0,-3.6,3,1
+CUST-000381,Lucas Rostova,lucas.rostova.381@example.com,+1-492-382-2745,LATAM,basic,month-to-month,bank_transfer,False,33,31.56,1090.41,0,7.7,13.9,10,0
+CUST-000382,Liam Santos,liam.santos.382@example.com,+1-752-255-3799,LATAM,standard,month-to-month,credit_card,False,23,53.14,1236.86,3,0.4,-5.1,15,1
+CUST-000383,Julian Brooks,julian.brooks.383@example.com,+1-265-943-7528,Europe,basic,two-year,electronic_check,False,30,26.34,729.47,0,11.9,12.5,6,0
+CUST-000384,Camille Rostova,camille.rostova.384@example.com,+1-924-396-1640,Europe,enterprise,two-year,bank_transfer,True,36,242.9,8970.91,0,19.4,39.1,10,0
+CUST-000385,Owen Haddad,owen.haddad.385@example.com,+1-419-755-5390,Europe,pro,two-year,mailed_check,False,63,119.95,7473.53,0,17.8,-2.8,3,0
+CUST-000386,Ethan Ferreira,ethan.ferreira.386@example.com,+1-453-896-3012,Europe,basic,month-to-month,mailed_check,False,35,31.56,1126.15,3,5.5,-17.8,5,1
+CUST-000387,Priya Hayes,priya.hayes.387@example.com,+1-513-440-6931,North America,standard,month-to-month,electronic_check,False,6,54.86,335.14,1,19.1,-1.0,6,1
+CUST-000388,Julian Sinha,julian.sinha.388@example.com,+1-229-997-3725,North America,standard,one-year,credit_card,False,10,52.98,497.23,1,13.9,-15.4,10,0
+CUST-000389,Elena Brooks,elena.brooks.389@example.com,+1-707-772-9448,North America,pro,month-to-month,credit_card,True,37,87.87,3232.55,0,11.8,-20.8,10,0
+CUST-000390,Tessa Takahashi,tessa.takahashi.390@example.com,+1-968-247-8056,North America,basic,two-year,mailed_check,False,70,29.25,2055.38,0,8.5,-30.3,10,0
+CUST-000391,Aarav Bergman,aarav.bergman.391@example.com,+1-889-589-8142,North America,pro,month-to-month,credit_card,True,5,109.64,523.77,3,14.3,4.5,0,0
+CUST-000392,Ananya Dutta,ananya.dutta.392@example.com,+1-302-462-8423,Europe,pro,two-year,credit_card,True,25,85.67,2115.63,2,13.3,-6.4,6,1
+CUST-000393,Lucas Bergman,lucas.bergman.393@example.com,+1-598-597-5381,North America,pro,month-to-month,electronic_check,False,30,102.8,2915.05,0,16.7,-29.1,12,0
+CUST-000394,Zoe Mercer,zoe.mercer.394@example.com,+1-307-893-9350,North America,basic,month-to-month,bank_transfer,True,32,29.02,867.57,0,5.2,-16.9,11,0
+CUST-000395,Liam Kowalski,liam.kowalski.395@example.com,+1-736-317-9887,Europe,pro,one-year,bank_transfer,True,52,127.91,6434.06,0,17.7,27.3,7,0
+CUST-000396,Sofia Bennett,sofia.bennett.396@example.com,+1-504-512-1424,Europe,pro,two-year,electronic_check,False,32,84.71,2577.08,0,13.5,15.0,9,0
+CUST-000397,Mateo Hayes,mateo.hayes.397@example.com,+1-389-849-9861,North America,pro,month-to-month,mailed_check,False,30,103.43,3119.1,0,16.0,22.6,6,1
+CUST-000398,Rohan Bergman,rohan.bergman.398@example.com,+1-237-998-9253,North America,pro,one-year,electronic_check,False,42,113.37,4448.65,2,21.0,-1.6,2,0
+CUST-000399,Owen Alvarez,owen.alvarez.399@example.com,+1-812-260-5859,North America,enterprise,month-to-month,electronic_check,False,28,184.76,5054.43,6,20.5,-4.2,12,1
+CUST-000400,Zoe Haddad,zoe.haddad.400@example.com,+1-925-457-1291,APAC,standard,month-to-month,credit_card,True,9,58.48,505.16,4,0.6,6.6,32,1
+CUST-000401,Nadia Bergman,nadia.bergman.401@example.com,+1-941-721-9742,Europe,enterprise,month-to-month,credit_card,True,35,297.42,10451.87,1,25.3,16.3,10,1
+CUST-000402,Owen Ferreira,owen.ferreira.402@example.com,+1-551-568-3465,Europe,basic,one-year,electronic_check,False,37,23.89,893.81,1,6.5,-8.2,9,0
+CUST-000403,Claire Dutta,claire.dutta.403@example.com,+1-234-989-4893,Europe,basic,month-to-month,bank_transfer,True,38,34.47,1224.48,0,2.8,23.0,36,0
+CUST-000404,Priya Foster,priya.foster.404@example.com,+1-832-461-7386,Europe,pro,month-to-month,electronic_check,False,16,81.15,1240.09,4,15.7,-0.7,3,1
+CUST-000405,Ananya Alvarez,ananya.alvarez.405@example.com,+1-286-702-6384,Europe,enterprise,one-year,credit_card,True,22,286.12,6228.23,0,23.4,6.4,4,0
+CUST-000406,Ethan Ferreira,ethan.ferreira.406@example.com,+1-907-920-1935,North America,basic,month-to-month,bank_transfer,True,28,37.69,993.23,0,10.6,14.2,7,0
+CUST-000407,Marcus Santos,marcus.santos.407@example.com,+1-293-929-9685,Europe,enterprise,month-to-month,credit_card,True,19,289.53,5778.18,1,21.6,-35.1,9,0
+CUST-000408,Liam Sinha,liam.sinha.408@example.com,+1-835-477-5589,LATAM,standard,month-to-month,electronic_check,False,2,58.58,117.79,1,6.9,22.4,9,1
+CUST-000409,Ethan Bergman,ethan.bergman.409@example.com,+1-984-679-9797,North America,basic,two-year,electronic_check,True,37,35.13,1337.34,0,9.8,-3.8,4,0
+CUST-000410,Leila Haddad,leila.haddad.410@example.com,+1-523-708-2968,North America,standard,one-year,electronic_check,False,25,63.3,1571.34,0,20.3,-2.3,7,0
+CUST-000411,Tessa Chen,tessa.chen.411@example.com,+1-773-606-6238,North America,standard,two-year,bank_transfer,True,41,61.03,2375.19,0,25.3,-8.6,3,0
+CUST-000412,Nadia Sinha,nadia.sinha.412@example.com,+1-636-861-8996,LATAM,pro,one-year,bank_transfer,True,53,82.92,4349.58,0,25.1,3.6,12,0
+CUST-000413,Noah Haddad,noah.haddad.413@example.com,+1-318-204-7358,North America,basic,one-year,electronic_check,False,37,19.61,746.14,1,1.3,-6.7,45,1
+CUST-000414,Mateo Nair,mateo.nair.414@example.com,+1-797-783-6789,Europe,basic,two-year,bank_transfer,True,68,26.19,1835.48,2,12.7,34.8,8,0
+CUST-000415,Ananya Bennett,ananya.bennett.415@example.com,+1-280-229-1904,North America,pro,month-to-month,bank_transfer,True,3,107.33,309.41,0,7.3,10.3,1,1
+CUST-000416,Marcus Sinha,marcus.sinha.416@example.com,+1-645-413-4165,Europe,basic,month-to-month,credit_card,True,1,29.23,30.81,1,0.4,-10.1,23,1
+CUST-000417,Ethan Bergman,ethan.bergman.417@example.com,+1-454-240-5258,North America,standard,month-to-month,bank_transfer,True,35,72.96,2673.52,0,11.5,15.3,12,1
+CUST-000418,Ethan Santos,ethan.santos.418@example.com,+1-817-941-9963,North America,enterprise,month-to-month,credit_card,True,6,280.92,1557.66,1,23.6,23.6,0,0
+CUST-000419,Aarav Grant,aarav.grant.419@example.com,+1-514-612-4108,North America,enterprise,one-year,credit_card,True,14,190.21,2720.85,0,26.1,1.5,4,0
+CUST-000420,Claire Ferreira,claire.ferreira.420@example.com,+1-510-767-5582,LATAM,standard,one-year,bank_transfer,True,32,59.81,1975.14,0,8.5,14.6,4,0
+CUST-000421,Nadia Chen,nadia.chen.421@example.com,+1-508-829-4141,Europe,pro,two-year,credit_card,True,53,122.99,6683.41,0,25.9,-30.1,10,0
+CUST-000422,Hannah Moreau,hannah.moreau.422@example.com,+1-941-356-4345,APAC,standard,month-to-month,credit_card,True,8,49.15,375.41,0,6.1,2.1,2,0
+CUST-000423,Ananya Rostova,ananya.rostova.423@example.com,+1-247-316-5261,Europe,enterprise,one-year,electronic_check,False,41,162.17,6468.67,0,30.2,9.3,7,0
+CUST-000424,Maya Kowalski,maya.kowalski.424@example.com,+1-864-965-5499,North America,pro,two-year,mailed_check,False,30,109.44,3099.62,0,18.3,-23.2,9,0
+CUST-000425,Tessa Nair,tessa.nair.425@example.com,+1-678-802-5136,North America,standard,month-to-month,electronic_check,False,37,65.88,2542.35,1,10.3,2.3,2,1
+CUST-000426,Claire Vance,claire.vance.426@example.com,+1-274-613-4970,Europe,basic,month-to-month,electronic_check,False,14,21.55,314.54,2,15.2,-5.3,7,1
+CUST-000427,Julian Nair,julian.nair.427@example.com,+1-465-448-9218,North America,standard,one-year,bank_transfer,True,34,52.35,1865.83,13,4.4,-7.2,30,1
+CUST-000428,Owen Brooks,owen.brooks.428@example.com,+1-398-845-9264,Europe,standard,month-to-month,electronic_check,False,32,50.64,1551.55,0,20.5,5.1,10,0
+CUST-000429,Noah Patel,noah.patel.429@example.com,+1-937-554-3902,APAC,standard,month-to-month,bank_transfer,False,30,67.68,1953.44,0,7.4,1.0,10,1
+CUST-000430,Daniel Brooks,daniel.brooks.430@example.com,+1-988-734-2521,North America,standard,month-to-month,electronic_check,False,35,49.94,1760.84,4,6.8,12.1,11,1
+CUST-000431,Liam Chen,liam.chen.431@example.com,+1-264-284-5049,LATAM,pro,two-year,credit_card,True,69,80.95,5399.08,0,20.9,43.7,3,0
+CUST-000432,Sofia Okafor,sofia.okafor.432@example.com,+1-981-234-3570,Europe,basic,two-year,credit_card,True,65,25.06,1537.02,0,1.4,5.0,12,0
+CUST-000433,Elena Brooks,elena.brooks.433@example.com,+1-615-990-1588,APAC,standard,month-to-month,credit_card,True,12,67.85,840.81,5,18.0,-5.4,3,1
+CUST-000434,Hannah Chen,hannah.chen.434@example.com,+1-866-351-6848,North America,pro,month-to-month,mailed_check,False,27,116.06,3034.48,0,18.4,-1.0,6,0
+CUST-000435,Lucas Dutta,lucas.dutta.435@example.com,+1-866-756-5087,North America,pro,month-to-month,credit_card,True,15,125.67,1911.85,0,12.2,25.7,2,1
+CUST-000436,Ethan Takahashi,ethan.takahashi.436@example.com,+1-921-394-1012,North America,enterprise,month-to-month,electronic_check,False,6,172.72,1058.97,1,19.0,-18.7,8,1
+CUST-000437,Julian Lindqvist,julian.lindqvist.437@example.com,+1-543-254-4456,APAC,basic,month-to-month,mailed_check,False,21,20.42,441.19,3,8.2,-8.4,5,1
+CUST-000438,Ethan Haddad,ethan.haddad.438@example.com,+1-816-968-7231,North America,basic,month-to-month,electronic_check,False,24,21.11,490.04,2,7.9,27.6,5,1
+CUST-000439,Ananya Vance,ananya.vance.439@example.com,+1-676-500-4773,LATAM,standard,month-to-month,electronic_check,False,26,61.42,1650.29,0,8.5,16.8,1,0
+CUST-000440,Mateo Chen,mateo.chen.440@example.com,+1-209-896-1960,North America,standard,month-to-month,credit_card,True,38,65.25,2349.97,1,0.4,-19.6,41,1
+CUST-000441,Nadia Bennett,nadia.bennett.441@example.com,+1-418-932-2331,Europe,standard,one-year,credit_card,True,54,56.32,2846.51,0,12.2,27.4,4,0
+CUST-000442,Noah Vance,noah.vance.442@example.com,+1-484-469-3677,North America,enterprise,month-to-month,electronic_check,True,7,280.29,2070.12,2,19.4,-1.1,3,1
+CUST-000443,Aarav Bennett,aarav.bennett.443@example.com,+1-469-358-4817,APAC,enterprise,month-to-month,mailed_check,False,30,288.92,8365.6,0,28.1,-3.3,11,1
+CUST-000444,Marcus Santos,marcus.santos.444@example.com,+1-450-870-8770,North America,standard,month-to-month,credit_card,True,6,49.54,281.9,0,13.1,28.9,4,1
+CUST-000445,Priya Lindqvist,priya.lindqvist.445@example.com,+1-475-362-2202,LATAM,basic,month-to-month,mailed_check,False,8,35.04,296.85,3,0.5,14.5,31,1
+CUST-000446,Nadia Grant,nadia.grant.446@example.com,+1-898-673-5799,LATAM,standard,month-to-month,electronic_check,False,34,64.18,2040.09,0,6.1,5.2,2,1
+CUST-000447,Julian Bennett,julian.bennett.447@example.com,+1-853-388-1839,North America,basic,one-year,credit_card,True,22,31.87,740.27,0,11.4,24.8,8,0
+CUST-000448,Marcus Ferreira,marcus.ferreira.448@example.com,+1-852-706-9551,North America,basic,month-to-month,credit_card,True,31,36.22,1042.57,0,6.6,-1.3,4,0
+CUST-000449,Leila Patel,leila.patel.449@example.com,+1-235-980-5986,Europe,standard,month-to-month,credit_card,True,30,67.85,1970.55,0,9.7,15.0,3,0
+CUST-000450,Camille Grant,camille.grant.450@example.com,+1-974-609-8719,LATAM,enterprise,month-to-month,electronic_check,False,33,274.26,8484.57,1,19.7,12.6,8,1
+CUST-000451,Victor Okafor,victor.okafor.451@example.com,+1-662-660-7121,APAC,standard,month-to-month,credit_card,True,28,63.93,1875.39,0,5.5,9.6,12,0
+CUST-000452,Ananya Kim,ananya.kim.452@example.com,+1-924-605-6735,APAC,basic,month-to-month,electronic_check,False,8,38.71,300.45,1,6.5,-29.1,11,1
+CUST-000453,Victor Takahashi,victor.takahashi.453@example.com,+1-203-385-4025,Europe,pro,month-to-month,credit_card,True,20,107.27,2270.64,1,25.9,3.5,2,0
+CUST-000454,Tessa Hayes,tessa.hayes.454@example.com,+1-532-742-6477,APAC,basic,one-year,credit_card,True,12,35.13,438.62,0,1.7,-19.1,43,0
+CUST-000455,Ethan Dutta,ethan.dutta.455@example.com,+1-966-264-6772,APAC,enterprise,month-to-month,bank_transfer,True,18,150.19,2488.95,1,18.3,1.4,0,1
+CUST-000456,Lucas Kim,lucas.kim.456@example.com,+1-254-631-4858,North America,standard,one-year,bank_transfer,True,6,58.2,356.66,0,8.8,-30.6,8,0
+CUST-000457,Tessa Ferreira,tessa.ferreira.457@example.com,+1-595-607-4429,LATAM,enterprise,month-to-month,bank_transfer,False,6,250.38,1582.34,0,27.5,-17.7,8,1
+CUST-000458,Mateo Takahashi,mateo.takahashi.458@example.com,+1-637-547-3507,North America,pro,two-year,credit_card,False,71,92.57,6315.57,0,14.4,5.8,8,0
+CUST-000459,Claire Bergman,claire.bergman.459@example.com,+1-462-467-9326,North America,enterprise,one-year,mailed_check,False,34,166.45,5516.45,0,19.8,36.3,5,0
+CUST-000460,Ananya Kim,ananya.kim.460@example.com,+1-281-571-7896,LATAM,pro,one-year,credit_card,True,48,115.85,5208.52,1,14.2,15.5,4,0
+CUST-000461,Mateo Brooks,mateo.brooks.461@example.com,+1-481-510-4978,APAC,standard,two-year,credit_card,False,49,57.21,2930.83,0,11.2,-7.8,1,0
+CUST-000462,Tessa Bergman,tessa.bergman.462@example.com,+1-877-908-9758,APAC,standard,month-to-month,bank_transfer,False,17,62.78,1107.15,0,8.7,45.9,9,0
+CUST-000463,Leila Mercer,leila.mercer.463@example.com,+1-967-458-7033,Europe,basic,month-to-month,credit_card,True,6,34.77,199.94,0,2.5,5.6,11,1
+CUST-000464,Liam Okafor,liam.okafor.464@example.com,+1-315-628-3858,APAC,standard,month-to-month,electronic_check,False,23,48.07,1104.12,1,9.1,29.8,10,1
+CUST-000465,Nadia Chen,nadia.chen.465@example.com,+1-712-406-4255,North America,enterprise,month-to-month,bank_transfer,True,25,225.07,5709.3,0,31.3,18.8,2,0
+CUST-000466,Tessa Bennett,tessa.bennett.466@example.com,+1-698-688-6802,Europe,standard,month-to-month,mailed_check,False,33,46.79,1603.98,0,17.7,19.4,0,0
+CUST-000467,Liam Kim,liam.kim.467@example.com,+1-945-721-6533,North America,enterprise,two-year,credit_card,True,38,275.9,10025.44,0,26.8,1.2,7,0
+CUST-000468,Mateo Dutta,mateo.dutta.468@example.com,+1-690-882-9190,Europe,standard,one-year,electronic_check,True,45,57.86,2681.28,0,10.6,17.1,1,0
+CUST-000469,Daniel Takahashi,daniel.takahashi.469@example.com,+1-744-428-4435,North America,basic,two-year,credit_card,True,15,38.13,595.29,0,11.0,-5.5,6,1
+CUST-000470,Aarav Patel,aarav.patel.470@example.com,+1-623-380-2162,APAC,standard,one-year,bank_transfer,True,17,55.18,912.51,1,4.4,-12.0,21,1
+CUST-000471,Daniel Bergman,daniel.bergman.471@example.com,+1-648-233-6435,North America,pro,month-to-month,credit_card,True,13,89.0,1114.82,14,3.7,-14.4,8,1
+CUST-000472,Ananya Vance,ananya.vance.472@example.com,+1-569-925-9795,APAC,standard,month-to-month,mailed_check,False,5,55.74,271.89,0,15.4,-2.3,10,0
+CUST-000473,Claire Mercer,claire.mercer.473@example.com,+1-257-608-5502,LATAM,enterprise,month-to-month,bank_transfer,True,17,264.46,4382.11,0,10.3,-37.5,11,1
+CUST-000474,Camille Hayes,camille.hayes.474@example.com,+1-418-818-3652,North America,standard,month-to-month,electronic_check,False,26,68.42,1727.97,7,4.3,20.7,45,1
+CUST-000475,Nadia Vance,nadia.vance.475@example.com,+1-507-427-6368,APAC,enterprise,two-year,credit_card,True,42,156.58,6100.48,0,24.4,0.6,2,0
+CUST-000476,Ethan Hayes,ethan.hayes.476@example.com,+1-824-552-1284,APAC,basic,month-to-month,mailed_check,False,1,33.82,32.52,4,1.8,15.2,42,1
+CUST-000477,Ananya Mercer,ananya.mercer.477@example.com,+1-965-478-4563,North America,enterprise,month-to-month,credit_card,True,31,238.47,7456.32,0,12.3,-9.6,0,0
+CUST-000478,Nadia Brooks,nadia.brooks.478@example.com,+1-435-489-6472,North America,basic,one-year,bank_transfer,True,16,37.69,563.53,0,7.4,-30.7,5,0
+CUST-000479,Elena Mercer,elena.mercer.479@example.com,+1-394-969-3327,North America,basic,one-year,credit_card,True,18,19.12,319.85,0,8.8,-47.2,3,0
+CUST-000480,Aarav Alvarez,aarav.alvarez.480@example.com,+1-350-201-8488,APAC,standard,one-year,credit_card,True,15,64.64,994.96,1,12.3,-6.9,3,0
+CUST-000481,Priya Chen,priya.chen.481@example.com,+1-836-700-2927,APAC,standard,month-to-month,credit_card,True,31,45.4,1330.37,3,15.4,12.4,11,0
+CUST-000482,Tessa Bergman,tessa.bergman.482@example.com,+1-931-970-6108,North America,standard,two-year,credit_card,True,16,65.48,1090.88,1,16.2,-19.9,3,0
+CUST-000483,Elena Patel,elena.patel.483@example.com,+1-354-557-8372,Europe,pro,month-to-month,credit_card,True,8,125.56,1040.91,0,23.9,0.2,7,1
+CUST-000484,Lucas Rostova,lucas.rostova.484@example.com,+1-344-417-3465,Europe,pro,month-to-month,bank_transfer,False,15,86.66,1371.88,3,4.2,31.9,42,1
+CUST-000485,Sofia Takahashi,sofia.takahashi.485@example.com,+1-409-864-9082,Europe,basic,two-year,bank_transfer,True,45,25.8,1138.39,1,1.5,-1.7,44,0
+CUST-000486,Marcus Bergman,marcus.bergman.486@example.com,+1-226-336-3777,North America,basic,two-year,bank_transfer,True,50,22.87,1199.43,0,10.4,10.1,7,0
+CUST-000487,Julian Brooks,julian.brooks.487@example.com,+1-243-758-7199,LATAM,standard,month-to-month,electronic_check,False,38,56.4,2125.61,0,0.4,0.4,28,1
+CUST-000488,Zoe Haddad,zoe.haddad.488@example.com,+1-317-931-6130,APAC,enterprise,two-year,credit_card,True,63,239.94,14896.34,1,24.1,-27.5,3,0
+CUST-000489,Lucas Chen,lucas.chen.489@example.com,+1-299-730-4167,Europe,pro,month-to-month,bank_transfer,True,14,111.4,1576.19,0,24.1,-48.6,3,0
+CUST-000490,Zoe Kowalski,zoe.kowalski.490@example.com,+1-446-922-8747,APAC,standard,one-year,mailed_check,False,51,52.1,2798.96,14,5.2,-43.7,10,1
+CUST-000491,Daniel Chen,daniel.chen.491@example.com,+1-691-951-5957,APAC,standard,two-year,bank_transfer,True,47,67.62,3344.82,0,15.6,30.7,8,0
+CUST-000492,Marcus Kowalski,marcus.kowalski.492@example.com,+1-867-349-5934,LATAM,pro,month-to-month,credit_card,True,15,91.47,1374.6,0,12.5,6.9,3,0
+CUST-000493,Liam Vance,liam.vance.493@example.com,+1-859-279-3256,North America,pro,month-to-month,electronic_check,True,35,99.3,3329.88,2,15.1,35.4,10,0
+CUST-000494,Marcus Vance,marcus.vance.494@example.com,+1-815-993-3991,APAC,basic,one-year,bank_transfer,True,30,37.41,1103.04,3,3.5,10.8,28,1
+CUST-000495,Julian Mercer,julian.mercer.495@example.com,+1-893-826-7212,Europe,basic,two-year,credit_card,True,72,24.19,1685.28,0,14.0,-6.4,11,0
+CUST-000496,Ananya Mercer,ananya.mercer.496@example.com,+1-848-703-9666,North America,basic,two-year,bank_transfer,True,47,36.97,1616.75,2,15.3,2.2,10,0
+CUST-000497,Noah Vance,noah.vance.497@example.com,+1-774-223-3286,North America,basic,one-year,credit_card,True,26,36.87,912.45,1,0.4,5.8,30,0
+CUST-000498,Lucas Haddad,lucas.haddad.498@example.com,+1-632-337-8019,Europe,enterprise,month-to-month,mailed_check,False,25,177.41,4491.92,3,23.7,-25.8,10,1
+CUST-000499,Camille Chen,camille.chen.499@example.com,+1-584-510-3998,Europe,standard,month-to-month,credit_card,False,26,63.27,1723.03,0,15.5,8.2,12,0
+CUST-000500,Lucas Kowalski,lucas.kowalski.500@example.com,+1-409-804-7816,Europe,standard,one-year,bank_transfer,True,32,71.92,2273.9,0,10.3,17.4,8,0
+CUST-000501,Leila Grant,leila.grant.501@example.com,+1-653-919-9032,LATAM,enterprise,month-to-month,mailed_check,False,3,289.85,814.28,1,20.2,6.1,1,1
+CUST-000502,Mateo Brooks,mateo.brooks.502@example.com,+1-440-212-5349,APAC,standard,one-year,electronic_check,True,32,64.0,2113.38,1,9.2,5.5,9,0
+CUST-000503,Rohan Ferreira,rohan.ferreira.503@example.com,+1-665-818-5966,North America,pro,month-to-month,electronic_check,False,28,95.35,2488.01,0,20.0,-18.8,8,0
+CUST-000504,Maya Bennett,maya.bennett.504@example.com,+1-533-473-1967,Europe,standard,two-year,electronic_check,False,23,63.29,1358.05,0,10.8,-15.0,10,1
+CUST-000505,Aarav Takahashi,aarav.takahashi.505@example.com,+1-865-225-6416,Europe,basic,month-to-month,credit_card,True,32,22.45,687.45,8,5.3,8.0,1,1
+CUST-000506,Tessa Ferreira,tessa.ferreira.506@example.com,+1-340-769-5621,Europe,enterprise,one-year,electronic_check,True,53,210.72,11625.5,1,22.4,-1.1,2,0
+CUST-000507,Leila Dutta,leila.dutta.507@example.com,+1-450-803-2096,Europe,basic,one-year,credit_card,True,18,21.87,377.08,0,2.3,-12.4,45,1
+CUST-000508,Rohan Chen,rohan.chen.508@example.com,+1-447-339-2975,APAC,pro,month-to-month,electronic_check,False,28,112.52,3214.84,1,18.1,28.6,6,1
+CUST-000509,Liam Mercer,liam.mercer.509@example.com,+1-519-912-7943,APAC,pro,two-year,bank_transfer,True,15,82.49,1210.7,0,12.5,7.2,0,0
+CUST-000510,Lucas Okafor,lucas.okafor.510@example.com,+1-319-662-6905,Europe,basic,month-to-month,electronic_check,False,24,35.96,867.02,0,0.4,30.4,9,1
+CUST-000511,Priya Hayes,priya.hayes.511@example.com,+1-438-966-8746,North America,standard,one-year,electronic_check,False,31,61.13,1857.51,0,18.0,3.3,10,0
+CUST-000512,Liam Brooks,liam.brooks.512@example.com,+1-869-810-1651,North America,pro,one-year,mailed_check,False,41,83.25,3381.98,0,16.8,1.8,5,0
+CUST-000513,Aarav Bergman,aarav.bergman.513@example.com,+1-982-262-4527,North America,pro,month-to-month,bank_transfer,True,6,107.28,598.24,2,18.5,-5.4,8,1
+CUST-000514,Elena Mercer,elena.mercer.514@example.com,+1-967-855-5966,Europe,pro,two-year,electronic_check,True,63,121.58,7606.33,1,21.8,3.7,10,0
+CUST-000515,Sofia Brooks,sofia.brooks.515@example.com,+1-363-477-9835,North America,pro,month-to-month,electronic_check,True,13,93.89,1174.22,0,8.7,-12.3,5,1
+CUST-000516,Priya Okafor,priya.okafor.516@example.com,+1-540-561-6233,North America,basic,month-to-month,credit_card,True,1,33.74,35.54,1,3.6,-15.4,11,1
+CUST-000517,Liam Takahashi,liam.takahashi.517@example.com,+1-416-473-6173,APAC,standard,one-year,electronic_check,False,38,73.36,2951.87,0,13.9,1.0,10,1
+CUST-000518,Tessa Mercer,tessa.mercer.518@example.com,+1-713-573-2346,LATAM,basic,two-year,credit_card,True,50,35.19,1765.35,0,11.1,-22.7,4,0
+CUST-000519,Marcus Kowalski,marcus.kowalski.519@example.com,+1-713-243-3767,APAC,basic,two-year,credit_card,True,58,35.76,1968.28,1,10.3,-23.3,11,0
+CUST-000520,Marcus Lindqvist,marcus.lindqvist.520@example.com,+1-794-397-4536,North America,basic,month-to-month,credit_card,True,1,20.58,19.7,0,4.7,-37.0,42,0
+CUST-000521,Camille Chen,camille.chen.521@example.com,+1-436-887-5544,Europe,pro,one-year,electronic_check,False,50,79.33,3955.22,0,11.1,0.6,3,0
+CUST-000522,Marcus Bergman,marcus.bergman.522@example.com,+1-408-344-5304,Europe,pro,one-year,credit_card,True,47,82.29,3650.47,0,6.6,-14.8,8,0
+CUST-000523,Priya Ferreira,priya.ferreira.523@example.com,+1-923-593-3332,Europe,pro,one-year,bank_transfer,True,35,96.44,3524.88,0,22.0,16.8,11,0
+CUST-000524,Owen Bennett,owen.bennett.524@example.com,+1-610-865-4497,North America,standard,two-year,mailed_check,False,46,56.4,2477.47,0,13.9,46.0,11,0
+CUST-000525,Priya Lindqvist,priya.lindqvist.525@example.com,+1-889-384-7834,North America,standard,month-to-month,electronic_check,False,37,62.57,2322.47,2,0.4,-7.2,27,1
+CUST-000526,Camille Vance,camille.vance.526@example.com,+1-780-501-6895,North America,standard,two-year,bank_transfer,True,51,57.06,2716.04,0,19.0,-8.0,2,0
+CUST-000527,Claire Chen,claire.chen.527@example.com,+1-589-578-2108,North America,basic,month-to-month,bank_transfer,True,35,20.63,684.34,1,11.4,1.3,6,0
+CUST-000528,Tessa Moreau,tessa.moreau.528@example.com,+1-538-246-4285,LATAM,basic,month-to-month,bank_transfer,True,28,32.16,880.8,2,12.3,-6.4,12,1
+CUST-000529,Claire Brooks,claire.brooks.529@example.com,+1-528-367-6540,APAC,standard,one-year,bank_transfer,True,43,69.24,2926.88,0,14.8,6.7,2,0
+CUST-000530,Claire Rostova,claire.rostova.530@example.com,+1-456-508-7088,APAC,basic,month-to-month,credit_card,True,13,20.11,243.33,0,2.5,-15.1,15,1
+CUST-000531,Nadia Nair,nadia.nair.531@example.com,+1-874-646-1755,Europe,basic,one-year,mailed_check,False,28,30.84,892.41,1,4.7,-15.8,40,1
+CUST-000532,Sofia Ferreira,sofia.ferreira.532@example.com,+1-260-568-8071,Europe,enterprise,month-to-month,bank_transfer,True,7,230.36,1654.01,0,16.8,0.1,0,1
+CUST-000533,Liam Rostova,liam.rostova.533@example.com,+1-405-733-8891,Europe,standard,two-year,credit_card,True,46,61.46,2634.32,0,12.5,19.1,2,0
+CUST-000534,Julian Vance,julian.vance.534@example.com,+1-599-355-5092,Europe,standard,month-to-month,credit_card,True,3,52.29,148.93,5,9.9,-29.0,7,1
+CUST-000535,Hannah Kim,hannah.kim.535@example.com,+1-346-629-4445,LATAM,pro,two-year,electronic_check,False,57,86.67,5161.25,0,19.2,-0.1,12,0
+CUST-000536,Liam Kim,liam.kim.536@example.com,+1-481-629-5682,Europe,standard,month-to-month,electronic_check,False,31,46.77,1377.49,0,11.9,-6.3,7,1
+CUST-000537,Julian Dutta,julian.dutta.537@example.com,+1-758-491-5265,North America,basic,one-year,electronic_check,False,32,28.54,854.71,2,5.1,-17.0,10,1
+CUST-000538,Noah Mercer,noah.mercer.538@example.com,+1-660-866-3093,APAC,basic,month-to-month,credit_card,True,16,27.08,399.28,6,1.7,-43.6,11,1
+CUST-000539,Tessa Sinha,tessa.sinha.539@example.com,+1-546-528-3271,APAC,standard,month-to-month,credit_card,False,20,54.64,1052.54,7,4.9,2.9,22,1
+CUST-000540,Camille Moreau,camille.moreau.540@example.com,+1-436-755-2969,Europe,standard,month-to-month,electronic_check,False,33,59.56,2028.84,3,3.5,-21.1,19,1
+CUST-000541,Marcus Kowalski,marcus.kowalski.541@example.com,+1-885-466-6974,APAC,standard,month-to-month,bank_transfer,True,38,70.58,2727.9,0,10.3,-10.2,11,0
+CUST-000542,Lucas Foster,lucas.foster.542@example.com,+1-891-794-5944,North America,basic,month-to-month,credit_card,True,11,25.14,277.84,1,0.9,13.2,37,1
+CUST-000543,Leila Vance,leila.vance.543@example.com,+1-444-629-9281,Europe,standard,two-year,electronic_check,True,16,56.67,914.77,3,9.5,-28.2,1,1
+CUST-000544,Ethan Okafor,ethan.okafor.544@example.com,+1-796-424-2074,North America,standard,month-to-month,mailed_check,False,18,55.32,1008.23,0,7.9,-39.9,0,1
+CUST-000545,Marcus Santos,marcus.santos.545@example.com,+1-562-524-6483,Europe,pro,month-to-month,bank_transfer,True,24,109.83,2576.93,0,19.7,-17.5,11,1
+CUST-000546,Maya Ferreira,maya.ferreira.546@example.com,+1-787-631-8287,North America,basic,month-to-month,credit_card,True,34,22.24,695.71,0,7.0,20.7,1,0
+CUST-000547,Sofia Dutta,sofia.dutta.547@example.com,+1-407-313-2641,Europe,pro,two-year,credit_card,True,70,94.78,6355.9,0,13.3,23.6,10,0
+CUST-000548,Maya Santos,maya.santos.548@example.com,+1-467-693-3972,APAC,enterprise,month-to-month,bank_transfer,True,22,266.85,6175.06,0,28.8,-14.5,8,1
+CUST-000549,Rohan Bennett,rohan.bennett.549@example.com,+1-738-369-5358,Europe,standard,one-year,mailed_check,False,36,57.48,1910.03,0,13.3,9.3,9,0
+CUST-000550,Ethan Nair,ethan.nair.550@example.com,+1-590-976-7326,APAC,enterprise,month-to-month,bank_transfer,False,17,230.48,3679.94,0,16.2,13.4,9,0
+CUST-000551,Ethan Lindqvist,ethan.lindqvist.551@example.com,+1-315-856-5324,LATAM,basic,month-to-month,bank_transfer,True,17,25.4,432.29,6,5.6,-3.5,9,1
+CUST-000552,Ethan Lindqvist,ethan.lindqvist.552@example.com,+1-275-464-8905,North America,basic,month-to-month,electronic_check,False,29,24.82,713.42,0,2.8,-4.2,31,1
+CUST-000553,Claire Bergman,claire.bergman.553@example.com,+1-307-683-2863,Europe,pro,month-to-month,credit_card,True,33,94.83,2992.98,0,15.4,-23.6,2,1
+CUST-000554,Liam Nair,liam.nair.554@example.com,+1-718-978-4356,North America,standard,month-to-month,credit_card,True,32,60.56,2048.49,1,10.7,-24.5,7,1
+CUST-000555,Daniel Takahashi,daniel.takahashi.555@example.com,+1-971-279-7494,LATAM,pro,month-to-month,credit_card,True,23,122.73,2991.52,0,12.8,-20.6,9,1
+CUST-000556,Zoe Mercer,zoe.mercer.556@example.com,+1-924-960-7738,North America,standard,month-to-month,credit_card,True,20,70.38,1382.03,1,13.5,27.0,10,0
+CUST-000557,Ananya Grant,ananya.grant.557@example.com,+1-534-856-9146,North America,pro,month-to-month,credit_card,True,20,116.55,2323.8,1,12.5,-16.8,12,1
+CUST-000558,Lucas Dutta,lucas.dutta.558@example.com,+1-852-440-3588,North America,basic,two-year,electronic_check,True,30,31.03,927.78,0,4.9,-7.2,20,0
+CUST-000559,Aarav Dutta,aarav.dutta.559@example.com,+1-649-970-3028,Europe,enterprise,two-year,electronic_check,False,16,151.69,2349.79,1,26.9,-10.8,11,0
+CUST-000560,Noah Mercer,noah.mercer.560@example.com,+1-876-502-9835,Europe,basic,month-to-month,electronic_check,False,26,36.07,954.27,2,9.5,-12.0,6,1
+CUST-000561,Ananya Mercer,ananya.mercer.561@example.com,+1-512-819-5907,North America,pro,two-year,electronic_check,False,15,90.67,1427.01,0,16.1,-13.8,3,1
+CUST-000562,Maya Haddad,maya.haddad.562@example.com,+1-284-672-4998,Europe,standard,month-to-month,credit_card,True,5,53.61,259.26,1,2.0,-37.3,36,1
+CUST-000563,Zoe Lindqvist,zoe.lindqvist.563@example.com,+1-403-868-6387,Europe,standard,one-year,credit_card,True,54,63.16,3227.35,0,21.7,-9.8,7,1
+CUST-000564,Daniel Chen,daniel.chen.564@example.com,+1-406-914-7643,North America,pro,one-year,electronic_check,False,43,109.45,4786.97,1,28.3,36.5,10,0
+CUST-000565,Daniel Brooks,daniel.brooks.565@example.com,+1-885-514-3752,APAC,basic,month-to-month,bank_transfer,False,26,26.14,662.71,7,2.6,6.0,28,1
+CUST-000566,Camille Kim,camille.kim.566@example.com,+1-418-248-7343,Europe,basic,month-to-month,bank_transfer,True,7,27.05,182.61,0,2.9,39.9,43,1
+CUST-000567,Claire Ferreira,claire.ferreira.567@example.com,+1-700-800-5832,Europe,standard,month-to-month,electronic_check,False,22,51.0,1139.94,0,17.2,0.5,1,0
+CUST-000568,Ananya Nair,ananya.nair.568@example.com,+1-933-701-4343,LATAM,basic,one-year,credit_card,True,7,22.48,149.15,0,12.1,-11.3,4,0
+CUST-000569,Sofia Grant,sofia.grant.569@example.com,+1-409-612-7402,North America,standard,one-year,credit_card,False,43,58.19,2593.17,0,4.2,10.3,21,0
+CUST-000570,Camille Lindqvist,camille.lindqvist.570@example.com,+1-825-959-1843,LATAM,standard,month-to-month,credit_card,False,3,60.12,181.59,0,10.9,7.4,9,0
+CUST-000571,Ananya Chen,ananya.chen.571@example.com,+1-474-538-9217,LATAM,pro,month-to-month,electronic_check,True,31,111.12,3272.95,0,6.3,-3.5,5,0
+CUST-000572,Claire Haddad,claire.haddad.572@example.com,+1-855-559-7996,Europe,standard,month-to-month,electronic_check,False,9,50.2,428.04,1,10.5,-32.1,5,0
+CUST-000573,Mateo Grant,mateo.grant.573@example.com,+1-707-539-5810,APAC,basic,month-to-month,bank_transfer,True,29,19.29,554.52,1,12.7,-2.7,2,0
+CUST-000574,Victor Dutta,victor.dutta.574@example.com,+1-468-868-6750,North America,basic,month-to-month,credit_card,True,20,37.47,761.86,0,0.9,22.1,33,0
+CUST-000575,Liam Bergman,liam.bergman.575@example.com,+1-941-824-5177,North America,basic,two-year,bank_transfer,True,25,34.3,841.59,0,6.0,-0.9,6,1
+CUST-000576,Elena Mercer,elena.mercer.576@example.com,+1-387-731-9273,North America,enterprise,two-year,credit_card,True,41,171.88,6872.89,0,17.8,-24.4,9,0
+CUST-000577,Leila Grant,leila.grant.577@example.com,+1-943-223-7677,LATAM,basic,one-year,credit_card,True,15,34.45,485.71,0,6.1,-7.3,9,1
+CUST-000578,Daniel Chen,daniel.chen.578@example.com,+1-364-486-9296,APAC,basic,month-to-month,bank_transfer,True,25,19.5,490.06,0,2.5,11.1,13,0
+CUST-000579,Victor Rostova,victor.rostova.579@example.com,+1-475-699-4816,North America,basic,two-year,credit_card,True,42,19.78,815.6,1,10.7,-12.7,11,0
+CUST-000580,Priya Okafor,priya.okafor.580@example.com,+1-938-454-1153,North America,standard,one-year,credit_card,True,6,46.49,261.31,0,13.6,-20.2,4,0
+CUST-000581,Rohan Lindqvist,rohan.lindqvist.581@example.com,+1-626-522-6701,North America,standard,month-to-month,bank_transfer,True,31,73.21,2347.32,1,4.9,-13.4,40,1
+CUST-000582,Victor Bergman,victor.bergman.582@example.com,+1-909-905-5034,Europe,standard,month-to-month,mailed_check,False,15,49.93,731.36,0,10.4,-1.2,6,1
+CUST-000583,Camille Takahashi,camille.takahashi.583@example.com,+1-247-927-6346,APAC,standard,month-to-month,credit_card,True,30,68.57,2036.25,2,5.6,12.6,2,0
+CUST-000584,Sofia Bennett,sofia.bennett.584@example.com,+1-597-928-5481,Europe,standard,month-to-month,bank_transfer,True,5,62.66,323.91,1,22.7,19.1,7,0
+CUST-000585,Noah Patel,noah.patel.585@example.com,+1-740-878-2384,Europe,basic,one-year,electronic_check,False,11,33.02,379.29,2,4.7,-10.7,33,1
+CUST-000586,Priya Brooks,priya.brooks.586@example.com,+1-723-861-2305,APAC,enterprise,month-to-month,bank_transfer,True,37,202.79,7410.22,0,19.8,-19.7,1,0
+CUST-000587,Tessa Moreau,tessa.moreau.587@example.com,+1-242-505-5345,North America,pro,month-to-month,mailed_check,False,16,100.21,1607.11,3,13.7,-27.7,6,1
+CUST-000588,Victor Rostova,victor.rostova.588@example.com,+1-528-616-1528,North America,pro,month-to-month,credit_card,True,10,128.66,1313.82,1,17.5,-10.0,7,0
+CUST-000589,Daniel Nair,daniel.nair.589@example.com,+1-280-682-2088,North America,basic,month-to-month,credit_card,True,6,27.96,163.41,1,9.4,-23.8,6,1
+CUST-000590,Ananya Hayes,ananya.hayes.590@example.com,+1-599-441-7438,North America,pro,month-to-month,credit_card,True,17,79.83,1255.61,1,7.9,-34.6,9,1
+CUST-000591,Priya Lindqvist,priya.lindqvist.591@example.com,+1-732-803-3070,APAC,pro,one-year,credit_card,True,55,84.46,4624.05,0,15.2,22.3,9,0
+CUST-000592,Rohan Sinha,rohan.sinha.592@example.com,+1-616-924-9980,Europe,basic,one-year,credit_card,True,42,30.37,1231.28,0,7.3,-17.9,6,0
+CUST-000593,Nadia Kowalski,nadia.kowalski.593@example.com,+1-617-514-7165,Europe,enterprise,month-to-month,bank_transfer,False,17,286.4,4811.09,2,29.2,-7.6,5,0
+CUST-000594,Julian Chen,julian.chen.594@example.com,+1-828-596-9476,Europe,basic,month-to-month,credit_card,True,32,30.12,898.2,5,0.4,-17.7,11,1
+CUST-000595,Hannah Takahashi,hannah.takahashi.595@example.com,+1-473-644-8715,LATAM,standard,month-to-month,credit_card,True,12,64.48,797.0,1,9.0,14.5,7,0
+CUST-000596,Camille Takahashi,camille.takahashi.596@example.com,+1-527-580-2982,North America,standard,month-to-month,credit_card,True,8,45.72,338.13,0,9.1,-2.5,2,1
+CUST-000597,Hannah Chen,hannah.chen.597@example.com,+1-517-233-5798,North America,pro,one-year,credit_card,True,29,88.78,2456.52,1,17.9,-10.9,11,0
+CUST-000598,Sofia Mercer,sofia.mercer.598@example.com,+1-463-758-5666,Europe,basic,one-year,mailed_check,False,32,26.86,882.09,2,2.8,-9.2,8,1
+CUST-000599,Marcus Foster,marcus.foster.599@example.com,+1-549-291-5580,North America,standard,month-to-month,electronic_check,True,9,53.42,502.83,3,9.6,14.7,9,1
+CUST-000600,Priya Patel,priya.patel.600@example.com,+1-855-906-6581,North America,enterprise,two-year,electronic_check,True,57,249.95,14343.66,0,19.0,-12.2,11,0
+CUST-000601,Maya Kim,maya.kim.601@example.com,+1-902-324-5036,North America,pro,month-to-month,credit_card,False,6,98.64,618.04,5,10.1,6.8,0,0
+CUST-000602,Elena Ferreira,elena.ferreira.602@example.com,+1-418-838-5854,APAC,basic,month-to-month,credit_card,True,19,30.67,603.66,0,13.7,-19.4,5,1
+CUST-000603,Lucas Moreau,lucas.moreau.603@example.com,+1-620-779-2465,North America,enterprise,month-to-month,electronic_check,False,18,197.18,3752.72,0,25.9,23.8,6,0
+CUST-000604,Julian Patel,julian.patel.604@example.com,+1-800-998-8420,North America,pro,month-to-month,mailed_check,False,4,85.47,342.66,0,18.5,-3.1,4,0
+CUST-000605,Owen Lindqvist,owen.lindqvist.605@example.com,+1-977-578-7670,Europe,enterprise,two-year,electronic_check,True,31,219.81,6684.72,0,27.8,29.7,6,0
+CUST-000606,Hannah Kim,hannah.kim.606@example.com,+1-332-383-6180,LATAM,basic,month-to-month,electronic_check,False,25,28.32,673.43,2,0.4,-8.0,25,0
+CUST-000607,Leila Mercer,leila.mercer.607@example.com,+1-236-432-5754,North America,pro,month-to-month,electronic_check,False,15,93.37,1300.2,0,9.8,7.1,3,1
+CUST-000608,Elena Haddad,elena.haddad.608@example.com,+1-832-322-3913,North America,enterprise,month-to-month,credit_card,True,32,227.12,7574.19,0,22.1,-0.9,11,0
+CUST-000609,Camille Dutta,camille.dutta.609@example.com,+1-305-570-3788,North America,standard,one-year,credit_card,True,56,62.63,3397.94,1,6.7,18.4,10,0
+CUST-000610,Aarav Takahashi,aarav.takahashi.610@example.com,+1-407-335-9054,North America,standard,two-year,credit_card,True,20,70.62,1471.29,3,12.7,-17.5,1,0
+CUST-000611,Camille Nair,camille.nair.611@example.com,+1-324-578-4776,North America,basic,month-to-month,mailed_check,False,18,30.03,564.45,4,6.2,-1.8,5,1
+CUST-000612,Daniel Moreau,daniel.moreau.612@example.com,+1-664-611-7132,APAC,basic,two-year,electronic_check,False,66,38.55,2624.91,0,9.8,29.6,8,0
+CUST-000613,Victor Foster,victor.foster.613@example.com,+1-220-503-9498,APAC,standard,one-year,credit_card,True,8,73.65,596.45,0,15.8,-18.9,11,0
+CUST-000614,Lucas Patel,lucas.patel.614@example.com,+1-282-788-9975,APAC,enterprise,two-year,mailed_check,False,25,198.47,4711.26,0,21.1,10.8,2,0
+CUST-000615,Liam Brooks,liam.brooks.615@example.com,+1-272-571-8310,North America,basic,two-year,mailed_check,False,14,22.48,296.05,0,9.6,14.9,2,0
+CUST-000616,Aarav Moreau,aarav.moreau.616@example.com,+1-208-807-2017,North America,basic,one-year,mailed_check,False,53,24.92,1344.4,3,5.1,-9.0,9,0
+CUST-000617,Daniel Bennett,daniel.bennett.617@example.com,+1-475-610-5636,North America,standard,month-to-month,credit_card,True,33,63.85,2183.84,1,4.3,9.9,39,0
+CUST-000618,Rohan Chen,rohan.chen.618@example.com,+1-904-757-6591,Europe,pro,two-year,credit_card,False,28,112.72,3142.71,0,21.3,-7.4,0,0
+CUST-000619,Hannah Lindqvist,hannah.lindqvist.619@example.com,+1-987-506-5687,APAC,standard,month-to-month,mailed_check,False,11,67.06,706.61,0,9.3,9.5,8,0
+CUST-000620,Julian Rostova,julian.rostova.620@example.com,+1-477-630-3540,North America,basic,two-year,credit_card,True,43,31.87,1444.03,0,16.0,1.1,9,0
+CUST-000621,Rohan Vance,rohan.vance.621@example.com,+1-764-733-2629,Europe,basic,month-to-month,bank_transfer,True,37,28.65,1022.52,1,15.7,4.8,1,0
+CUST-000622,Tessa Bennett,tessa.bennett.622@example.com,+1-603-468-7216,North America,pro,month-to-month,bank_transfer,True,29,103.97,3110.98,0,11.8,35.2,11,0
+CUST-000623,Marcus Takahashi,marcus.takahashi.623@example.com,+1-467-639-9165,North America,enterprise,month-to-month,electronic_check,True,30,281.06,8839.9,0,20.7,-4.5,1,1
+CUST-000624,Owen Moreau,owen.moreau.624@example.com,+1-915-293-5503,North America,pro,month-to-month,credit_card,True,1,118.77,122.15,5,18.9,-16.8,6,1
+CUST-000625,Zoe Grant,zoe.grant.625@example.com,+1-664-644-3163,North America,enterprise,month-to-month,bank_transfer,True,26,260.46,7032.71,0,13.9,4.2,6,1
+CUST-000626,Mateo Kowalski,mateo.kowalski.626@example.com,+1-613-792-9732,APAC,basic,one-year,electronic_check,False,29,37.92,1096.6,0,10.0,-11.6,4,0
+CUST-000627,Liam Patel,liam.patel.627@example.com,+1-663-888-4607,North America,standard,month-to-month,credit_card,True,38,59.41,2227.99,0,15.0,1.8,9,0
+CUST-000628,Priya Hayes,priya.hayes.628@example.com,+1-588-545-7676,Europe,pro,month-to-month,bank_transfer,True,27,116.07,3102.41,0,9.4,7.3,3,0
+CUST-000629,Elena Haddad,elena.haddad.629@example.com,+1-522-776-3563,North America,standard,one-year,credit_card,True,24,63.73,1509.83,0,16.6,4.0,11,0
+CUST-000630,Mateo Bergman,mateo.bergman.630@example.com,+1-470-969-7770,North America,pro,month-to-month,electronic_check,False,9,81.71,712.48,0,14.1,-26.5,8,1
+CUST-000631,Hannah Mercer,hannah.mercer.631@example.com,+1-582-222-4807,Europe,pro,month-to-month,electronic_check,False,8,99.17,795.67,6,13.4,-8.1,3,1
+CUST-000632,Daniel Vance,daniel.vance.632@example.com,+1-807-756-3028,APAC,basic,two-year,electronic_check,False,58,32.54,1908.18,2,3.8,12.6,23,0
+CUST-000633,Claire Grant,claire.grant.633@example.com,+1-951-741-3283,North America,pro,month-to-month,bank_transfer,True,26,102.49,2526.79,4,25.4,-22.2,11,0
+CUST-000634,Priya Sinha,priya.sinha.634@example.com,+1-389-720-5048,North America,standard,one-year,mailed_check,False,50,53.18,2784.88,0,11.7,6.7,6,0
+CUST-000635,Lucas Santos,lucas.santos.635@example.com,+1-741-578-6198,APAC,enterprise,month-to-month,electronic_check,False,21,224.86,4587.66,2,12.0,-9.4,10,1
+CUST-000636,Camille Sinha,camille.sinha.636@example.com,+1-376-266-4526,Europe,basic,two-year,bank_transfer,True,45,32.57,1359.12,1,3.5,-0.9,26,1
+CUST-000637,Sofia Kowalski,sofia.kowalski.637@example.com,+1-306-661-8112,North America,standard,month-to-month,electronic_check,False,31,56.81,1652.67,0,6.0,15.9,2,0
+CUST-000638,Claire Brooks,claire.brooks.638@example.com,+1-581-887-3157,Europe,standard,month-to-month,mailed_check,False,14,61.96,901.63,1,4.5,-15.2,44,1
+CUST-000639,Tessa Takahashi,tessa.takahashi.639@example.com,+1-500-537-8418,APAC,basic,one-year,bank_transfer,True,34,34.29,1095.2,0,3.0,5.9,25,0
+CUST-000640,Nadia Brooks,nadia.brooks.640@example.com,+1-320-688-8700,Europe,standard,month-to-month,credit_card,True,32,49.97,1613.54,8,21.4,16.6,0,1
+CUST-000641,Ananya Chen,ananya.chen.641@example.com,+1-707-534-9549,North America,standard,month-to-month,electronic_check,False,6,57.19,361.31,0,10.8,-23.7,3,1
+CUST-000642,Liam Bergman,liam.bergman.642@example.com,+1-472-598-3450,Europe,standard,month-to-month,mailed_check,False,38,62.32,2477.74,1,9.8,-10.9,6,0
+CUST-000643,Liam Patel,liam.patel.643@example.com,+1-782-588-6292,APAC,pro,one-year,credit_card,True,25,80.28,1854.01,0,9.1,-1.4,11,0
+CUST-000644,Leila Dutta,leila.dutta.644@example.com,+1-947-706-2163,APAC,basic,month-to-month,electronic_check,True,34,22.41,771.12,0,9.2,21.5,3,0
+CUST-000645,Camille Hayes,camille.hayes.645@example.com,+1-493-595-9588,Europe,pro,two-year,electronic_check,True,14,93.29,1376.93,1,14.9,-4.0,1,0
+CUST-000646,Camille Ferreira,camille.ferreira.646@example.com,+1-730-782-4391,North America,pro,month-to-month,credit_card,True,8,113.99,896.85,1,12.1,1.0,8,1
+CUST-000647,Julian Grant,julian.grant.647@example.com,+1-319-354-8590,North America,basic,month-to-month,credit_card,True,28,23.97,631.54,2,2.6,6.6,32,1
+CUST-000648,Nadia Sinha,nadia.sinha.648@example.com,+1-297-343-9750,APAC,pro,month-to-month,electronic_check,False,31,122.39,3505.81,1,14.6,5.2,1,1
+CUST-000649,Liam Foster,liam.foster.649@example.com,+1-551-493-8606,APAC,basic,month-to-month,electronic_check,True,15,24.16,355.76,0,7.1,-13.9,6,1
+CUST-000650,Ethan Mercer,ethan.mercer.650@example.com,+1-287-828-4606,North America,pro,two-year,electronic_check,True,63,109.82,6889.73,0,24.9,-7.9,1,0
+CUST-000651,Leila Vance,leila.vance.651@example.com,+1-388-566-3203,North America,basic,month-to-month,electronic_check,False,20,25.48,537.37,2,3.7,-8.5,18,1
+CUST-000652,Daniel Mercer,daniel.mercer.652@example.com,+1-223-541-8400,North America,pro,month-to-month,credit_card,True,21,93.47,1918.76,1,16.3,3.1,1,1
+CUST-000653,Julian Moreau,julian.moreau.653@example.com,+1-906-617-3345,North America,pro,month-to-month,bank_transfer,False,8,110.31,841.15,0,19.0,27.9,7,0
+CUST-000654,Liam Nair,liam.nair.654@example.com,+1-664-876-7234,North America,basic,month-to-month,electronic_check,False,7,27.62,185.11,0,7.5,16.3,2,1
+CUST-000655,Sofia Alvarez,sofia.alvarez.655@example.com,+1-431-649-8902,APAC,enterprise,month-to-month,bank_transfer,True,2,236.77,482.29,0,25.9,-29.1,1,1
+CUST-000656,Nadia Bergman,nadia.bergman.656@example.com,+1-490-799-2701,North America,pro,two-year,credit_card,True,62,94.04,5922.56,0,15.3,-2.1,9,0
+CUST-000657,Owen Moreau,owen.moreau.657@example.com,+1-399-744-5528,Europe,pro,month-to-month,credit_card,True,38,92.71,3455.39,1,25.7,-2.0,3,0
+CUST-000658,Elena Takahashi,elena.takahashi.658@example.com,+1-914-900-8929,North America,standard,month-to-month,bank_transfer,False,25,46.97,1186.36,3,9.1,-32.4,8,1
+CUST-000659,Tessa Bergman,tessa.bergman.659@example.com,+1-440-322-7323,North America,standard,month-to-month,bank_transfer,True,17,68.88,1175.74,0,8.8,21.3,5,0
+CUST-000660,Zoe Alvarez,zoe.alvarez.660@example.com,+1-346-818-7701,North America,basic,two-year,electronic_check,False,35,24.76,839.37,0,8.7,10.1,10,0
+CUST-000661,Victor Okafor,victor.okafor.661@example.com,+1-421-653-1801,LATAM,pro,month-to-month,bank_transfer,False,15,122.37,1723.77,2,17.1,-16.8,2,1
+CUST-000662,Camille Ferreira,camille.ferreira.662@example.com,+1-669-345-3961,North America,basic,month-to-month,credit_card,True,29,32.22,878.37,0,5.2,7.3,4,1
+CUST-000663,Noah Hayes,noah.hayes.663@example.com,+1-619-607-1995,Europe,basic,one-year,credit_card,True,32,37.31,1212.64,0,17.9,11.9,8,0
+CUST-000664,Camille Nair,camille.nair.664@example.com,+1-886-523-3019,APAC,basic,month-to-month,bank_transfer,True,9,29.71,249.49,2,1.2,-11.2,23,1
+CUST-000665,Hannah Vance,hannah.vance.665@example.com,+1-905-880-4542,APAC,standard,one-year,bank_transfer,False,29,69.8,1899.64,0,12.1,3.2,2,0
+CUST-000666,Maya Foster,maya.foster.666@example.com,+1-498-539-7269,North America,basic,one-year,mailed_check,False,13,21.86,284.22,0,6.6,2.6,1,0
+CUST-000667,Liam Vance,liam.vance.667@example.com,+1-434-492-3170,Europe,pro,month-to-month,mailed_check,False,27,101.16,2736.88,0,15.0,-4.0,5,0
+CUST-000668,Tessa Grant,tessa.grant.668@example.com,+1-284-775-4881,LATAM,enterprise,two-year,credit_card,True,59,204.7,11792.64,0,16.6,10.7,12,0
+CUST-000669,Zoe Brooks,zoe.brooks.669@example.com,+1-912-424-2375,APAC,standard,one-year,credit_card,False,52,49.57,2449.39,0,6.4,-0.3,4,0
+CUST-000670,Aarav Hayes,aarav.hayes.670@example.com,+1-304-523-9059,Europe,pro,month-to-month,credit_card,True,10,114.81,1108.77,1,15.5,0.5,12,0
+CUST-000671,Zoe Ferreira,zoe.ferreira.671@example.com,+1-299-978-7580,North America,basic,month-to-month,bank_transfer,True,6,38.0,226.71,0,7.5,-25.5,0,0
+CUST-000672,Aarav Ferreira,aarav.ferreira.672@example.com,+1-503-870-4706,LATAM,standard,two-year,credit_card,True,14,66.17,955.09,2,10.1,-25.7,12,0
+CUST-000673,Claire Vance,claire.vance.673@example.com,+1-379-853-5518,North America,basic,month-to-month,electronic_check,False,6,28.26,170.45,0,4.1,-7.9,45,1
+CUST-000674,Daniel Patel,daniel.patel.674@example.com,+1-440-323-6625,APAC,basic,one-year,bank_transfer,True,48,26.23,1167.04,1,1.1,41.0,18,0
+CUST-000675,Claire Dutta,claire.dutta.675@example.com,+1-643-909-6953,LATAM,standard,two-year,electronic_check,True,58,55.59,3411.87,0,15.3,15.1,11,0
+CUST-000676,Mateo Haddad,mateo.haddad.676@example.com,+1-237-858-5530,APAC,pro,two-year,mailed_check,False,40,92.5,3808.97,0,19.3,-4.0,4,0
+CUST-000677,Mateo Foster,mateo.foster.677@example.com,+1-822-289-7170,APAC,standard,month-to-month,mailed_check,False,17,54.0,945.7,1,15.7,14.8,9,0
+CUST-000678,Tessa Chen,tessa.chen.678@example.com,+1-443-468-6226,Europe,standard,two-year,credit_card,True,21,65.52,1345.53,0,10.4,-4.1,3,0
+CUST-000679,Camille Kim,camille.kim.679@example.com,+1-604-557-2991,North America,standard,month-to-month,electronic_check,True,13,61.25,799.04,0,15.6,-25.9,9,1
+CUST-000680,Claire Bergman,claire.bergman.680@example.com,+1-552-453-4283,North America,standard,one-year,bank_transfer,True,35,46.94,1738.85,0,6.0,18.9,1,0
+CUST-000681,Noah Lindqvist,noah.lindqvist.681@example.com,+1-536-837-7493,Europe,basic,month-to-month,electronic_check,False,26,35.83,886.04,2,3.1,-6.5,18,1
+CUST-000682,Julian Nair,julian.nair.682@example.com,+1-495-276-5727,APAC,standard,two-year,credit_card,True,18,54.78,920.82,0,12.5,0.5,8,0
+CUST-000683,Ananya Ferreira,ananya.ferreira.683@example.com,+1-250-981-5688,North America,basic,month-to-month,mailed_check,False,18,37.92,711.09,0,6.7,1.3,1,0
+CUST-000684,Marcus Bergman,marcus.bergman.684@example.com,+1-261-476-4197,Europe,basic,month-to-month,bank_transfer,True,6,25.33,148.41,4,0.4,-4.6,36,1
+CUST-000685,Owen Grant,owen.grant.685@example.com,+1-687-235-8623,APAC,pro,month-to-month,credit_card,True,10,82.71,870.08,1,15.5,1.5,9,0
+CUST-000686,Hannah Okafor,hannah.okafor.686@example.com,+1-227-755-4899,Europe,standard,two-year,electronic_check,True,17,54.12,934.6,0,11.5,-29.9,4,1
+CUST-000687,Zoe Chen,zoe.chen.687@example.com,+1-593-437-8851,Europe,basic,month-to-month,electronic_check,False,13,31.24,420.79,1,8.7,12.3,10,1
+CUST-000688,Noah Dutta,noah.dutta.688@example.com,+1-470-527-9776,North America,standard,two-year,electronic_check,False,25,48.41,1225.78,1,14.2,8.5,5,0
+CUST-000689,Julian Takahashi,julian.takahashi.689@example.com,+1-625-939-7076,Europe,standard,two-year,credit_card,False,40,49.73,1830.86,2,15.6,2.1,12,1
+CUST-000690,Lucas Takahashi,lucas.takahashi.690@example.com,+1-308-718-6120,APAC,basic,one-year,credit_card,True,12,36.55,442.21,5,0.4,-5.0,20,0
+CUST-000691,Victor Chen,victor.chen.691@example.com,+1-956-880-3455,North America,pro,one-year,credit_card,True,36,95.62,3180.51,1,13.4,-38.9,1,0
+CUST-000692,Ananya Hayes,ananya.hayes.692@example.com,+1-769-484-4477,APAC,standard,one-year,electronic_check,False,21,51.8,1021.02,0,11.2,10.3,11,0
+CUST-000693,Leila Nair,leila.nair.693@example.com,+1-945-950-5461,North America,basic,month-to-month,credit_card,True,3,20.97,58.95,0,7.6,-20.1,8,1
+CUST-000694,Hannah Grant,hannah.grant.694@example.com,+1-383-260-2640,North America,standard,month-to-month,credit_card,True,9,61.24,509.67,2,10.7,-6.5,1,0
+CUST-000695,Claire Alvarez,claire.alvarez.695@example.com,+1-229-803-6841,APAC,standard,month-to-month,credit_card,True,14,67.37,944.16,0,3.8,-8.4,32,1
+CUST-000696,Elena Nair,elena.nair.696@example.com,+1-203-473-4217,Europe,pro,month-to-month,credit_card,True,5,91.32,465.46,0,8.2,10.9,11,1
+CUST-000697,Mateo Patel,mateo.patel.697@example.com,+1-522-672-6791,North America,pro,one-year,mailed_check,False,15,94.59,1381.64,3,17.2,-19.9,6,1
+CUST-000698,Hannah Kowalski,hannah.kowalski.698@example.com,+1-423-425-1485,APAC,enterprise,one-year,electronic_check,False,40,173.98,7249.67,0,29.0,15.8,12,0
+CUST-000699,Maya Ferreira,maya.ferreira.699@example.com,+1-304-240-1222,Europe,pro,month-to-month,bank_transfer,False,6,85.15,479.29,0,7.7,-7.6,12,1
+CUST-000700,Ethan Rostova,ethan.rostova.700@example.com,+1-358-250-6642,LATAM,standard,month-to-month,bank_transfer,True,15,66.71,990.23,1,8.3,-17.6,5,1
+CUST-000701,Rohan Grant,rohan.grant.701@example.com,+1-540-709-9307,North America,standard,one-year,electronic_check,True,18,71.08,1339.74,0,16.6,5.8,9,0
+CUST-000702,Mateo Grant,mateo.grant.702@example.com,+1-522-727-9916,North America,pro,month-to-month,bank_transfer,True,32,100.69,3174.82,2,6.9,43.2,12,0
+CUST-000703,Elena Okafor,elena.okafor.703@example.com,+1-548-237-4756,Europe,basic,month-to-month,electronic_check,False,27,30.23,812.38,9,1.6,13.8,21,1
+CUST-000704,Mateo Sinha,mateo.sinha.704@example.com,+1-349-434-6621,North America,basic,two-year,credit_card,True,63,32.05,1879.88,0,3.2,6.5,40,0
+CUST-000705,Sofia Kowalski,sofia.kowalski.705@example.com,+1-407-333-5336,LATAM,standard,month-to-month,credit_card,True,25,46.63,1213.39,1,2.7,-0.5,45,1
+CUST-000706,Noah Brooks,noah.brooks.706@example.com,+1-256-912-9549,Europe,pro,month-to-month,bank_transfer,True,32,119.32,3629.68,0,15.8,41.1,11,0
+CUST-000707,Nadia Patel,nadia.patel.707@example.com,+1-822-842-5653,APAC,standard,month-to-month,bank_transfer,False,21,61.55,1212.66,0,1.7,-7.2,13,0
+CUST-000708,Victor Moreau,victor.moreau.708@example.com,+1-636-779-1392,North America,enterprise,one-year,mailed_check,False,53,186.29,10075.89,0,26.1,-12.5,9,0
+CUST-000709,Noah Brooks,noah.brooks.709@example.com,+1-780-324-8707,LATAM,standard,month-to-month,credit_card,True,21,45.85,914.33,4,10.7,-19.8,4,1
+CUST-000710,Mateo Patel,mateo.patel.710@example.com,+1-578-208-2840,North America,standard,month-to-month,electronic_check,False,2,60.96,123.5,0,13.5,-21.9,7,0
+CUST-000711,Noah Brooks,noah.brooks.711@example.com,+1-736-664-9608,APAC,standard,month-to-month,mailed_check,False,7,49.95,360.63,3,19.1,-0.1,12,1
+CUST-000712,Marcus Mercer,marcus.mercer.712@example.com,+1-227-684-5625,APAC,basic,one-year,bank_transfer,True,15,34.24,521.21,0,8.5,-12.2,4,0
+CUST-000713,Liam Santos,liam.santos.713@example.com,+1-219-800-4202,Europe,basic,month-to-month,electronic_check,False,5,37.57,183.1,3,10.2,-3.8,8,1
+CUST-000714,Claire Chen,claire.chen.714@example.com,+1-511-768-3893,North America,basic,one-year,credit_card,True,40,25.39,1000.82,7,3.0,3.1,38,1
+CUST-000715,Aarav Okafor,aarav.okafor.715@example.com,+1-646-773-7834,APAC,pro,two-year,bank_transfer,True,33,104.19,3520.61,0,6.7,-12.4,2,0
+CUST-000716,Daniel Alvarez,daniel.alvarez.716@example.com,+1-226-761-1201,North America,standard,month-to-month,mailed_check,False,34,67.72,2408.66,2,1.1,15.7,39,1
+CUST-000717,Priya Bennett,priya.bennett.717@example.com,+1-653-716-4205,Europe,basic,month-to-month,electronic_check,False,28,28.14,743.91,4,0.4,-5.7,20,1
+CUST-000718,Victor Vance,victor.vance.718@example.com,+1-436-325-3998,Europe,enterprise,month-to-month,electronic_check,False,33,232.74,7373.49,0,21.3,-5.8,0,0
+CUST-000719,Liam Brooks,liam.brooks.719@example.com,+1-725-533-2378,North America,standard,month-to-month,mailed_check,False,12,55.41,675.87,0,0.9,-21.4,30,1
+CUST-000720,Daniel Okafor,daniel.okafor.720@example.com,+1-360-473-2789,North America,basic,month-to-month,credit_card,True,34,34.95,1170.44,3,11.3,4.2,11,0
+CUST-000721,Leila Foster,leila.foster.721@example.com,+1-839-881-6309,North America,basic,month-to-month,electronic_check,False,34,37.62,1178.45,0,13.2,5.6,0,0
+CUST-000722,Noah Haddad,noah.haddad.722@example.com,+1-244-862-9431,North America,basic,month-to-month,bank_transfer,True,3,34.34,97.09,3,0.4,-19.3,23,1
+CUST-000723,Daniel Ferreira,daniel.ferreira.723@example.com,+1-398-257-5830,LATAM,basic,month-to-month,credit_card,True,32,30.68,986.84,1,8.8,6.2,1,0
+CUST-000724,Camille Takahashi,camille.takahashi.724@example.com,+1-948-414-5312,APAC,basic,two-year,electronic_check,True,62,20.97,1299.81,0,16.4,-21.5,3,0
+CUST-000725,Camille Dutta,camille.dutta.725@example.com,+1-571-853-5688,APAC,enterprise,month-to-month,electronic_check,False,14,230.66,3000.71,0,27.5,31.7,8,0
+CUST-000726,Mateo Okafor,mateo.okafor.726@example.com,+1-374-399-1085,LATAM,standard,month-to-month,electronic_check,False,11,48.73,544.5,1,6.0,-46.8,7,1
+CUST-000727,Leila Brooks,leila.brooks.727@example.com,+1-932-487-1099,North America,basic,month-to-month,credit_card,True,14,35.68,518.63,0,10.0,-22.4,0,1
+CUST-000728,Nadia Kowalski,nadia.kowalski.728@example.com,+1-914-831-6295,North America,basic,two-year,bank_transfer,True,41,25.56,1076.48,0,1.2,7.8,31,0
+CUST-000729,Sofia Alvarez,sofia.alvarez.729@example.com,+1-911-238-9574,Europe,standard,month-to-month,electronic_check,False,6,46.6,266.51,2,10.5,1.7,1,1
+CUST-000730,Leila Foster,leila.foster.730@example.com,+1-304-757-4553,APAC,basic,month-to-month,electronic_check,False,23,35.08,775.67,1,7.0,-2.1,8,1
+CUST-000731,Nadia Haddad,nadia.haddad.731@example.com,+1-322-828-6944,LATAM,pro,month-to-month,credit_card,True,14,123.89,1620.67,1,11.3,-7.7,8,1
+CUST-000732,Aarav Foster,aarav.foster.732@example.com,+1-429-400-1767,APAC,standard,one-year,credit_card,False,19,59.84,1101.09,0,5.5,-10.9,3,0
+CUST-000733,Zoe Santos,zoe.santos.733@example.com,+1-507-260-4159,North America,enterprise,two-year,credit_card,True,62,156.46,9594.47,0,32.4,-16.0,8,0
+CUST-000734,Noah Takahashi,noah.takahashi.734@example.com,+1-805-940-2436,APAC,standard,month-to-month,electronic_check,False,36,65.39,2185.06,2,24.4,16.9,7,1
+CUST-000735,Lucas Sinha,lucas.sinha.735@example.com,+1-963-422-6621,Europe,pro,month-to-month,electronic_check,False,28,110.56,3148.27,2,12.3,-21.7,1,0
+CUST-000736,Julian Vance,julian.vance.736@example.com,+1-522-759-3639,North America,basic,one-year,electronic_check,False,46,20.22,881.12,0,16.4,4.6,2,0
+CUST-000737,Claire Patel,claire.patel.737@example.com,+1-566-750-3036,Europe,basic,month-to-month,electronic_check,False,12,31.16,350.66,0,0.4,-11.6,30,1
+CUST-000738,Hannah Rostova,hannah.rostova.738@example.com,+1-708-615-2347,Europe,basic,month-to-month,credit_card,True,34,38.54,1349.11,3,2.9,6.0,33,1
+CUST-000739,Sofia Kim,sofia.kim.739@example.com,+1-840-806-9869,North America,pro,month-to-month,electronic_check,False,3,127.52,380.66,1,8.4,-33.1,7,1
+CUST-000740,Rohan Dutta,rohan.dutta.740@example.com,+1-343-717-7742,Europe,pro,month-to-month,electronic_check,False,29,119.57,3270.44,3,20.3,19.9,12,1
+CUST-000741,Marcus Kowalski,marcus.kowalski.741@example.com,+1-598-940-5743,Europe,pro,one-year,bank_transfer,True,17,117.25,2078.03,0,21.6,-31.9,4,0
+CUST-000742,Sofia Takahashi,sofia.takahashi.742@example.com,+1-789-957-5872,APAC,pro,month-to-month,electronic_check,False,20,90.95,1831.12,2,9.1,-17.3,4,1
+CUST-000743,Victor Dutta,victor.dutta.743@example.com,+1-675-439-3501,North America,basic,one-year,mailed_check,False,20,34.7,639.7,0,12.7,-9.6,10,0
+CUST-000744,Claire Alvarez,claire.alvarez.744@example.com,+1-200-710-7296,North America,pro,month-to-month,electronic_check,False,35,86.86,2999.01,1,16.6,-15.1,0,0
+CUST-000745,Camille Chen,camille.chen.745@example.com,+1-702-904-2759,APAC,standard,month-to-month,credit_card,True,3,45.47,129.99,7,0.4,2.7,16,1
+CUST-000746,Rohan Grant,rohan.grant.746@example.com,+1-806-742-2074,North America,basic,two-year,credit_card,True,29,22.75,618.08,0,0.4,-3.2,26,1
+CUST-000747,Lucas Rostova,lucas.rostova.747@example.com,+1-653-529-5448,APAC,standard,month-to-month,bank_transfer,True,11,71.22,740.77,1,9.0,-22.2,6,1
+CUST-000748,Julian Mercer,julian.mercer.748@example.com,+1-366-799-7602,APAC,basic,month-to-month,electronic_check,True,13,26.84,330.14,2,9.6,5.2,5,1
+CUST-000749,Claire Brooks,claire.brooks.749@example.com,+1-228-487-7865,LATAM,enterprise,month-to-month,credit_card,True,14,285.45,4182.21,1,11.6,6.3,6,1
+CUST-000750,Ethan Ferreira,ethan.ferreira.750@example.com,+1-436-737-8425,North America,standard,month-to-month,electronic_check,True,15,55.25,805.13,0,17.3,5.0,0,0
+CUST-000751,Julian Kim,julian.kim.751@example.com,+1-217-947-5455,Europe,standard,month-to-month,credit_card,True,25,46.23,1065.23,0,18.3,7.8,11,0
+CUST-000752,Leila Alvarez,leila.alvarez.752@example.com,+1-245-612-5534,APAC,pro,month-to-month,mailed_check,False,13,89.86,1152.89,2,12.4,-16.6,10,1
+CUST-000753,Lucas Alvarez,lucas.alvarez.753@example.com,+1-965-955-7359,Europe,standard,month-to-month,bank_transfer,True,27,72.06,1945.81,2,17.1,-9.7,10,0
+CUST-000754,Tessa Bennett,tessa.bennett.754@example.com,+1-496-690-8566,North America,basic,month-to-month,credit_card,False,31,30.37,916.25,7,0.6,-6.4,31,1
+CUST-000755,Liam Alvarez,liam.alvarez.755@example.com,+1-843-914-2856,LATAM,basic,month-to-month,mailed_check,False,22,38.3,807.24,1,10.5,-18.3,10,1
+CUST-000756,Leila Kim,leila.kim.756@example.com,+1-417-755-5407,Europe,enterprise,one-year,credit_card,True,49,176.1,8522.47,0,34.0,-13.4,3,0
+CUST-000757,Victor Vance,victor.vance.757@example.com,+1-392-729-4810,North America,enterprise,two-year,electronic_check,False,46,201.34,8535.7,1,18.7,-2.8,1,0
+CUST-000758,Victor Ferreira,victor.ferreira.758@example.com,+1-922-369-9071,North America,basic,one-year,credit_card,True,48,35.65,1796.78,2,4.2,14.3,38,0
+CUST-000759,Owen Bergman,owen.bergman.759@example.com,+1-639-233-2576,APAC,basic,month-to-month,credit_card,True,14,21.97,316.78,1,1.5,16.9,27,1
+CUST-000760,Claire Chen,claire.chen.760@example.com,+1-675-515-5242,Europe,pro,two-year,mailed_check,False,67,102.67,6419.6,0,23.8,-3.7,8,0
+CUST-000761,Nadia Hayes,nadia.hayes.761@example.com,+1-330-481-8728,APAC,enterprise,month-to-month,mailed_check,False,30,160.02,4521.86,2,16.8,37.3,0,0
+CUST-000762,Daniel Haddad,daniel.haddad.762@example.com,+1-254-497-2446,APAC,standard,one-year,electronic_check,True,7,69.41,471.94,0,14.8,-22.6,9,0
+CUST-000763,Aarav Kowalski,aarav.kowalski.763@example.com,+1-623-556-2475,North America,standard,two-year,electronic_check,False,24,68.42,1573.46,3,14.4,15.6,2,0
+CUST-000764,Camille Dutta,camille.dutta.764@example.com,+1-325-319-9535,North America,basic,one-year,electronic_check,False,34,24.52,865.26,0,10.0,-8.1,10,0
+CUST-000765,Lucas Haddad,lucas.haddad.765@example.com,+1-575-638-6492,LATAM,standard,month-to-month,credit_card,True,7,54.66,391.14,5,5.3,9.7,4,1
+CUST-000766,Sofia Alvarez,sofia.alvarez.766@example.com,+1-205-824-1658,North America,pro,two-year,bank_transfer,False,48,103.39,4982.79,0,17.1,16.9,1,0
+CUST-000767,Priya Brooks,priya.brooks.767@example.com,+1-486-655-3733,Europe,pro,month-to-month,electronic_check,True,38,93.41,3738.86,1,18.9,-19.2,6,0
+CUST-000768,Maya Okafor,maya.okafor.768@example.com,+1-427-553-8621,Europe,pro,month-to-month,electronic_check,True,23,92.11,1963.46,6,16.2,-0.8,11,1
+CUST-000769,Elena Bergman,elena.bergman.769@example.com,+1-802-739-9414,North America,standard,month-to-month,bank_transfer,True,24,70.01,1717.65,3,6.5,2.0,6,1
+CUST-000770,Aarav Grant,aarav.grant.770@example.com,+1-660-764-5886,North America,standard,month-to-month,credit_card,True,6,55.58,310.49,7,11.7,-23.8,0,1
+CUST-000771,Hannah Sinha,hannah.sinha.771@example.com,+1-411-629-9422,North America,basic,month-to-month,bank_transfer,True,8,35.82,274.16,0,9.1,6.1,4,1
+CUST-000772,Noah Chen,noah.chen.772@example.com,+1-562-725-6647,North America,basic,two-year,bank_transfer,True,55,21.61,1194.38,2,5.2,20.4,8,0
+CUST-000773,Aarav Kowalski,aarav.kowalski.773@example.com,+1-488-270-4379,North America,basic,one-year,electronic_check,False,36,23.81,824.72,0,14.0,-2.8,1,0
+CUST-000774,Tessa Sinha,tessa.sinha.774@example.com,+1-559-429-9940,APAC,standard,month-to-month,mailed_check,False,3,51.25,149.66,2,12.2,29.0,12,1
+CUST-000775,Mateo Foster,mateo.foster.775@example.com,+1-758-395-8948,North America,pro,month-to-month,credit_card,True,21,119.03,2557.38,0,21.2,20.9,6,0
+CUST-000776,Owen Kim,owen.kim.776@example.com,+1-785-508-3384,LATAM,pro,month-to-month,bank_transfer,True,4,96.34,373.81,0,12.9,11.2,11,0
+CUST-000777,Leila Haddad,leila.haddad.777@example.com,+1-667-994-7639,Europe,standard,month-to-month,credit_card,True,13,56.28,743.11,2,17.0,-40.3,2,1
+CUST-000778,Ananya Patel,ananya.patel.778@example.com,+1-980-255-9258,North America,pro,one-year,bank_transfer,True,47,92.29,4019.83,2,20.9,12.1,6,0
+CUST-000779,Camille Haddad,camille.haddad.779@example.com,+1-831-476-2192,North America,basic,two-year,bank_transfer,True,26,22.41,599.17,0,4.7,-5.0,37,0
+CUST-000780,Claire Kowalski,claire.kowalski.780@example.com,+1-328-256-5723,LATAM,pro,two-year,mailed_check,False,48,82.94,3827.93,1,12.8,12.1,9,0
+CUST-000781,Mateo Moreau,mateo.moreau.781@example.com,+1-290-337-6236,LATAM,pro,two-year,bank_transfer,False,72,119.83,8594.31,0,14.9,26.1,8,0
+CUST-000782,Ananya Santos,ananya.santos.782@example.com,+1-396-881-4518,North America,pro,month-to-month,bank_transfer,True,2,83.78,155.61,0,11.1,8.7,1,1
+CUST-000783,Ethan Haddad,ethan.haddad.783@example.com,+1-611-530-6735,APAC,enterprise,two-year,credit_card,True,55,264.32,14843.78,0,19.6,4.9,5,0
+CUST-000784,Ananya Hayes,ananya.hayes.784@example.com,+1-825-644-6394,LATAM,pro,two-year,bank_transfer,True,72,98.55,7043.34,0,14.7,-15.3,11,0
+CUST-000785,Rohan Takahashi,rohan.takahashi.785@example.com,+1-608-765-5557,Europe,standard,month-to-month,electronic_check,True,28,66.45,1758.23,1,16.2,-19.0,10,1
+CUST-000786,Noah Santos,noah.santos.786@example.com,+1-870-505-1764,Europe,standard,month-to-month,credit_card,False,20,57.39,1209.96,1,0.4,-31.4,9,1
+CUST-000787,Victor Okafor,victor.okafor.787@example.com,+1-221-797-6306,North America,standard,one-year,mailed_check,False,22,59.62,1381.59,1,7.3,-2.9,11,0
+CUST-000788,Claire Moreau,claire.moreau.788@example.com,+1-581-323-3616,Europe,basic,month-to-month,electronic_check,False,25,31.79,779.71,1,11.5,5.2,8,1
+CUST-000789,Owen Bennett,owen.bennett.789@example.com,+1-768-842-5039,North America,pro,one-year,credit_card,True,24,125.71,2883.81,0,16.0,-7.1,1,0
+CUST-000790,Daniel Grant,daniel.grant.790@example.com,+1-729-573-7781,APAC,basic,two-year,electronic_check,False,19,33.56,674.63,0,7.3,5.2,5,0
+CUST-000791,Claire Bennett,claire.bennett.791@example.com,+1-674-298-7572,Europe,basic,month-to-month,credit_card,True,35,33.67,1175.8,2,1.7,20.6,45,1
+CUST-000792,Owen Mercer,owen.mercer.792@example.com,+1-363-356-8967,North America,standard,month-to-month,electronic_check,False,11,65.76,731.79,0,13.2,-28.8,3,1
+CUST-000793,Liam Foster,liam.foster.793@example.com,+1-576-340-5455,LATAM,standard,two-year,bank_transfer,True,64,67.28,4556.28,0,10.3,-11.6,3,0
+CUST-000794,Aarav Lindqvist,aarav.lindqvist.794@example.com,+1-288-896-5091,Europe,basic,two-year,credit_card,False,28,33.01,943.05,0,11.9,-13.6,12,0
+CUST-000795,Noah Chen,noah.chen.795@example.com,+1-845-356-5448,LATAM,enterprise,one-year,electronic_check,False,18,190.05,3178.9,0,35.8,-22.1,4,0
+CUST-000796,Rohan Brooks,rohan.brooks.796@example.com,+1-504-762-6408,North America,standard,one-year,electronic_check,False,11,45.65,493.16,3,9.9,-2.7,5,0
+CUST-000797,Aarav Nair,aarav.nair.797@example.com,+1-608-397-8053,Europe,standard,two-year,credit_card,True,51,70.81,3531.79,3,6.9,4.7,12,0
+CUST-000798,Lucas Dutta,lucas.dutta.798@example.com,+1-623-333-3011,APAC,standard,month-to-month,credit_card,True,17,53.01,890.93,0,6.8,14.6,10,1
+CUST-000799,Owen Bennett,owen.bennett.799@example.com,+1-983-237-1692,APAC,standard,month-to-month,bank_transfer,True,8,70.46,523.76,0,12.8,-8.1,1,1
+CUST-000800,Sofia Okafor,sofia.okafor.800@example.com,+1-361-250-8369,Europe,standard,one-year,mailed_check,False,49,72.11,3275.27,0,20.0,-1.2,9,0
+CUST-000801,Leila Alvarez,leila.alvarez.801@example.com,+1-757-848-2526,APAC,pro,two-year,credit_card,True,26,79.68,2161.69,0,17.1,-20.9,1,0
+CUST-000802,Camille Sinha,camille.sinha.802@example.com,+1-546-460-7086,APAC,pro,one-year,bank_transfer,True,13,107.77,1343.77,0,24.8,-44.5,7,0
+CUST-000803,Nadia Chen,nadia.chen.803@example.com,+1-345-598-3732,North America,standard,month-to-month,electronic_check,False,32,72.31,2393.05,1,0.4,39.3,34,1
+CUST-000804,Hannah Okafor,hannah.okafor.804@example.com,+1-464-978-5363,Europe,standard,month-to-month,mailed_check,False,19,68.67,1211.35,6,14.1,19.5,1,1
+CUST-000805,Tessa Sinha,tessa.sinha.805@example.com,+1-694-533-7905,North America,standard,month-to-month,bank_transfer,False,5,53.77,264.13,4,11.9,3.6,6,1
+CUST-000806,Tessa Chen,tessa.chen.806@example.com,+1-364-245-8108,North America,pro,month-to-month,credit_card,True,33,125.81,4107.22,0,21.7,-16.2,5,1
+CUST-000807,Lucas Haddad,lucas.haddad.807@example.com,+1-900-319-7723,APAC,basic,month-to-month,credit_card,True,28,26.53,708.27,0,5.7,23.7,2,0
+CUST-000808,Hannah Moreau,hannah.moreau.808@example.com,+1-937-388-5293,Europe,standard,month-to-month,credit_card,True,7,45.22,318.3,0,10.0,5.1,3,1
+CUST-000809,Julian Santos,julian.santos.809@example.com,+1-549-635-7875,Europe,standard,one-year,bank_transfer,True,36,63.6,2152.51,0,13.1,11.1,10,0
+CUST-000810,Sofia Okafor,sofia.okafor.810@example.com,+1-706-534-5502,Europe,basic,month-to-month,bank_transfer,True,2,23.0,48.1,3,5.5,-12.9,3,1
+CUST-000811,Ethan Dutta,ethan.dutta.811@example.com,+1-352-991-5760,North America,basic,month-to-month,credit_card,True,20,37.64,778.21,0,7.0,-29.2,6,1
+CUST-000812,Tessa Alvarez,tessa.alvarez.812@example.com,+1-962-910-5964,LATAM,standard,month-to-month,mailed_check,False,8,53.1,408.35,1,11.8,3.4,10,1
+CUST-000813,Aarav Vance,aarav.vance.813@example.com,+1-235-504-6540,North America,pro,one-year,electronic_check,True,49,106.32,5338.45,0,16.9,-15.0,11,0
+CUST-000814,Liam Grant,liam.grant.814@example.com,+1-724-295-7478,Europe,enterprise,month-to-month,credit_card,True,7,283.2,2061.3,7,30.5,11.6,0,1
+CUST-000815,Owen Foster,owen.foster.815@example.com,+1-608-480-9827,North America,standard,month-to-month,bank_transfer,True,13,60.37,724.75,0,15.6,-11.4,12,0
+CUST-000816,Julian Brooks,julian.brooks.816@example.com,+1-788-390-1621,North America,pro,one-year,mailed_check,False,24,81.26,2043.56,0,13.5,-9.4,2,0
+CUST-000817,Ananya Okafor,ananya.okafor.817@example.com,+1-832-447-3397,Europe,standard,two-year,bank_transfer,True,57,55.64,3198.87,1,9.4,17.6,6,0
+CUST-000818,Claire Rostova,claire.rostova.818@example.com,+1-745-930-5746,Europe,standard,one-year,credit_card,False,20,46.92,976.54,1,9.7,-0.8,0,0
+CUST-000819,Victor Rostova,victor.rostova.819@example.com,+1-898-275-6214,North America,standard,two-year,bank_transfer,True,34,49.5,1657.93,0,15.0,1.7,2,0
+CUST-000820,Sofia Rostova,sofia.rostova.820@example.com,+1-732-273-4929,LATAM,basic,two-year,bank_transfer,True,41,21.9,924.47,2,8.3,30.7,9,0
+CUST-000821,Maya Moreau,maya.moreau.821@example.com,+1-791-928-6858,APAC,pro,month-to-month,credit_card,False,12,118.05,1485.64,0,11.3,-26.5,9,0
+CUST-000822,Marcus Haddad,marcus.haddad.822@example.com,+1-667-722-1830,APAC,pro,one-year,credit_card,True,38,98.95,3635.73,0,17.6,11.6,4,0
+CUST-000823,Hannah Nair,hannah.nair.823@example.com,+1-979-271-7287,North America,enterprise,month-to-month,credit_card,True,23,194.3,4646.89,0,24.9,9.0,0,0
+CUST-000824,Priya Dutta,priya.dutta.824@example.com,+1-555-790-2144,North America,basic,month-to-month,bank_transfer,True,26,34.84,844.76,1,4.6,-8.8,15,1
+CUST-000825,Sofia Okafor,sofia.okafor.825@example.com,+1-895-930-4489,North America,basic,month-to-month,electronic_check,False,30,38.52,1171.0,2,11.5,-45.3,7,1
+CUST-000826,Hannah Chen,hannah.chen.826@example.com,+1-890-825-2104,North America,standard,two-year,mailed_check,False,65,67.61,4572.04,0,22.3,31.2,12,0
+CUST-000827,Camille Lindqvist,camille.lindqvist.827@example.com,+1-336-794-8683,North America,pro,month-to-month,credit_card,True,34,126.29,4040.99,0,17.6,-7.8,9,0
+CUST-000828,Julian Chen,julian.chen.828@example.com,+1-721-456-8030,North America,pro,month-to-month,credit_card,True,9,102.15,914.82,4,11.3,5.4,5,1
+CUST-000829,Elena Kowalski,elena.kowalski.829@example.com,+1-228-707-7609,Europe,standard,month-to-month,electronic_check,True,22,49.87,1118.16,1,5.0,-4.9,11,1
+CUST-000830,Lucas Nair,lucas.nair.830@example.com,+1-629-800-5643,North America,standard,one-year,bank_transfer,True,34,62.11,2207.83,0,13.9,-17.1,2,0
+CUST-000831,Rohan Foster,rohan.foster.831@example.com,+1-626-274-8162,APAC,enterprise,month-to-month,electronic_check,True,37,255.47,9810.67,2,24.9,16.1,4,0
+CUST-000832,Ananya Rostova,ananya.rostova.832@example.com,+1-734-907-2090,APAC,basic,month-to-month,electronic_check,False,14,37.93,542.64,0,0.4,-18.6,39,0
+CUST-000833,Priya Nair,priya.nair.833@example.com,+1-426-236-4461,North America,standard,two-year,electronic_check,False,72,53.59,3775.24,0,8.9,13.9,1,0
+CUST-000834,Priya Vance,priya.vance.834@example.com,+1-447-287-4982,North America,enterprise,month-to-month,electronic_check,False,8,272.65,2137.45,0,20.3,-19.7,9,1
+CUST-000835,Elena Chen,elena.chen.835@example.com,+1-207-624-9729,APAC,basic,one-year,electronic_check,False,27,32.73,925.48,2,10.2,54.8,9,0
+CUST-000836,Daniel Takahashi,daniel.takahashi.836@example.com,+1-316-304-1260,North America,basic,month-to-month,mailed_check,False,12,29.16,339.47,1,10.5,5.7,10,1
+CUST-000837,Ananya Ferreira,ananya.ferreira.837@example.com,+1-236-800-7511,Europe,standard,two-year,bank_transfer,True,55,68.87,3967.72,1,15.7,19.9,3,0
+CUST-000838,Victor Kim,victor.kim.838@example.com,+1-544-438-7424,North America,basic,month-to-month,electronic_check,False,27,30.85,829.4,0,8.6,7.8,11,1
+CUST-000839,Julian Moreau,julian.moreau.839@example.com,+1-382-926-8668,North America,standard,one-year,electronic_check,False,16,51.84,835.52,1,8.0,-11.4,12,0
+CUST-000840,Zoe Alvarez,zoe.alvarez.840@example.com,+1-268-557-3739,North America,pro,month-to-month,electronic_check,False,11,126.5,1387.7,0,9.2,-19.7,11,1
+CUST-000841,Sofia Bennett,sofia.bennett.841@example.com,+1-310-319-7863,Europe,standard,one-year,credit_card,True,45,63.0,2690.35,0,12.8,13.2,2,0
+CUST-000842,Nadia Patel,nadia.patel.842@example.com,+1-205-532-9596,APAC,standard,month-to-month,bank_transfer,False,5,70.58,328.82,0,13.3,-38.1,2,1
+CUST-000843,Priya Moreau,priya.moreau.843@example.com,+1-359-639-8256,North America,basic,one-year,credit_card,True,42,23.44,999.12,0,4.8,-1.1,31,0
+CUST-000844,Owen Lindqvist,owen.lindqvist.844@example.com,+1-488-765-2077,North America,pro,one-year,electronic_check,False,18,127.95,2374.42,0,12.9,-2.1,6,0
+CUST-000845,Liam Lindqvist,liam.lindqvist.845@example.com,+1-809-705-2544,North America,standard,two-year,credit_card,True,69,54.25,3508.47,1,2.2,-5.3,25,0
+CUST-000846,Aarav Alvarez,aarav.alvarez.846@example.com,+1-712-361-1859,Europe,basic,one-year,electronic_check,False,39,23.0,928.38,0,4.2,-17.0,41,1
+CUST-000847,Nadia Ferreira,nadia.ferreira.847@example.com,+1-320-915-3655,LATAM,standard,two-year,bank_transfer,True,41,59.75,2466.49,1,16.7,2.7,3,0
+CUST-000848,Owen Mercer,owen.mercer.848@example.com,+1-773-475-1233,North America,standard,month-to-month,credit_card,True,16,69.59,1093.18,6,2.5,-28.6,36,1
+CUST-000849,Lucas Moreau,lucas.moreau.849@example.com,+1-882-330-6719,North America,basic,month-to-month,bank_transfer,True,37,34.48,1223.44,0,4.2,14.8,45,0
+CUST-000850,Julian Okafor,julian.okafor.850@example.com,+1-207-380-2371,North America,standard,month-to-month,electronic_check,False,16,50.56,802.23,3,12.0,15.3,5,1
+CUST-000851,Liam Kowalski,liam.kowalski.851@example.com,+1-756-453-3687,North America,basic,two-year,credit_card,True,38,30.49,1177.63,0,4.6,-7.0,43,0
+CUST-000852,Ananya Haddad,ananya.haddad.852@example.com,+1-340-529-2941,North America,basic,two-year,credit_card,False,32,31.29,1057.89,0,12.3,-28.4,1,0
+CUST-000853,Liam Kim,liam.kim.853@example.com,+1-858-424-3818,APAC,pro,month-to-month,credit_card,True,19,91.99,1760.93,1,23.7,20.7,9,0
+CUST-000854,Liam Brooks,liam.brooks.854@example.com,+1-468-997-2110,APAC,enterprise,month-to-month,bank_transfer,True,27,227.53,5687.91,0,16.5,-7.9,4,0
+CUST-000855,Daniel Bergman,daniel.bergman.855@example.com,+1-486-263-6756,APAC,basic,two-year,credit_card,True,35,38.7,1347.76,4,3.8,-1.4,39,0
+CUST-000856,Liam Haddad,liam.haddad.856@example.com,+1-311-697-4098,Europe,standard,month-to-month,credit_card,True,22,48.96,1041.51,0,10.0,8.4,9,0
+CUST-000857,Zoe Vance,zoe.vance.857@example.com,+1-591-239-2907,APAC,enterprise,month-to-month,electronic_check,False,24,199.7,4490.97,1,17.6,-6.1,9,1
+CUST-000858,Victor Patel,victor.patel.858@example.com,+1-340-208-2070,Europe,standard,one-year,electronic_check,False,56,56.77,2944.57,1,10.6,-19.0,11,0
+CUST-000859,Ethan Bergman,ethan.bergman.859@example.com,+1-749-727-1440,APAC,pro,two-year,electronic_check,False,44,113.64,5000.59,0,18.5,-3.8,4,0
+CUST-000860,Aarav Kowalski,aarav.kowalski.860@example.com,+1-882-672-4200,North America,standard,two-year,bank_transfer,True,55,57.22,2923.47,0,8.9,60.7,0,0
+CUST-000861,Tessa Santos,tessa.santos.861@example.com,+1-585-853-5984,LATAM,basic,month-to-month,credit_card,True,14,31.42,448.19,0,6.2,-14.8,10,1
+CUST-000862,Noah Ferreira,noah.ferreira.862@example.com,+1-486-797-5911,Europe,enterprise,two-year,credit_card,True,40,227.82,9585.79,0,35.0,5.3,11,0
+CUST-000863,Hannah Patel,hannah.patel.863@example.com,+1-345-716-4629,LATAM,basic,two-year,electronic_check,True,22,30.79,686.37,0,14.6,-15.8,8,0
+CUST-000864,Owen Rostova,owen.rostova.864@example.com,+1-579-495-4153,North America,basic,one-year,bank_transfer,True,53,23.1,1263.44,1,6.4,13.1,12,0
+CUST-000865,Maya Patel,maya.patel.865@example.com,+1-363-865-6649,North America,standard,month-to-month,electronic_check,False,25,65.99,1595.09,0,14.8,0.7,0,0
+CUST-000866,Daniel Santos,daniel.santos.866@example.com,+1-915-974-3154,North America,basic,one-year,bank_transfer,True,16,29.54,444.94,0,8.5,6.4,2,0
+CUST-000867,Claire Lindqvist,claire.lindqvist.867@example.com,+1-567-301-6886,Europe,basic,one-year,mailed_check,False,35,28.84,947.04,0,9.1,-38.2,12,0
+CUST-000868,Aarav Haddad,aarav.haddad.868@example.com,+1-534-215-5833,APAC,pro,one-year,bank_transfer,True,15,124.54,1870.0,1,10.4,-3.0,9,0
+CUST-000869,Lucas Haddad,lucas.haddad.869@example.com,+1-243-804-7781,North America,pro,two-year,credit_card,True,60,114.54,6643.08,1,21.3,-14.4,2,0
+CUST-000870,Ananya Vance,ananya.vance.870@example.com,+1-883-348-9431,Europe,standard,two-year,electronic_check,True,16,68.94,1026.59,1,6.5,-6.1,8,1
+CUST-000871,Zoe Chen,zoe.chen.871@example.com,+1-987-966-8031,LATAM,basic,two-year,bank_transfer,True,38,26.62,984.4,1,4.7,-15.1,23,0
+CUST-000872,Marcus Takahashi,marcus.takahashi.872@example.com,+1-709-809-5137,North America,standard,month-to-month,electronic_check,False,22,59.38,1304.74,1,9.1,39.3,11,0
+CUST-000873,Priya Foster,priya.foster.873@example.com,+1-816-976-2695,North America,pro,one-year,electronic_check,False,48,98.75,4482.84,0,15.5,-2.0,2,0
+CUST-000874,Daniel Kim,daniel.kim.874@example.com,+1-433-244-9484,North America,standard,one-year,bank_transfer,True,13,60.83,830.57,1,7.6,-57.3,0,1
+CUST-000875,Julian Bennett,julian.bennett.875@example.com,+1-894-840-8356,APAC,standard,one-year,electronic_check,False,7,46.93,307.98,0,17.2,-1.1,11,0
+CUST-000876,Tessa Santos,tessa.santos.876@example.com,+1-953-250-7085,North America,basic,month-to-month,bank_transfer,False,32,33.8,1045.47,3,0.4,-11.9,20,1
+CUST-000877,Julian Hayes,julian.hayes.877@example.com,+1-429-968-3919,Europe,enterprise,month-to-month,bank_transfer,True,33,165.03,5153.43,0,8.8,29.7,4,0
+CUST-000878,Sofia Lindqvist,sofia.lindqvist.878@example.com,+1-947-548-2708,Europe,pro,one-year,bank_transfer,True,38,84.94,3377.62,0,16.5,-5.0,1,0
+CUST-000879,Liam Ferreira,liam.ferreira.879@example.com,+1-300-794-9979,APAC,standard,two-year,electronic_check,False,32,64.45,2079.52,0,17.4,3.5,11,0
+CUST-000880,Zoe Haddad,zoe.haddad.880@example.com,+1-783-227-4847,North America,standard,two-year,credit_card,True,47,73.43,3342.46,0,17.8,-7.7,10,0
+CUST-000881,Maya Mercer,maya.mercer.881@example.com,+1-267-344-9705,North America,basic,month-to-month,electronic_check,True,29,31.97,867.31,0,9.3,-15.0,6,1
+CUST-000882,Liam Grant,liam.grant.882@example.com,+1-553-828-3329,North America,pro,month-to-month,electronic_check,True,10,89.57,934.01,1,16.2,-61.6,2,1
+CUST-000883,Rohan Santos,rohan.santos.883@example.com,+1-303-448-3860,North America,standard,month-to-month,bank_transfer,True,33,52.39,1676.2,2,13.8,1.7,8,1
+CUST-000884,Daniel Lindqvist,daniel.lindqvist.884@example.com,+1-986-762-3429,North America,enterprise,two-year,electronic_check,False,14,208.79,2853.86,0,21.9,-17.8,9,0
+CUST-000885,Marcus Grant,marcus.grant.885@example.com,+1-798-623-9815,North America,enterprise,month-to-month,mailed_check,False,37,214.19,8056.14,1,21.9,-15.5,7,1
+CUST-000886,Camille Moreau,camille.moreau.886@example.com,+1-564-279-9536,North America,basic,two-year,electronic_check,False,15,20.57,324.89,0,6.0,-30.6,4,1
+CUST-000887,Camille Chen,camille.chen.887@example.com,+1-241-207-7041,North America,enterprise,month-to-month,bank_transfer,True,18,293.62,4953.74,2,16.8,-4.2,1,1
+CUST-000888,Elena Dutta,elena.dutta.888@example.com,+1-581-307-7812,Europe,basic,one-year,credit_card,True,12,27.51,337.49,1,9.9,-8.0,2,0
+CUST-000889,Daniel Dutta,daniel.dutta.889@example.com,+1-321-790-2980,LATAM,basic,month-to-month,electronic_check,True,3,37.53,109.49,0,9.8,-15.3,6,0
+CUST-000890,Rohan Brooks,rohan.brooks.890@example.com,+1-248-927-4254,LATAM,pro,two-year,electronic_check,False,66,112.25,7723.44,0,20.8,-9.3,6,0
+CUST-000891,Lucas Brooks,lucas.brooks.891@example.com,+1-354-806-8609,Europe,standard,one-year,electronic_check,True,43,73.19,2898.39,0,9.6,22.5,2,0
+CUST-000892,Ethan Mercer,ethan.mercer.892@example.com,+1-930-203-9501,LATAM,standard,one-year,credit_card,False,17,48.69,845.73,0,11.3,-15.3,6,0
+CUST-000893,Camille Haddad,camille.haddad.893@example.com,+1-259-213-1985,APAC,basic,month-to-month,credit_card,True,20,21.69,402.44,1,0.4,-35.0,35,1
+CUST-000894,Julian Bennett,julian.bennett.894@example.com,+1-247-535-1772,Europe,standard,month-to-month,electronic_check,True,32,57.62,1904.44,3,15.3,18.7,0,0
+CUST-000895,Marcus Brooks,marcus.brooks.895@example.com,+1-534-982-3247,LATAM,basic,month-to-month,bank_transfer,True,14,32.04,428.11,1,7.8,-3.9,0,1
+CUST-000896,Claire Ferreira,claire.ferreira.896@example.com,+1-770-904-7736,North America,standard,month-to-month,electronic_check,False,6,69.98,410.94,1,12.2,-1.6,6,1
+CUST-000897,Maya Brooks,maya.brooks.897@example.com,+1-907-402-9016,North America,enterprise,month-to-month,credit_card,True,14,202.11,2720.4,1,6.4,-11.8,2,1
+CUST-000898,Owen Rostova,owen.rostova.898@example.com,+1-535-979-7552,North America,basic,month-to-month,credit_card,True,38,22.67,833.16,3,9.2,-2.7,11,1
+CUST-000899,Nadia Nair,nadia.nair.899@example.com,+1-914-619-4937,North America,basic,month-to-month,credit_card,True,16,30.72,514.2,1,1.1,-32.7,8,1
+CUST-000900,Sofia Bergman,sofia.bergman.900@example.com,+1-639-598-3664,APAC,basic,one-year,bank_transfer,False,31,35.58,1116.89,4,12.7,-15.7,11,0
+CUST-000901,Daniel Moreau,daniel.moreau.901@example.com,+1-320-925-9659,North America,pro,one-year,mailed_check,False,25,118.68,3071.04,0,14.4,19.0,3,0
+CUST-000902,Claire Dutta,claire.dutta.902@example.com,+1-561-829-6102,Europe,pro,month-to-month,electronic_check,False,8,120.18,909.3,1,17.9,-13.9,11,1
+CUST-000903,Ethan Rostova,ethan.rostova.903@example.com,+1-420-679-8668,Europe,standard,one-year,electronic_check,False,23,64.95,1416.11,0,13.2,8.4,5,0
+CUST-000904,Aarav Chen,aarav.chen.904@example.com,+1-583-585-3094,Europe,pro,month-to-month,bank_transfer,True,22,84.59,1759.08,1,13.0,-20.7,5,1
+CUST-000905,Zoe Brooks,zoe.brooks.905@example.com,+1-370-378-1875,APAC,pro,month-to-month,bank_transfer,True,9,86.99,795.72,0,22.0,-11.3,2,0
+CUST-000906,Aarav Kim,aarav.kim.906@example.com,+1-811-342-8016,North America,standard,one-year,credit_card,True,22,72.33,1481.52,0,12.8,22.3,11,0
+CUST-000907,Marcus Patel,marcus.patel.907@example.com,+1-798-230-1936,North America,enterprise,one-year,bank_transfer,True,46,191.45,8516.04,0,29.7,8.2,0,0
+CUST-000908,Julian Santos,julian.santos.908@example.com,+1-715-729-8149,North America,enterprise,month-to-month,mailed_check,False,28,190.13,4975.89,0,19.8,-0.4,7,1
+CUST-000909,Sofia Mercer,sofia.mercer.909@example.com,+1-449-405-8917,APAC,standard,one-year,electronic_check,False,14,64.38,899.11,0,15.5,0.5,1,0
+CUST-000910,Liam Nair,liam.nair.910@example.com,+1-605-956-1889,Europe,pro,two-year,bank_transfer,True,67,106.86,6935.07,1,15.4,-0.7,12,0
+CUST-000911,Leila Bennett,leila.bennett.911@example.com,+1-726-618-7931,Europe,standard,month-to-month,credit_card,True,31,73.35,2309.45,1,18.0,-23.0,11,0
+CUST-000912,Hannah Okafor,hannah.okafor.912@example.com,+1-900-531-8596,LATAM,standard,month-to-month,credit_card,False,12,67.4,781.07,2,15.9,-3.9,12,1
+CUST-000913,Mateo Chen,mateo.chen.913@example.com,+1-655-400-9645,LATAM,standard,one-year,electronic_check,True,42,59.47,2612.19,1,18.1,-4.2,5,0
+CUST-000914,Priya Hayes,priya.hayes.914@example.com,+1-380-275-9507,LATAM,standard,month-to-month,bank_transfer,True,36,48.05,1757.13,0,12.9,5.3,9,0
+CUST-000915,Priya Brooks,priya.brooks.915@example.com,+1-691-980-7588,North America,standard,month-to-month,electronic_check,False,27,54.12,1396.42,0,22.3,-8.7,5,1
+CUST-000916,Liam Santos,liam.santos.916@example.com,+1-712-818-8375,North America,basic,two-year,credit_card,True,62,33.38,1908.92,2,12.9,-12.3,1,0
+CUST-000917,Ananya Santos,ananya.santos.917@example.com,+1-744-404-7081,North America,pro,month-to-month,credit_card,True,12,114.15,1357.83,0,8.7,-14.8,0,1
+CUST-000918,Marcus Hayes,marcus.hayes.918@example.com,+1-894-813-2007,APAC,basic,two-year,electronic_check,True,67,33.81,2115.51,0,10.1,7.1,8,0
+CUST-000919,Liam Sinha,liam.sinha.919@example.com,+1-984-654-9995,LATAM,basic,month-to-month,credit_card,True,16,19.2,323.12,0,13.4,5.6,6,0
+CUST-000920,Priya Bergman,priya.bergman.920@example.com,+1-428-254-6496,North America,pro,one-year,bank_transfer,True,30,87.69,2737.6,3,11.7,-15.5,3,1
+CUST-000921,Daniel Rostova,daniel.rostova.921@example.com,+1-246-290-6309,North America,standard,two-year,electronic_check,False,60,61.17,3626.17,0,10.3,10.6,5,0
+CUST-000922,Nadia Hayes,nadia.hayes.922@example.com,+1-377-843-5388,LATAM,standard,month-to-month,credit_card,True,14,66.82,879.96,0,6.2,-21.8,8,1
+CUST-000923,Aarav Hayes,aarav.hayes.923@example.com,+1-657-950-1453,North America,pro,two-year,electronic_check,True,16,107.63,1667.2,1,14.7,6.5,4,0
+CUST-000924,Marcus Bergman,marcus.bergman.924@example.com,+1-627-640-1941,North America,basic,month-to-month,mailed_check,False,8,38.78,287.73,1,8.7,3.4,0,1
+CUST-000925,Mateo Takahashi,mateo.takahashi.925@example.com,+1-446-686-9442,Europe,pro,month-to-month,mailed_check,False,29,121.67,3388.57,1,17.5,-14.9,6,0
+CUST-000926,Lucas Lindqvist,lucas.lindqvist.926@example.com,+1-900-669-2032,APAC,pro,month-to-month,credit_card,True,7,126.65,863.87,2,19.5,-7.6,2,0
+CUST-000927,Mateo Rostova,mateo.rostova.927@example.com,+1-986-423-2885,North America,pro,two-year,mailed_check,False,37,108.69,4137.78,0,21.6,5.1,1,0
+CUST-000928,Camille Santos,camille.santos.928@example.com,+1-314-872-7888,LATAM,standard,one-year,credit_card,False,45,71.23,3034.22,1,12.5,-3.4,1,0
+CUST-000929,Noah Patel,noah.patel.929@example.com,+1-743-344-7606,North America,pro,one-year,credit_card,True,11,119.03,1256.87,1,16.8,15.7,8,0
+CUST-000930,Ananya Moreau,ananya.moreau.930@example.com,+1-807-614-2243,LATAM,standard,one-year,electronic_check,False,53,63.29,3439.84,1,15.9,-44.1,3,0
+CUST-000931,Tessa Brooks,tessa.brooks.931@example.com,+1-322-227-7432,Europe,standard,month-to-month,bank_transfer,False,15,55.27,802.06,6,1.7,-13.4,18,1
+CUST-000932,Ananya Grant,ananya.grant.932@example.com,+1-684-359-5813,North America,standard,month-to-month,credit_card,False,4,50.42,203.36,1,9.1,3.2,12,1
+CUST-000933,Elena Sinha,elena.sinha.933@example.com,+1-316-995-2849,APAC,basic,one-year,credit_card,True,33,21.26,718.31,0,12.2,-1.6,9,0
+CUST-000934,Elena Lindqvist,elena.lindqvist.934@example.com,+1-802-652-4664,APAC,standard,one-year,electronic_check,False,7,51.22,373.82,0,13.3,-9.3,10,0
+CUST-000935,Ethan Nair,ethan.nair.935@example.com,+1-834-376-9892,North America,standard,one-year,bank_transfer,True,22,46.96,981.0,0,7.0,-4.2,0,0
+CUST-000936,Nadia Santos,nadia.santos.936@example.com,+1-601-908-3723,North America,pro,one-year,mailed_check,False,49,110.56,5414.5,2,16.2,8.1,2,0
+CUST-000937,Priya Patel,priya.patel.937@example.com,+1-209-717-3605,APAC,standard,month-to-month,mailed_check,False,29,73.64,1965.73,2,10.9,-7.5,7,1
+CUST-000938,Aarav Okafor,aarav.okafor.938@example.com,+1-531-638-4723,North America,standard,two-year,credit_card,False,17,54.2,904.35,0,15.9,3.4,2,0
+CUST-000939,Ethan Kim,ethan.kim.939@example.com,+1-245-828-7584,Europe,pro,two-year,credit_card,True,28,121.05,3257.66,1,8.0,9.3,8,0
+CUST-000940,Sofia Hayes,sofia.hayes.940@example.com,+1-389-873-2474,North America,pro,month-to-month,electronic_check,False,2,100.76,195.5,0,17.8,8.8,0,1
+CUST-000941,Julian Mercer,julian.mercer.941@example.com,+1-677-498-5387,APAC,basic,month-to-month,mailed_check,False,18,28.93,522.72,0,5.6,12.7,8,0
+CUST-000942,Lucas Bennett,lucas.bennett.942@example.com,+1-620-549-9983,North America,standard,one-year,mailed_check,False,39,65.24,2468.41,0,16.9,31.3,11,0
+CUST-000943,Noah Foster,noah.foster.943@example.com,+1-253-889-1702,North America,pro,two-year,electronic_check,True,59,120.23,6718.01,1,17.9,5.5,3,0
+CUST-000944,Priya Okafor,priya.okafor.944@example.com,+1-538-901-8087,Europe,pro,month-to-month,credit_card,True,19,82.0,1628.47,0,17.2,0.9,10,1
+CUST-000945,Noah Hayes,noah.hayes.945@example.com,+1-741-733-7105,APAC,enterprise,one-year,credit_card,True,49,228.29,11249.31,0,22.7,-14.6,7,0
+CUST-000946,Ethan Kowalski,ethan.kowalski.946@example.com,+1-812-429-1769,LATAM,pro,month-to-month,bank_transfer,True,33,107.3,3560.71,0,7.3,7.6,1,0
+CUST-000947,Aarav Grant,aarav.grant.947@example.com,+1-292-607-5119,APAC,standard,one-year,bank_transfer,False,26,67.79,1671.88,1,15.6,17.9,7,0
+CUST-000948,Elena Mercer,elena.mercer.948@example.com,+1-542-261-1705,North America,enterprise,month-to-month,mailed_check,False,11,228.52,2607.03,1,16.8,7.8,11,1
+CUST-000949,Noah Haddad,noah.haddad.949@example.com,+1-364-741-2447,Europe,standard,month-to-month,credit_card,False,6,72.18,442.38,0,16.2,-5.4,9,1
+CUST-000950,Sofia Hayes,sofia.hayes.950@example.com,+1-609-961-5227,Europe,standard,month-to-month,bank_transfer,True,4,66.22,263.26,7,4.8,-8.7,34,1
+CUST-000951,Priya Takahashi,priya.takahashi.951@example.com,+1-888-872-5031,APAC,enterprise,month-to-month,credit_card,True,14,239.89,3328.58,0,23.2,-3.9,3,1
+CUST-000952,Sofia Hayes,sofia.hayes.952@example.com,+1-390-543-1932,Europe,basic,month-to-month,bank_transfer,True,26,21.17,517.24,0,12.8,-8.4,1,0
+CUST-000953,Liam Dutta,liam.dutta.953@example.com,+1-677-708-2471,APAC,standard,one-year,electronic_check,True,8,62.98,495.36,0,13.2,14.7,11,0
+CUST-000954,Lucas Takahashi,lucas.takahashi.954@example.com,+1-785-672-9086,Europe,standard,two-year,credit_card,True,42,70.42,2885.75,0,11.3,-5.5,2,0
+CUST-000955,Sofia Grant,sofia.grant.955@example.com,+1-665-523-6293,North America,pro,month-to-month,electronic_check,True,2,102.32,201.16,0,12.4,12.6,2,0
+CUST-000956,Marcus Bergman,marcus.bergman.956@example.com,+1-576-835-3091,APAC,pro,month-to-month,credit_card,True,32,123.78,4057.84,0,24.6,22.6,2,0
+CUST-000957,Zoe Santos,zoe.santos.957@example.com,+1-444-411-4792,North America,pro,one-year,bank_transfer,True,34,89.26,2918.77,0,13.0,38.2,2,0
+CUST-000958,Lucas Sinha,lucas.sinha.958@example.com,+1-290-991-5820,North America,pro,two-year,bank_transfer,True,59,102.35,6055.51,0,19.4,12.5,8,0
+CUST-000959,Liam Takahashi,liam.takahashi.959@example.com,+1-515-904-7623,Europe,basic,two-year,mailed_check,False,34,34.73,1122.05,1,6.7,35.2,12,0
+CUST-000960,Ethan Takahashi,ethan.takahashi.960@example.com,+1-745-855-4741,APAC,enterprise,month-to-month,electronic_check,True,3,150.55,427.22,1,12.7,8.7,11,1
+CUST-000961,Rohan Santos,rohan.santos.961@example.com,+1-486-399-7706,North America,pro,month-to-month,mailed_check,False,24,124.54,3074.9,0,22.1,-13.6,9,0
+CUST-000962,Mateo Takahashi,mateo.takahashi.962@example.com,+1-716-724-8083,LATAM,standard,one-year,credit_card,True,38,61.58,2403.28,0,11.3,-25.2,1,0
+CUST-000963,Lucas Ferreira,lucas.ferreira.963@example.com,+1-304-564-6450,North America,enterprise,month-to-month,bank_transfer,True,12,265.05,3015.49,0,22.1,9.7,7,1
+CUST-000964,Noah Rostova,noah.rostova.964@example.com,+1-675-831-6927,Europe,standard,one-year,credit_card,True,38,65.76,2433.66,1,10.0,10.6,0,0
+CUST-000965,Hannah Patel,hannah.patel.965@example.com,+1-625-665-7322,LATAM,standard,two-year,electronic_check,False,65,50.88,3244.24,1,9.8,-13.1,11,0
+CUST-000966,Ananya Moreau,ananya.moreau.966@example.com,+1-824-341-3455,North America,standard,month-to-month,mailed_check,False,25,60.06,1486.58,1,16.8,-36.7,10,1
+CUST-000967,Daniel Nair,daniel.nair.967@example.com,+1-882-353-4184,APAC,basic,month-to-month,bank_transfer,False,28,23.54,620.38,4,0.4,22.5,11,1
+CUST-000968,Leila Lindqvist,leila.lindqvist.968@example.com,+1-236-435-1216,North America,pro,month-to-month,credit_card,False,30,90.29,2707.23,5,7.6,-7.1,10,1
+CUST-000969,Ethan Okafor,ethan.okafor.969@example.com,+1-718-723-5937,Europe,standard,two-year,electronic_check,True,68,49.69,3365.98,0,15.7,13.0,7,0
+CUST-000970,Rohan Bennett,rohan.bennett.970@example.com,+1-255-216-6376,North America,standard,month-to-month,credit_card,False,32,46.1,1495.02,1,6.1,8.0,8,0
+CUST-000971,Maya Mercer,maya.mercer.971@example.com,+1-324-828-9996,North America,pro,month-to-month,bank_transfer,True,9,106.04,921.12,0,12.8,14.5,1,0
+CUST-000972,Sofia Bergman,sofia.bergman.972@example.com,+1-455-857-9712,Europe,basic,month-to-month,electronic_check,True,28,26.6,758.38,0,12.6,-25.2,3,1
+CUST-000973,Hannah Nair,hannah.nair.973@example.com,+1-236-323-5223,Europe,standard,month-to-month,mailed_check,False,7,58.53,420.69,0,10.0,-43.1,10,1
+CUST-000974,Camille Grant,camille.grant.974@example.com,+1-650-534-5719,Europe,enterprise,month-to-month,credit_card,True,3,226.48,656.55,1,16.6,11.5,8,0
+CUST-000975,Camille Chen,camille.chen.975@example.com,+1-613-663-3294,North America,standard,month-to-month,credit_card,True,25,50.81,1209.92,0,7.0,-2.2,10,1
+CUST-000976,Priya Lindqvist,priya.lindqvist.976@example.com,+1-728-842-6939,LATAM,pro,month-to-month,credit_card,True,30,108.55,3407.34,0,12.3,-1.5,2,1
+CUST-000977,Priya Chen,priya.chen.977@example.com,+1-784-419-4275,APAC,standard,month-to-month,credit_card,False,11,55.5,639.09,3,12.2,-2.3,7,1
+CUST-000978,Hannah Santos,hannah.santos.978@example.com,+1-704-450-2139,LATAM,basic,two-year,electronic_check,False,72,35.14,2665.61,0,7.2,-2.5,6,0
+CUST-000979,Daniel Santos,daniel.santos.979@example.com,+1-710-765-5947,APAC,basic,two-year,credit_card,False,36,33.6,1186.34,0,12.5,11.3,4,0
+CUST-000980,Tessa Okafor,tessa.okafor.980@example.com,+1-200-285-7832,North America,pro,month-to-month,credit_card,True,3,91.74,253.46,0,16.7,-5.4,5,0
+CUST-000981,Rohan Okafor,rohan.okafor.981@example.com,+1-477-615-7194,APAC,pro,one-year,credit_card,True,46,89.22,3887.1,0,19.7,-3.5,6,0
+CUST-000982,Julian Kowalski,julian.kowalski.982@example.com,+1-634-273-4629,North America,basic,one-year,bank_transfer,True,45,34.95,1612.31,1,2.5,-16.5,10,1
+CUST-000983,Mateo Takahashi,mateo.takahashi.983@example.com,+1-785-662-9115,North America,standard,one-year,credit_card,True,14,71.69,1039.85,0,12.6,14.5,3,1
+CUST-000984,Zoe Moreau,zoe.moreau.984@example.com,+1-231-582-4417,Europe,basic,two-year,bank_transfer,True,50,36.71,1838.15,0,6.4,-17.5,2,0
+CUST-000985,Lucas Chen,lucas.chen.985@example.com,+1-882-666-5835,LATAM,standard,month-to-month,mailed_check,False,19,48.47,905.85,1,6.0,-7.3,3,1
+CUST-000986,Maya Foster,maya.foster.986@example.com,+1-291-890-9942,North America,enterprise,month-to-month,electronic_check,False,13,170.01,2174.99,2,7.5,7.2,0,1
+CUST-000987,Sofia Hayes,sofia.hayes.987@example.com,+1-318-411-6406,North America,basic,two-year,bank_transfer,False,18,28.26,520.89,1,3.6,-0.1,37,0
+CUST-000988,Julian Takahashi,julian.takahashi.988@example.com,+1-486-698-7539,LATAM,enterprise,one-year,credit_card,False,18,242.71,4190.28,0,19.9,-9.9,0,1
+CUST-000989,Daniel Grant,daniel.grant.989@example.com,+1-379-739-1069,LATAM,pro,two-year,credit_card,True,29,87.69,2392.61,0,17.7,28.8,5,0
+CUST-000990,Aarav Bergman,aarav.bergman.990@example.com,+1-514-847-4038,LATAM,basic,two-year,mailed_check,False,42,31.02,1372.38,0,9.3,-4.2,5,0
+CUST-000991,Marcus Moreau,marcus.moreau.991@example.com,+1-603-705-4180,LATAM,standard,one-year,credit_card,True,56,45.62,2684.76,2,10.7,2.1,5,0
+CUST-000992,Daniel Bergman,daniel.bergman.992@example.com,+1-692-660-6616,North America,basic,month-to-month,bank_transfer,True,37,34.59,1351.39,2,5.4,20.1,5,1
+CUST-000993,Noah Chen,noah.chen.993@example.com,+1-769-994-7454,Europe,standard,two-year,credit_card,True,71,60.59,4488.05,0,20.6,9.9,5,0
+CUST-000994,Marcus Dutta,marcus.dutta.994@example.com,+1-889-774-6138,LATAM,standard,month-to-month,electronic_check,False,3,72.17,206.04,0,1.2,-12.2,12,1
+CUST-000995,Tessa Haddad,tessa.haddad.995@example.com,+1-732-347-8734,Europe,basic,one-year,electronic_check,False,22,38.99,796.21,0,5.3,-26.2,10,1
+CUST-000996,Owen Moreau,owen.moreau.996@example.com,+1-321-630-4753,North America,standard,month-to-month,bank_transfer,True,10,54.52,536.01,1,17.2,37.8,3,0
+CUST-000997,Aarav Bennett,aarav.bennett.997@example.com,+1-532-747-6692,APAC,pro,month-to-month,electronic_check,True,6,84.65,470.06,0,21.0,-29.9,2,0
+CUST-000998,Julian Patel,julian.patel.998@example.com,+1-877-281-8947,APAC,basic,one-year,credit_card,True,39,32.87,1283.19,0,10.6,29.3,10,0
+CUST-000999,Ethan Dutta,ethan.dutta.999@example.com,+1-510-433-6777,Europe,standard,one-year,credit_card,False,41,53.9,2070.14,2,4.1,12.7,8,1
+CUST-001000,Owen Alvarez,owen.alvarez.1000@example.com,+1-436-404-4874,North America,pro,month-to-month,bank_transfer,True,38,88.62,3323.95,4,14.7,12.7,8,1

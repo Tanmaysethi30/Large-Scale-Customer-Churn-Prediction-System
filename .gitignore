@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/lake/
+data/customers_raw.csv
+data/model_artifact.json
+models/
+*.parquet/
+.DS_Store
